@@ -1,0 +1,51 @@
+{
+  "company": {
+    "name": "ALMAS PHARMA",
+    "classification": "SCIENTIFIC BUREAU",
+    "founder_ceo": "DR RIDHA ALSAEDI",
+    "location": "BAGHDAD, IRAQ",
+    "phone": "+9647710557972",
+    "whatsapp": "+964 771 055 7972",
+    "emails": ["info@almaspharma.com", "ridha@almaspharma.com"],
+    "domain": "almaspharma.com",
+    "tagline": "BETTER HEALTH • A BRIGHTER TOMORROW",
+    "slogan_science": "SCIENCE | PARTNERSHIP | BETTER HEALTH",
+    "slogan_people": "PEOPLE | PRODUCTS | POSSIBILITIES",
+    "distribution_note": "توزيع dentro العراق و الأردن حسب المعطى المقدم"
+  },
+  "activities": [
+    "تمثيل شركات ومصانع الأدوية العالمية",
+    "بناء الشراكات والوكالات الدوائية",
+    "تسجيل المنتجات ومتابعة الإجراءات التنظيمية",
+    "التسويق والترويج العلمي للأدوية",
+    "التواصل مع الأطباء والصيادلة والمستشفيات",
+    "تطوير الأسواق وقنوات البيع والتوزيع",
+    "إدارة المنتجات والعلامات التجارية الدوائية",
+    "تنسيق الاستيراد والتوريد والتوزيع وفق التراخيص المعتمدة",
+    "تطوير العلاقات التجارية مع الشركات والموردين الدوليين",
+    "متابعة سلامة المنتجات والمعلومات الدوائية"
+  ],
+  "design": {
+    "primary": "#0F2147",
+    "secondary": "#1E3F73",
+    "accent": "#D4DCE8",
+    "background": "#F6F8FB",
+    "typography": "Serif للعناوين + Sans للنصوص، RTL للعربية وLTR للإنجليزية",
+    "logo_assets": ["assets/almas_logo.svg", "assets/almas_logo_white.svg", "assets/almas_favicon.svg"]
+  },
+  "seo": {
+    "source": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content و https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+    "rules": [
+      "75 صفحة عربية + 75 صفحة إنجليزية = 150 رابط منفصل",
+      "hreflang + canonical لكل صفحة",
+      "عنوان ووصف SEO فريد لكل صفحة",
+      "لا محتوى مكرر ولا صفحات فارغة",
+      "لا أرقام أو شركاء أو شهادات غير متوفرة من المرجع"
+    ]
+  },
+  "restrictions": [
+    "يُمنع اختلاق أرقام مبيعات أو إنجازات أو شركاء أو منتجات أو شهادات",
+    "النسخة المحلية من Delta Medical مرجع مقارنة فقط وليست مصدر محتوى",
+    "لا تُكتب صفحة تعتمد على حقيقة غير متوفرة في هذا الملف"
+  ]
+}

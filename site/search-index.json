@@ -1,0 +1,902 @@
+[
+ {
+  "lang": "ar",
+  "url": "ar/home.html",
+  "title": "الرئيسية",
+  "description": "مكتب علمي دوائي في بغداد يربط المصانع العالمية بالعراق والأردن: تمثيل مؤسسي، تسجيل منتجات، تسويق علمي، وتوزيع منضبط. ALMAS PHARMA — بغداد، العراق."
+ },
+ {
+  "lang": "en",
+  "url": "en/home.html",
+  "title": "Home",
+  "description": "A pharmaceutical scientific bureau in Baghdad connecting global manufacturers with Iraq and Jordan: institutional representation, product registration…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/about.html",
+  "title": "من نحن",
+  "description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق."
+ },
+ {
+  "lang": "en",
+  "url": "en/about.html",
+  "title": "About Us",
+  "description": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/vision-mission.html",
+  "title": "الرؤية والرسالة",
+  "description": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه."
+ },
+ {
+  "lang": "en",
+  "url": "en/vision-mission.html",
+  "title": "Vision & Mission",
+  "description": "Our vision is that pharmaceutical representation be disciplined scientific work; our mission is to shorten the distance between a documented pharmaceutical…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/values.html",
+  "title": "القيم والمبادئ",
+  "description": "ست قيم تحكم عملنا اليومي: العلم، الأمانة، الالتزام، الشفافية، الشريك، والصحة أولًا. وهي ليست شعارات بل معايير مراجعة. ALMAS PHARMA — بغداد، العراق."
+ },
+ {
+  "lang": "en",
+  "url": "en/values.html",
+  "title": "Values & Principles",
+  "description": "Six values govern our daily work: science, integrity, commitment, transparency, partnership and health first. They are review criteria, not slogans."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/leadership.html",
+  "title": "الإدارة والقيادة",
+  "description": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية. ALMAS PHARMA — بغداد، العراق."
+ },
+ {
+  "lang": "en",
+  "url": "en/leadership.html",
+  "title": "Leadership",
+  "description": "Leadership is a responsibility for accuracy before it is a responsibility for growth: every published statement passes a scientific and regulatory review."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/methodology.html",
+  "title": "منهجية العمل",
+  "description": "منهجيتنا أربع مراحل: فهم الملف، بناء المسار التنظيمي، تعريف السوق، ثم قياس الأثر. لا ننتقل إلى مرحلة قبل إغلاق سابقتها. ALMAS PHARMA — بغداد، العراق."
+ },
+ {
+  "lang": "en",
+  "url": "en/methodology.html",
+  "title": "Methodology",
+  "description": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/quality-commitment.html",
+  "title": "الالتزام بالجودة",
+  "description": "الجودة عندنا تعني: مصدر موثّق، مراجعة مستقلة، وسجل يمكن تتبعه. أي محتوى موجّه للقطاع الطبي يُراجع قبل النشر. ALMAS PHARMA — بغداد، العراق."
+ },
+ {
+  "lang": "en",
+  "url": "en/quality-commitment.html",
+  "title": "Quality Commitment",
+  "description": "Quality here means a documented source, an independent review, and a traceable record. Any content directed to the medical sector is reviewed before…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/history.html",
+  "title": "مسيرتنا",
+  "description": "بدأ العمل من فكرة بسيطة: أن يمثّل المكتب العلمي المصنّع بصدق بدل أن يكتفي بنقل الطلبيات. توسّع النشاط تدريجيًا نحو التسجيل والتسويق العلمي والتوزيع."
+ },
+ {
+  "lang": "en",
+  "url": "en/history.html",
+  "title": "Our Journey",
+  "description": "The work began with a simple idea: that a scientific bureau should represent the manufacturer honestly rather than merely relay orders. Activity expanded…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/representation.html",
+  "title": "التمثيل الدوائي",
+  "description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…"
+ },
+ {
+  "lang": "en",
+  "url": "en/representation.html",
+  "title": "Pharmaceutical Representation",
+  "description": "We represent pharmaceutical companies and manufacturers before regulators, the medical sector and distribution channels, under a written mandate and a…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/registration.html",
+  "title": "تسجيل المنتجات",
+  "description": "التسجيل هو بوابة المنتج إلى السوق. ننظّم الملف، نتابع الملاحظات، ونغلق كل نقطة قبل الانتقال إلى ما بعدها. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/registration.html",
+  "title": "Product Registration",
+  "description": "Registration is the product's gateway to the market. We structure the file, follow up on queries, and close each point before moving on."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/scientific-marketing.html",
+  "title": "التسويق العلمي",
+  "description": "التسويق العلمي يعني أن يكون كل ادعاء قابلًا للتحقق: المصدر، الجرعة، الاستطباب، والتحذير — بأمانة. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/scientific-marketing.html",
+  "title": "Scientific Marketing",
+  "description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/medical-promotion.html",
+  "title": "الترويج الطبي",
+  "description": "الترويج الطبي الموجّه للطبيب والصيدلي يجب أن يخدم القرار السريري، لا أن يزاحمه. لذلك نفصل بين المعلومة والترويج. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…"
+ },
+ {
+  "lang": "en",
+  "url": "en/medical-promotion.html",
+  "title": "Medical Promotion",
+  "description": "Medical promotion directed to physicians and pharmacists must serve the clinical decision, not compete with it. We therefore separate information from…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/market-development.html",
+  "title": "تطوير الأسواق",
+  "description": "تطوير السوق يبدأ بمعرفة من يشتري، وبأي سعر، ومن يغطي أي منطقة — قبل الحديث عن حجم مستهدف. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/market-development.html",
+  "title": "Market Development",
+  "description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/product-management.html",
+  "title": "إدارة المنتجات",
+  "description": "إدارة المنتج تشمل دورة حياته كاملة: التعريف، النشرة، التدريب، المتابعة، ثم تحديث البيانات عند أي تغيير. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/product-management.html",
+  "title": "Product Management",
+  "description": "Product management covers the full lifecycle: introduction, leaflet, training, follow-up, then updating data on any change."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/import-supply.html",
+  "title": "الاستيراد والتوريد",
+  "description": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/import-supply.html",
+  "title": "Import & Supply",
+  "description": "Coordinating import and supply means dealing with documents, dates and quantities, not promises. Every shipment has a reference and an owner."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/distribution.html",
+  "title": "التوزيع الدوائي",
+  "description": "التوزيع الدوائي في العراق يمر بقنوات متعددة؛ نجاحه يعتمد على اختيار الشريك المناسب وقياس التغطية الفعلية. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/distribution.html",
+  "title": "Pharmaceutical Distribution",
+  "description": "Pharmaceutical distribution in Iraq runs through multiple channels; success depends on choosing the right partner and measuring actual coverage."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/international-partnerships.html",
+  "title": "الشراكات الدولية",
+  "description": "نبني علاقات مع الشركات والموردين الدوليين على أساس ملف واضح: ما نستطيع تقديمه، وما يحتاجه الشريك، وما هي حدود السوق. تمثيل وتسجيل وتسويق علمي وتوزيع في…"
+ },
+ {
+  "lang": "en",
+  "url": "en/international-partnerships.html",
+  "title": "International Partnerships",
+  "description": "We build relationships with international companies and suppliers on a clear basis: what we can deliver, what the partner needs, and the limits of the market."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/customer-support.html",
+  "title": "دعم العملاء",
+  "description": "الدعم هو الجزء غير المرئي من العلاقة: استفسار عن شحنة، وثيقة مفقودة، أو تصحيح معلومة — كلها تُغلق بمرجع. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/customer-support.html",
+  "title": "Customer Support",
+  "description": "Support is the invisible part of the relationship: a shipment enquiry, a missing document, a correction — each closed with a reference."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/regulatory-affairs.html",
+  "title": "الشؤون التنظيمية",
+  "description": "الشؤون التنظيمية هي الذاكرة المؤسسية للملف: ما أُرسل، وما عاد، وما بقي، وما تغيّر في المتطلبات. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/regulatory-affairs.html",
+  "title": "Regulatory Affairs",
+  "description": "Regulatory affairs is the institutional memory of the file: what was sent, what came back, what remains, and what changed in the requirements."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/pharmacovigilance.html",
+  "title": "اليقظة الدوائية",
+  "description": "اليقظة الدوائية مسؤولية أخلاقية: أي معلومة عن أثر غير مرغوب تُوثّق وتُوجّه إلى الجهة المختصة دون تأخير. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن."
+ },
+ {
+  "lang": "en",
+  "url": "en/pharmacovigilance.html",
+  "title": "Pharmacovigilance",
+  "description": "Pharmacovigilance is an ethical responsibility: any information about an adverse effect is documented and routed to the competent authority without delay."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/representation-process.html",
+  "title": "آلية التمثيل",
+  "description": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/representation-process.html",
+  "title": "Representation Process",
+  "description": "Five stages from first contact to the first performance report, each with a written output and a named owner. Documented steps from file assessment to…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/registration-dossier.html",
+  "title": "ملف التسجيل",
+  "description": "ملف التسجيل الجيد هو الذي يجيب عن أسئلة المراجع قبل أن يسألها: المصدر، الثبات، الطريقة، والمواصفات. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/registration-dossier.html",
+  "title": "Registration Dossier",
+  "description": "A good registration dossier answers the reviewer's questions before they are asked: source, stability, method and specifications."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/labeling-artwork.html",
+  "title": "النشرة والملفات العلمية",
+  "description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/labeling-artwork.html",
+  "title": "Leaflets & Scientific Files",
+  "description": "The leaflet and scientific file are what the physician and patient actually read, so language, accuracy and alignment with approved text are reviewed."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/pricing-reimbursement.html",
+  "title": "التسعير والتغطية",
+  "description": "التسعير قرار سوقي وتنظيمي في الوقت نفسه: التكلفة، السعر المرجعي، والقدرة الشرائية تحدد فرصة المنتج. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/pricing-reimbursement.html",
+  "title": "Pricing & Reimbursement",
+  "description": "Pricing is both a market and a regulatory decision: cost, reference price and purchasing power determine the product's opportunity."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/distributor-selection.html",
+  "title": "اختيار الموزعين",
+  "description": "اختيار الموزع لا يقوم على الحجم المعلن بل على التغطية الفعلية، الالتزام بالسلسلة الباردة عند الحاجة، وجودة التقارير. خطوات موثقة من تقييم الملف إلى تقرير…"
+ },
+ {
+  "lang": "en",
+  "url": "en/distributor-selection.html",
+  "title": "Distributor Selection",
+  "description": "Choosing a distributor is based on actual coverage, compliance with the cold chain where needed, and reporting quality — not on declared size."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/medical-affairs.html",
+  "title": "الشؤون الطبية",
+  "description": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/medical-affairs.html",
+  "title": "Medical Affairs",
+  "description": "Medical affairs answers the scientific question precisely, and separates approved information from personal opinion. Documented steps from file assessment to…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/sales-force.html",
+  "title": "إدارة فريق المبيعات",
+  "description": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/sales-force.html",
+  "title": "Sales Force Management",
+  "description": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/digital-engagement.html",
+  "title": "التواصل الرقمي",
+  "description": "القنوات الرقمية توسّع الوصول لكنها لا تستبدل الدقة: كل محتوى منشور يخضع لنفس معايير المراجعة. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/digital-engagement.html",
+  "title": "Digital Engagement",
+  "description": "Digital channels widen reach but do not replace accuracy: every published item follows the same review standards. Documented steps from file assessment to…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/logistics-network.html",
+  "title": "شبكة اللوجستيات",
+  "description": "اللوجستيات الدوائية تعني ظروف تخزين ونقل مضبوطة، وتوثيقًا يثبت أن الظروف لم تنكسر. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/logistics-network.html",
+  "title": "Logistics Network",
+  "description": "Pharmaceutical logistics means controlled storage and transport conditions, and documentation proving those conditions held."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/compliance.html",
+  "title": "الامتثال التنظيمي",
+  "description": "الامتثال ليس إجراءً واحدًا بل سلوك يومي: ما يُسمح به، وما يُمنع، ومن يراجع، وكيف يُوثّق. خطوات موثقة من تقييم الملف إلى تقرير الأداء."
+ },
+ {
+  "lang": "en",
+  "url": "en/compliance.html",
+  "title": "Regulatory Compliance",
+  "description": "Compliance is not a single procedure but daily behaviour: what is allowed, what is prohibited, who reviews, and how it is documented."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/products-overview.html",
+  "title": "دليل المنتجات",
+  "description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/products-overview.html",
+  "title": "Product Directory",
+  "description": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/product-categories.html",
+  "title": "التصنيفات العلاجية",
+  "description": "التصنيف العلاجي يساعد الطبيب على الوصول إلى ما يبحث عنه، ويساعدنا على قراءة المحفظة بموضوعية. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/product-categories.html",
+  "title": "Therapeutic Categories",
+  "description": "Therapeutic classification helps the physician reach what they are looking for, and helps us read the portfolio objectively."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/dosage-forms.html",
+  "title": "الأشكال الصيدلانية",
+  "description": "الشكل الصيدلاني يحدد طريقة الاستخدام والتخزين وقابلية الالتزام بالعلاج، وليس مجرد تفصيل تقني. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/dosage-forms.html",
+  "title": "Dosage Forms",
+  "description": "Dosage form determines administration, storage and adherence potential — it is not a technical footnote. Documented product data with instant directory…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/active-ingredients.html",
+  "title": "المواد الفعالة",
+  "description": "المادة الفعالة هي أساس المقارنة بين المنتجات، وأي عرض بلا تحديدها يبقى ناقصًا. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد."
+ },
+ {
+  "lang": "en",
+  "url": "en/active-ingredients.html",
+  "title": "Active Ingredients",
+  "description": "The active ingredient is the basis for comparing products; any listing without it remains incomplete. Documented product data with instant directory search."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/scientific-leaflets.html",
+  "title": "النشرات العلمية",
+  "description": "النشرة العلمية هي المرجع النهائي للمعلومة، وأي مادة ترويجية تُقاس عليها. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد."
+ },
+ {
+  "lang": "en",
+  "url": "en/scientific-leaflets.html",
+  "title": "Scientific Leaflets",
+  "description": "The scientific leaflet is the final reference for information, and any promotional material is measured against it. Documented product data with instant…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/product-search.html",
+  "title": "البحث في المنتجات",
+  "description": "ابحث بالاسم أو المادة الفعالة أو التصنيف، وستظهر لك النتائج من البيانات المنشورة فقط. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/product-search.html",
+  "title": "Product Search",
+  "description": "Search by name, active ingredient or category, and results come only from published data. Documented product data with instant directory search."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/product-info-request.html",
+  "title": "دليل معلومات المنتجات",
+  "description": "دليل المعلومات يشرح ما يمكن طلبه، وكيف، وما هي حدود المعلومة التي يجوز تقديمها. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/product-info-request.html",
+  "title": "Product Information Guide",
+  "description": "The information guide explains what can be requested, how, and the limits of the information that may be provided. Documented product data with instant…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/quality-docs.html",
+  "title": "وثائق الجودة",
+  "description": "وثائق الجودة تثبت أن المنتج صُنع ونُقل في ظروف مضبوطة، وأن هناك سجلًا يمكن مراجعته عند الحاجة. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/quality-docs.html",
+  "title": "Quality Documents",
+  "description": "Quality documents prove the product was manufactured and transported under controlled conditions, with a record available for review."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/brand-management.html",
+  "title": "إدارة العلامات",
+  "description": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة. بيانات منتجات موثقة وبحث فوري في الدليل."
+ },
+ {
+  "lang": "en",
+  "url": "en/brand-management.html",
+  "title": "Brand Management",
+  "description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/portfolio-development.html",
+  "title": "تطوير المحفظة",
+  "description": "تطوير المحفظة قرار توزيع موارد: أي منتج يُضاف، وأي منتج يُوقف، وبأي أولوية. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد."
+ },
+ {
+  "lang": "en",
+  "url": "en/portfolio-development.html",
+  "title": "Portfolio Development",
+  "description": "Portfolio development is a resource-allocation decision: which product to add, which to stop, and at what priority. Documented product data with instant…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/partners-overview.html",
+  "title": "الشركاء والمصانع",
+  "description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/partners-overview.html",
+  "title": "Partners & Manufacturers",
+  "description": "We work with representation and distribution partners in Iraq and Jordan, defining each partner's role, scope and responsibility."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/representation-request.html",
+  "title": "طلب التمثيل",
+  "description": "طلب التمثيل يبدأ بمعلومات دقيقة عن الشركة والمنتج والسوق المستهدف؛ كلما كانت أوضح كان الرد أسرع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/representation-request.html",
+  "title": "Representation Request",
+  "description": "A representation request starts with accurate information about the company, the product and the target market; the clearer it is, the faster the answer."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/agency-model.html",
+  "title": "نموذج الوكالة",
+  "description": "نموذج الوكالة يحدد من يملك قرار السعر، ومن يتحمل مسؤولية التسجيل، وكيف تُقاس النتائج. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/agency-model.html",
+  "title": "Agency Model",
+  "description": "The agency model defines who owns pricing decisions, who carries registration responsibility, and how results are measured."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/due-diligence.html",
+  "title": "تقييم الشركاء",
+  "description": "التقييم المتبادل يحمي الطرفين: نراجع ملف الشريك، ويراجع الشريك قدرتنا على التنفيذ في السوق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/due-diligence.html",
+  "title": "Partner Due Diligence",
+  "description": "Mutual assessment protects both sides: we review the partner's file, and the partner reviews our ability to execute in market."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/partner-onboarding.html",
+  "title": "انضمام الشركاء",
+  "description": "الانضمام مسار منظم: توقيع، تعريف، تدريب، ثم أول خطة تنفيذ مشتركة. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد — مكتب علمي دوائي في بغداد."
+ },
+ {
+  "lang": "en",
+  "url": "en/partner-onboarding.html",
+  "title": "Partner Onboarding",
+  "description": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan. Written scope, periodic reporting and long-term…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/partner-support.html",
+  "title": "دعم الشركاء",
+  "description": "الدعم بعد التوقيع هو ما يحدد استمرار الشراكة: رد سريع، معلومات دقيقة، وحلول قابلة للتنفيذ. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/partner-support.html",
+  "title": "Partner Support",
+  "description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/partner-portal.html",
+  "title": "بوابة الشركاء",
+  "description": "بوابة الشركاء هي المساحة المنظمة لمتابعة الطلبات والوثائق. الوصول يتم عبر طلب رسمي إلى الفريق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/partner-portal.html",
+  "title": "Partner Portal",
+  "description": "The partner portal is the structured space for tracking requests and documents. Access is granted through an official request to the team."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/partnership-faq.html",
+  "title": "أسئلة الشراكة",
+  "description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد."
+ },
+ {
+  "lang": "en",
+  "url": "en/partnership-faq.html",
+  "title": "Partnership FAQ",
+  "description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/markets-overview.html",
+  "title": "الأسواق والتغطية",
+  "description": "سوقان أساسيان: العراق مقر العمل، والأردن بوابة إقليمية. لكل منهما متطلبات تسعير وتوزيع مختلفة. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/markets-overview.html",
+  "title": "Markets & Coverage",
+  "description": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/iraq.html",
+  "title": "السوق العراقي",
+  "description": "العراق سوق واسع ومتعدد القنوات؛ النجاح فيه يعتمد على التغطية الحقيقية والالتزام التنظيمي أكثر من أي شيء آخر. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/iraq.html",
+  "title": "Iraq Market",
+  "description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/jordan.html",
+  "title": "السوق الأردني",
+  "description": "الأردن سوق منظم نسبيًا ويُستخدم كثيرًا كبوابة للتوسع الإقليمي، مع متطلبات تسعير وتسجيل واضحة. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/jordan.html",
+  "title": "Jordan Market",
+  "description": "Jordan is a relatively well-regulated market often used as a gateway for regional expansion, with clear registration and pricing requirements."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/regional-expansion.html",
+  "title": "التوسع الإقليمي",
+  "description": "التوسع الإقليمي قرار مرحلي: لا يُفتح سوق جديد قبل تثبيت السوق الحالي وتغطية تكاليفه. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/regional-expansion.html",
+  "title": "Regional Expansion",
+  "description": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/distribution-network.html",
+  "title": "شبكة التوزيع",
+  "description": "شبكة التوزيع ليست قائمة أسماء بل خريطة تغطية: من يغطي أي محافظة، وبأي زمن تسليم، وبأي ظروف تخزين. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/distribution-network.html",
+  "title": "Distribution Network",
+  "description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/market-entry.html",
+  "title": "دخول الأسواق",
+  "description": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/market-entry.html",
+  "title": "Market Entry",
+  "description": "Market entry starts with the right question: is this product suitable for this market now, or does it need pricing adjustment or a partner first?"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/market-research.html",
+  "title": "أبحاث السوق",
+  "description": "البحث السوقي هنا عملي: كم يدفع السوق، من يصف، ومن يغطي — لا تقارير عامة بلا قرار. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/market-research.html",
+  "title": "Market Research",
+  "description": "Market research here is practical: what the market pays, who prescribes, who covers — not general reports without a decision."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/tender-support.html",
+  "title": "دعم المناقصات",
+  "description": "المناقصات تُكسب بالوثائق والمواعيد: أي نقص في مستند أو تأخير في تسليم قد يُسقط العرض كاملًا. العراق والأردن: متطلبات ومقارنة قبل الدخول."
+ },
+ {
+  "lang": "en",
+  "url": "en/tender-support.html",
+  "title": "Tender Support",
+  "description": "Tenders are won on documents and deadlines: a missing paper or a late submission can void the entire bid. Iraq and Jordan: requirements and comparison before…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/medical-sector.html",
+  "title": "القطاع الطبي",
+  "description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/medical-sector.html",
+  "title": "Medical Sector",
+  "description": "The medical sector is where the product's impact actually lands. We therefore build material suited to each audience. Reviewed content for physicians…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/for-physicians.html",
+  "title": "للأطباء",
+  "description": "للطبيب نقدم المعلومة التي تخدم القرار: الاستطباب، الجرعة، التحذيرات، والتداخلات — بمصدر واضح. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/for-physicians.html",
+  "title": "For Physicians",
+  "description": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/for-pharmacists.html",
+  "title": "للصيادلة",
+  "description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/for-pharmacists.html",
+  "title": "For Pharmacists",
+  "description": "For pharmacists we provide dosage form details, storage, alternatives and how to handle enquiries. Reviewed content for physicians, pharmacists and hospitals."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/for-hospitals.html",
+  "title": "للمستشفيات",
+  "description": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها. محتوى موجّه للطبيب والصيدلي والمستشفى — مكتب علمي دوائي في بغداد."
+ },
+ {
+  "lang": "en",
+  "url": "en/for-hospitals.html",
+  "title": "For Hospitals",
+  "description": "Hospitals require higher precision: specifications, procurement documents, and transport conditions that can be proven. Reviewed content for physicians…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/scientific-resources.html",
+  "title": "الموارد العلمية",
+  "description": "الموارد العلمية هنا محدودة ومعلنة: نشرة معتمدة، مراجع دوائية، ومواد تعليمية — بلا مصادر مجهولة. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/scientific-resources.html",
+  "title": "Scientific Resources",
+  "description": "Scientific resources here are limited and declared: approved leaflets, pharmaceutical references and educational material — no anonymous sources."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/medical-events.html",
+  "title": "الفعاليات والمؤتمرات",
+  "description": "المشاركة في الفعاليات العلمية فرصة للاستماع إلى الأسئلة الحقيقية التي يطرحها الأطباء والصيادلة. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/medical-events.html",
+  "title": "Events & Conferences",
+  "description": "Participating in scientific events is an opportunity to hear the real questions physicians and pharmacists ask. Reviewed content for physicians, pharmacists…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/medical-team-contact.html",
+  "title": "التواصل مع الفريق العلمي",
+  "description": "للتواصل مع الفريق العلمي، استخدم القناة الرسمية وحدد سؤالك بدقة؛ ستحصل على رد موثق. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/medical-team-contact.html",
+  "title": "Contact the Scientific Team",
+  "description": "To reach the scientific team, use the official channel and state your question precisely; you will receive a documented answer."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/continuing-education.html",
+  "title": "التعليم المستمر",
+  "description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى."
+ },
+ {
+  "lang": "en",
+  "url": "en/continuing-education.html",
+  "title": "Continuing Education",
+  "description": "Continuing education is a professional duty: publishing concise, practical material applicable in pharmacy and hospital settings."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/news.html",
+  "title": "الأخبار",
+  "description": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق. أخبار ومواد تعليمية ومصطلحات دوائية."
+ },
+ {
+  "lang": "en",
+  "url": "en/news.html",
+  "title": "News",
+  "description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/events.html",
+  "title": "الفعاليات",
+  "description": "الفعاليات التي نشارك فيها أو نتابعها، وتُحدَّث من لوحة الإدارة عند إضافة أي فعالية جديدة. أخبار ومواد تعليمية ومصطلحات دوائية."
+ },
+ {
+  "lang": "en",
+  "url": "en/events.html",
+  "title": "Events",
+  "description": "Events we attend or follow, updated from the admin panel whenever a new event is added. News, educational material and pharmaceutical terminology."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/announcements.html",
+  "title": "الإعلانات والتحديثات",
+  "description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد."
+ },
+ {
+  "lang": "en",
+  "url": "en/announcements.html",
+  "title": "Announcements",
+  "description": "Short announcements about site, service or schedule updates, published from the admin panel. News, educational material and pharmaceutical terminology."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/glossary.html",
+  "title": "المصطلحات الدوائية",
+  "description": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي. أخبار ومواد تعليمية ومصطلحات دوائية."
+ },
+ {
+  "lang": "en",
+  "url": "en/glossary.html",
+  "title": "Pharma Glossary",
+  "description": "A practical glossary of the pharmaceutical terms most used in daily work, with standardised Arabic/English wording. News, educational material and…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/faq.html",
+  "title": "الأسئلة الشائعة",
+  "description": "أسئلة تصلنا فعليًا: عن الشراكة، عن التمثيل، عن طلب المعلومات، وعن حدود ما يمكن أن نقدمه. أخبار ومواد تعليمية ومصطلحات دوائية."
+ },
+ {
+  "lang": "en",
+  "url": "en/faq.html",
+  "title": "FAQ",
+  "description": "Questions we actually receive: about partnership, representation, information requests, and the limits of what we can provide."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/privacy.html",
+  "title": "سياسة الخصوصية",
+  "description": "نجمع الحد الأدنى من البيانات اللازمة للرد على طلبك، ونحتفظ به للمدة التي يتطلبها العمل فقط. أخبار ومواد تعليمية ومصطلحات دوائية."
+ },
+ {
+  "lang": "en",
+  "url": "en/privacy.html",
+  "title": "Privacy Policy",
+  "description": "We collect the minimum data needed to answer your request and retain it only as long as the work requires. News, educational material and pharmaceutical…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/terms.html",
+  "title": "الشروط والأحكام",
+  "description": "شروط استخدام الموقع تحدد ما يمكن الاعتماد عليه في المحتوى، وحدود المسؤولية، وطريقة التواصل الرسمية. أخبار ومواد تعليمية ومصطلحات دوائية."
+ },
+ {
+  "lang": "en",
+  "url": "en/terms.html",
+  "title": "Terms & Conditions",
+  "description": "The site terms define what can be relied upon in the content, the limits of liability, and the official contact method. News, educational material and…"
+ },
+ {
+  "lang": "ar",
+  "url": "ar/contact.html",
+  "title": "تواصل معنا",
+  "description": "هاتف، واتساب، بريد إلكتروني، ونموذج منظم. اختر القناة الأنسب لطلبك وستجد ردًا من المسؤول المختص. هاتف +964 771 055 7972 وبريد رسمي."
+ },
+ {
+  "lang": "en",
+  "url": "en/contact.html",
+  "title": "Contact Us",
+  "description": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/partnership-request.html",
+  "title": "طلب شراكة",
+  "description": "نموذج رسمي لطلب شراكة أو وكالة: بيانات الشركة، المنتج، والسوق المستهدف — ثم تقييم متبادل. هاتف +964 771 055 7972 وبريد رسمي."
+ },
+ {
+  "lang": "en",
+  "url": "en/partnership-request.html",
+  "title": "Partnership Request",
+  "description": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/product-information-request.html",
+  "title": "طلب معلومات عن منتج",
+  "description": "لطلب معلومات علمية عن منتج: اسم المنتج، سؤالك، وصفتك المهنية — لضمان وصول الرد المناسب. هاتف +964 771 055 7972 وبريد رسمي."
+ },
+ {
+  "lang": "en",
+  "url": "en/product-information-request.html",
+  "title": "Product Information Request",
+  "description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer."
+ },
+ {
+  "lang": "ar",
+  "url": "ar/careers.html",
+  "title": "الوظائف والتقديم",
+  "description": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه. هاتف +964 771 055 7972 وبريد رسمي."
+ },
+ {
+  "lang": "en",
+  "url": "en/careers.html",
+  "title": "Careers",
+  "description": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver. Phone +964 771 055 7972 and official…"
+ }
+]

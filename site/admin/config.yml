@@ -1,0 +1,66 @@
+# ALMAS PHARMA — Decap CMS
+# لوحة إدارة المحتوى. تُحرّر ملفات JSON التي يقرأها الموقع مباشرة في المتصفح.
+# الملفات المسموح تعديلها: site/data/products.json و site/data/news.json
+
+backend:
+  name: github
+  repo: OWNER/REPO                     # ← ضع اسم المستودع على GitHub: account/repo
+  branch: main                         # ← الفرع الذي ينشر منه Vercel
+  base_url: https://YOUR-OAUTH-PROXY.vercel.app   # ← خدمة OAuth لـ Decap (مثال: decap-proxy)
+  auth_endpoint: auth
+  commit_messages:
+    create: "content: إضافة {{collection}} — {{slug}}"
+    update: "content: تحديث {{collection}} — {{slug}}"
+    delete: "content: حذف {{collection}} — {{slug}}"
+    uploadMedia: "content: رفع صورة {{path}}"
+    deleteMedia: "content: حذف صورة {{path}}"
+
+# للعمل محليًا: شغّل `npx decap-server` ثم أزل التعليق عن السطر التالي
+# local_backend: true
+
+locale: ar
+publish_mode: simple
+
+media_folder: "site/assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+collections:
+  - name: catalogue
+    label: المنتجات والأخبار
+    label_singular: عنصر
+    description: >-
+      المنتجات تظهر في صفحات دليل المنتجات (ar/en)، والأخبار تظهر في صفحتي
+      الأخبار والإعلانات. الحفظ هنا يُحدّث الموقع بعد النشر على GitHub.
+
+    files:
+      - name: products
+        label: دليل المنتجات
+        file: site/data/products.json
+        format: json
+        fields:
+          - name: products
+            label: المنتجات
+            label_singular: منتج
+            widget: list
+            summary: "{{fields.name}} · {{fields.category}}"
+            fields:
+              - { name: name, label: الاسم التجاري, widget: string, required: true }
+              - { name: category, label: التصنيف العلاجي, widget: string, required: false }
+              - { name: ingredient, label: المادة الفعالة, widget: string, required: false }
+              - { name: form, label: الشكل الصيدلاني, widget: string, required: false }
+              - { name: notes, label: ملاحظات علمية, widget: text, required: false }
+
+      - name: news
+        label: الأخبار والإعلانات
+        file: site/data/news.json
+        format: json
+        fields:
+          - name: news
+            label: الأخبار
+            label_singular: خبر
+            widget: list
+            summary: "{{fields.date}} · {{fields.title}}"
+            fields:
+              - { name: date, label: التاريخ, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
+              - { name: title, label: العنوان, widget: string, required: true }
+              - { name: body, label: النص, widget: text, required: true }

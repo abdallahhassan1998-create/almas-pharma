@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vercel/
+node_modules/
+backups/
+data/sessions.json
+data/audit.log
