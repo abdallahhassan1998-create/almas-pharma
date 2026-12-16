@@ -175,6 +175,13 @@
         });
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
       reveals.forEach(function (el) { io.observe(el); });
+      /* fail-safe: if IntersectionObserver is throttled or never fires,
+         content must never stay invisible */
+      setTimeout(function () {
+        if (!document.querySelector('.reveal.is-in')) {
+          reveals.forEach(function (el) { el.classList.add('is-in'); });
+        }
+      }, 3000);
     }
   }
 
@@ -363,5 +370,26 @@
       .catch(function () {
         feed.innerHTML = '<div class="empty empty--full"><p class="m-0">' + feedEmpty[feedLang] + '</p></div>';
       });
+  }
+
+  /* ---------- hero: lightweight molecular field (particles.js, home only) ---------- */
+  var fxEl = document.getElementById('hero-fx');
+  if (fxEl && typeof window.particlesJS === 'function' && !reduce) {
+    window.particlesJS('hero-fx', {
+      particles: {
+        number: { value: window.innerWidth < 768 ? 26 : 52, density: { enable: true, value_area: 1200 } },
+        color: { value: ['#8FC0E8', '#C0A265'] },
+        shape: { type: 'circle' },
+        opacity: { value: 0.45, random: true, anim: { enable: true, speed: 0.35, opacity_min: 0.12, sync: false } },
+        size: { value: 2.4, random: true, anim: { enable: false } },
+        line_linked: { enable: true, distance: 130, color: '#5E8FBE', opacity: 0.28, width: 1 },
+        move: { enable: true, speed: 0.5, direction: 'none', random: true, straight: false, out_mode: 'out', bounce: false }
+      },
+      interactivity: {
+        detect_on: 'canvas',
+        events: { onhover: { enable: false }, onclick: { enable: false }, resize: true }
+      },
+      retina_detect: false
+    });
   }
 })();
