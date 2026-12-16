@@ -702,3 +702,4 @@ tbody tr:hover{background:var(--surface-2)}
 
 /* dark sections: body copy was --ink-600 on navy (2.21:1) — WCAG AA fix */
 .section--dark .section__head p{color:#B9CBDD}
+@media (min-width:1100px){ .header-actions .lang-switch{display:inline-flex} }

@@ -1,4 +1,7 @@
 {# components/header.njk — الشريط العلوي + الهيدر + القائمة + درج الموبايل #}
+{% set other = 'en' if lang == 'ar' else 'ar' %}
+{% set otherHref = '../' + other + '/' + page.slug + '.html' %}
+{% set otherLabel = 'English' if lang == 'ar' else 'العربية' %}
 {% set icon = {
   chevron: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>',
   arrow: '<svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
@@ -24,7 +27,7 @@
   <div class="topbar__right">
     <span class="topbar__badge">{{ shared.header.topbar.badge }}</span>
     <span class="topbar__sep"></span>
-    <a class="lang-top" href="{{ shared.header.topbar.lang.href }}" hreflang="{{ shared.header.topbar.lang.lang }}" lang="{{ shared.header.topbar.lang.lang }}" aria-label="{% if lang == 'ar' %}تغيير اللغة إلى الإنجليزية{% else %}Switch language to Arabic{% endif %}">{{ shared.header.topbar.lang.label }}{{ icon.globe | safe }}</a>
+    <a class="lang-top" href="{{ otherHref }}" hreflang="{{ other }}" lang="{{ other }}" aria-label="{% if lang == 'ar' %}تغيير اللغة إلى الإنجليزية{% else %}Switch language to Arabic{% endif %}">{{ otherLabel }}{{ icon.globe | safe }}</a>
   </div>
 </div></div>
 
@@ -53,7 +56,7 @@
 
   <div class="header-actions">
     <button class="icon-btn" type="button" data-search-open aria-label="{% if lang == 'ar' %}بحث{% else %}Search{% endif %}">{{ icon.search | safe }}</button>
-    <a class="lang-switch" href="{{ shared.header.topbar.lang.href }}" hreflang="{{ shared.header.topbar.lang.lang }}" lang="{{ shared.header.topbar.lang.lang }}">{{ shared.header.topbar.lang.label }}{{ icon.globe | safe }}</a>
+    <a class="lang-switch" href="{{ otherHref }}" hreflang="{{ other }}" lang="{{ other }}" aria-label="{% if lang == 'ar' %}تغيير اللغة إلى الإنجليزية{% else %}Switch language to Arabic{% endif %}"><span lang="{{ other }}">{{ otherLabel }}</span>{{ icon.globe | safe }}</a>
     <a class="btn btn--primary btn--sm" href="partnership-request.html">{% if lang == 'ar' %}طلب شراكة{% else %}Partnership request{% endif %}</a>
     <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="{% if lang == 'ar' %}فتح القائمة{% else %}Open menu{% endif %}">{{ icon.menu | safe }}</button>
   </div>
