@@ -1,0 +1,155 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "representation",
+  "status": "review",
+  "source": "site/ar/representation.html",
+  "meta": {
+    "title": "التمثيل الدوائي | ALMAS PHARMA",
+    "description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
+    "canonical": "https://almaspharma.com/ar/representation.html",
+    "og_title": "التمثيل الدوائي | ALMAS PHARMA",
+    "og_description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "التمثيل الدوائي"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "التمثيل الدوائي",
+      "lead": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد.",
+      "chips": [
+        "نطاق تمثيل مكتوب قبل البدء",
+        "تقرير دوري عن كل ملف"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-171-960.webp",
+        "alt": "التمثيل الدوائي — بيئة عمل صيدلانية",
+        "srcset": "/assets/img/pharma-171-480.webp 480w, /assets/img/pharma-171-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُنفَّذ هذه الخدمة",
+      "lead": "خدمات متكاملة تغطي دورة حياة المنتج الدوائي في السوق: من دراسة الجدوى التنظيمية إلى وصول المنتج إلى الصيدلية والمستشفى."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما تحصل عليه من هذه الخدمة",
+      "lead": "ثلاثة مخرجات ملموسة تُسلَّم للشريك في نهاية العمل."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "كيف تُسلَّم هذه الخدمة",
+      "lead": "مسار واحد من التحليل إلى قياس الأثر.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "تحليل الاحتياج",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "اختيار الخدمة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "خطة تنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "قياس الأثر",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الخدمات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "registration",
+          "title": "التسجيل الدوائي",
+          "text": "التسجيل الدوائي الدوائية ومتابعة الإجراءات التنظيمية مع الجهات المختصة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration.html"
+        },
+        {
+          "key": "scientific-marketing",
+          "title": "التسويق العلمي",
+          "text": "تسويق علمي مستند إلى المعلومات الدوائية الموثقة.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-marketing.html"
+        },
+        {
+          "key": "medical-promotion",
+          "title": "الترويج الطبي",
+          "text": "ترويج معرفي موجّه للقطاع الطبي وفق المعايير المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-promotion.html"
+        },
+        {
+          "key": "market-development",
+          "title": "تطوير الأسواق",
+          "text": "تطوير الأسواق وقنوات البيع والتوزيع في العراق والأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "market-development.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": [
+    {
+      "path": "sections[4].items[0].title",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    },
+    {
+      "path": "sections[4].items[0].text",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    }
+  ]
+}

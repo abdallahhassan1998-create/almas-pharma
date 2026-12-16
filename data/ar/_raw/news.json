@@ -1,0 +1,98 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "news",
+  "source": "site/ar/news.html",
+  "meta": {
+    "title": "الأخبار | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/news.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق. أخبار ومواد تعليمية ومصطلحات دوائية.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الأخبار | ALMAS PHARMA",
+      "og:description": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق. أخبار ومواد تعليمية ومصطلحات دوائية.",
+      "og:url": "https://almaspharma.com/ar/news.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الأخبار | ALMAS PHARMA",
+      "twitter:description": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق. أخبار ومواد تعليمية ومصطلحات دوائية.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأخبار"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق.",
+      "title": "الأخبار",
+      "chips": [
+        "نشر عبر لوحة الإدارة",
+        "مراجعة قبل الظهور"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "الأخبار — مؤتمر علمي",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "الأخبار",
+      "heading": "أحدث ما نُشر"
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "أقسام مرتبطة",
+      "heading": "أين تجد بقية المحتوى",
+      "items": [
+        {
+          "title": "الفعاليات",
+          "text": "الفعاليات والمؤتمرات ذات الصلة.",
+          "cta": "اقرأ المزيد",
+          "href": "events.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الإعلانات والتحديثات",
+          "text": "تحديثات قصيرة عن الخدمة والمواعيد.",
+          "cta": "اقرأ المزيد",
+          "href": "announcements.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المصطلحات الدوائية",
+          "text": "مسرد موحد للمصطلحات المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "glossary.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الأسئلة الشائعة",
+          "text": "إجابات عن الأسئلة المتكررة.",
+          "cta": "اقرأ المزيد",
+          "href": "faq.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

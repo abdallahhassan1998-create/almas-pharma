@@ -1,0 +1,454 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "home",
+  "source": "site/ar/home.html",
+  "meta": {
+    "title": "شركة الماس فارما | تمثيل وتسجيل وتوزيع الأدوية في العراق والأردن",
+    "canonical": "https://almaspharma.com/ar/home.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "مكتب علمي متخصص يربط المصانع العالمية بالأسواق المحلية عبر خدمات تسجيل وتوزيع وتسويق طبي متكامل.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "شركة الماس فارما | تمثيل وتسجيل وتوزيع الأدوية في العراق والأردن",
+      "og:description": "مكتب علمي متخصص يربط المصانع العالمية بالأسواق المحلية عبر خدمات تسجيل وتوزيع وتسويق طبي متكامل.",
+      "og:url": "https://almaspharma.com/ar/home.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "شركة الماس فارما | تمثيل وتسجيل وتوزيع الأدوية في العراق والأردن",
+      "twitter:description": "مكتب علمي متخصص يربط المصانع العالمية بالأسواق المحلية عبر خدمات تسجيل وتوزيع وتسويق طبي متكامل.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-181-960.webp"
+    }
+  },
+  "crumbs": [],
+  "blocks": [
+    {
+      "type": "hero",
+      "class": "hero hero--home",
+      "lead": "نربط الابتكار الدوائي العالمي باحتياجات السوق المحلي، عبر معايير علمية دقيقة وخدمات تسجيل وتوزيع متكاملة.",
+      "kicker": "ALMAS PHARMA · SCIENTIFIC BUREAU · بغداد، العراق",
+      "title": "الريادة في تمثيل وتسجيل الأدوية العالمية",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "ما نقدمه",
+          "href": "representation.html",
+          "variant": "btn btn--outline-light"
+        }
+      ],
+      "points": [
+        "مسار واحد من التسجيل إلى الصيدلية",
+        "محتوى علمي يخضع للمراجعة قبل النشر"
+      ],
+      "image": null
+    },
+    {
+      "type": "strip",
+      "class": "strip",
+      "items": [
+        {
+          "title": "بغداد، العراق",
+          "text": "مقر العمل"
+        },
+        {
+          "title": "العراق والأردن",
+          "text": "نطاق التغطية"
+        },
+        {
+          "title": "من التسجيل إلى التوزيع",
+          "text": "مسار متكامل"
+        },
+        {
+          "title": "محتوى مُراجع",
+          "text": "قبل النشر"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "ما نفعله",
+      "heading": "مسار واحد يغطي دورة حياة المنتج الدوائي",
+      "lead": "لا نبيع خدمة منفصلة، بل نربط التمثيل والتسجيل والتسويق العلمي والتوزيع في خطة واحدة قابلة للقياس.",
+      "items": [
+        {
+          "title": "التمثيل الدوائي",
+          "text": "تمثيل الشركات والمصانع بصلاحيات مكتوبة ونطاق محدد.",
+          "cta": "اقرأ المزيد",
+          "href": "representation.html",
+          "image": {
+            "src": "/assets/img/service-rep.webp",
+            "alt": "فريق طبي في غرفة عمليات ينظر إلى الكاميرا",
+            "srcset": "",
+            "sizes": "",
+            "width": "800",
+            "height": "800"
+          },
+          "tag": ""
+        },
+        {
+          "title": "تسجيل المنتجات",
+          "text": "تنظيم الملف التنظيمي ومتابعة الملاحظات حتى القرار.",
+          "cta": "اقرأ المزيد",
+          "href": "registration.html",
+          "image": {
+            "src": "/assets/img/service-reg.webp",
+            "alt": "كبسولات دوائية برتقالية وبيضاء بجوار عبوة",
+            "srcset": "",
+            "sizes": "",
+            "width": "800",
+            "height": "534"
+          },
+          "tag": ""
+        },
+        {
+          "title": "التسويق العلمي",
+          "text": "محتوى موجّه للطبيب والصيدلي بمصدر موثّق.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-marketing.html",
+          "image": {
+            "src": "/assets/img/service-mkt.webp",
+            "alt": "غرفة عمليات مجهزة بإضاءة ساطعة",
+            "srcset": "",
+            "sizes": "",
+            "width": "800",
+            "height": "450"
+          },
+          "tag": ""
+        },
+        {
+          "title": "التوزيع الدوائي",
+          "text": "تنسيق قنوات التوزيع وقياس التغطية الفعلية.",
+          "cta": "اقرأ المزيد",
+          "href": "distribution.html",
+          "image": {
+            "src": "/assets/img/pharma-1430-480.webp",
+            "alt": "مستودع أدوية منظّم برفوف عالية",
+            "srcset": "/assets/img/pharma-1430-480.webp 480w, /assets/img/pharma-1430-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 30vw",
+            "width": "480",
+            "height": "374"
+          },
+          "tag": ""
+        },
+        {
+          "title": "تطوير الأسواق",
+          "text": "قراءة الطلب والسعر والقناة قبل أي قرار دخول.",
+          "cta": "اقرأ المزيد",
+          "href": "market-development.html",
+          "image": {
+            "src": "/assets/img/pharma-0846-480.webp",
+            "alt": "منظر جوي لمدينة ومبانٍ تجارية",
+            "srcset": "/assets/img/pharma-0846-480.webp 480w, /assets/img/pharma-0846-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 30vw",
+            "width": "480",
+            "height": "272"
+          },
+          "tag": ""
+        },
+        {
+          "title": "الامتثال واليقظة",
+          "text": "متابعة الالتزام التنظيمي وسلامة المعلومة الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "compliance.html",
+          "image": {
+            "src": "/assets/img/pharma-191-480.webp",
+            "alt": "فنيون في غرفة نظيفة بمعايير تصنيع دوائي",
+            "srcset": "/assets/img/pharma-191-480.webp 480w, /assets/img/pharma-191-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 30vw",
+            "width": "480",
+            "height": "270"
+          },
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--dark",
+      "eyebrow": "العمق العلمي",
+      "heading": "ثلاث ركائز تجعلنا مرجعًا موثوقًا",
+      "lead": "كل توصية نبنيها على مراجعة علمية وقراءة تنظيمية، لا على تقدير شخصي.",
+      "items": [
+        {
+          "title": "البحث والتطوير",
+          "text": "مراجعة أدبية وتقييم فجوات قبل أي قرار استثماري.",
+          "cta": "",
+          "href": "",
+          "image": {
+            "src": "/assets/img/pharma-0952-480.webp",
+            "alt": "باحث في مختبر أثناء إعداد التجربة",
+            "srcset": "/assets/img/pharma-0952-480.webp 480w, /assets/img/pharma-0952-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 31vw",
+            "width": "480",
+            "height": "359"
+          },
+          "tag": "R&amp;D"
+        },
+        {
+          "title": "الدراسات السريرية",
+          "text": "قراءة نقدية للبيانات والنتائج قبل بناء الرسائل العلمية.",
+          "cta": "",
+          "href": "",
+          "image": {
+            "src": "/assets/img/pharma-684-480.webp",
+            "alt": "باحثة تفحص عينة في مختبر سريري",
+            "srcset": "/assets/img/pharma-684-480.webp 480w, /assets/img/pharma-684-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 31vw",
+            "width": "480",
+            "height": "320"
+          },
+          "tag": "CLINICAL"
+        },
+        {
+          "title": "الاعتماد العالمي",
+          "text": "توافق مع متطلبات التسجيل والجودة في الأسواق المستهدفة.",
+          "cta": "",
+          "href": "",
+          "image": {
+            "src": "/assets/img/pharma-443-480.webp",
+            "alt": "تحليل عينات على جهاز مختبري بمعايير جودة",
+            "srcset": "/assets/img/pharma-443-480.webp 480w, /assets/img/pharma-443-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 31vw",
+            "width": "480",
+            "height": "270"
+          },
+          "tag": "GLOBAL"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "class": "section",
+      "eyebrow": "كيف نعمل",
+      "heading": "أربع مراحل، مخرَج مكتوب في نهاية كل واحدة",
+      "lead": "الانتظام في الإجراءات هو ما يحمي الملف ويقصّر زمن الوصول إلى السوق.",
+      "items": [
+        {
+          "title": "فهم الملف",
+          "text": "مراجعة الوثائق والمواصفات والاستطباب، وتحديد ما هو ناقص قبل أي إرسال.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "بناء المسار التنظيمي",
+          "text": "تحديد المتطلبات والجهات والمواعيد، وتجهيز الملف بالترتيب الصحيح.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تعريف السوق",
+          "text": "تحديد الجمهور الطبي وقنوات التوزيع والسعر المرجعي قبل الانطلاق.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "قياس الأثر",
+          "text": "تقرير دوري يبيّن التغطية وما تحقق والمعوقات والقرار المطلوب.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "strip",
+      "class": "section section--tight section--dark",
+      "eyebrow": "الحضور",
+      "heading": "حيث نعمل",
+      "items": [
+        {
+          "title": "بغداد",
+          "text": "مقر العمل والانطلاق"
+        },
+        {
+          "title": "العراق",
+          "text": "السوق الأساسي"
+        },
+        {
+          "title": "الأردن",
+          "text": "بوابة إقليمية"
+        },
+        {
+          "title": "مسار واحد",
+          "text": "من التسجيل إلى التوزيع"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--dark section--tight",
+      "lead": "تغطية عبر قنوات متعددة، مع التزام تنظيمي صارم في كل مرحلة.",
+      "items": [
+        {
+          "title": "السوق العراقي",
+          "text": "تغطية عبر قنوات متعددة، مع التزام تنظيمي صارم في كل مرحلة.",
+          "cta": "اقرأ المزيد",
+          "href": "iraq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "السوق الأردني",
+          "text": "سوق منظم يُستخدم كبوابة للتوسع الإقليمي المدروس.",
+          "cta": "اقرأ المزيد",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "المحفظة",
+      "heading": "دليل منتجات يعرض ما لدينا عنه بيانات موثقة فقط",
+      "lead": "تُضاف المنتجات والتصنيفات من لوحة الإدارة وتظهر هنا مباشرة، مع بحث بالاسم أو المادة الفعالة أو التصنيف.",
+      "items": [
+        {
+          "title": "دليل المنتجات",
+          "text": "استعرض كل ما نُشر من منتجات في مكان واحد.",
+          "cta": "اقرأ المزيد",
+          "href": "products-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التصنيفات العلاجية",
+          "text": "تنظيم المنتجات حسب الفئة والتخصص.",
+          "cta": "اقرأ المزيد",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "البحث والتصفية",
+          "text": "ابحث بالاسم أو المادة الفعالة أو الشكل الصيدلاني.",
+          "cta": "اقرأ المزيد",
+          "href": "product-search.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "القطاع الطبي",
+      "heading": "لكل جمهور مادة تناسبه",
+      "lead": "الطبيب والصيدلي والمستشفى يقرأون الشيء نفسه بطريقة مختلفة، لذلك نفصل المحتوى ونراجع كل نسخة قبل نشرها.",
+      "items": [
+        {
+          "title": "للأطباء",
+          "text": "الاستطباب والجرعة والتحذيرات بمصدر واضح.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للصيادلة",
+          "text": "الشكل الصيدلاني والتخزين والبدائل.",
+          "cta": "اقرأ المزيد",
+          "href": "for-pharmacists.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للمستشفيات",
+          "text": "وثائق التوريد والمواصفات وظروف النقل.",
+          "cta": "اقرأ المزيد",
+          "href": "for-hospitals.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الموارد العلمية",
+          "text": "مراجع معلنة ومواد تعليمية محدودة المصدر.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-resources.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "عن الشركة",
+      "heading": "مكتب علمي لا وسيط تجاري",
+      "lead": "ALMAS PHARMA يعمل من بغداد على تمثيل الشركات والمصانع الدوائية وتطوير حضورها في السوق العراقي والأردني. الفكرة الأساسية أن يمثّل المكتب المصنّع بصدق، لا أن يكتفي بنقل الطلبيات."
+    },
+    {
+      "type": "quote",
+      "class": "section section--tight",
+      "text": "التمثيل الدوائي مسؤولية علمية قبل أن يكون فرصة تجارية؛ وكل معلومة ننشرها يجب أن تصمد أمام سؤال الطبيب.",
+      "cite": "فلسفة العمل في ALMAS PHARMA"
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "آخر المستجدات",
+      "heading": "الأخبار والتحديثات"
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "لنبدأ بحوار واضح",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي — أو تواصل مباشرة عبر واتساب.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "class": "section",
+      "eyebrow": "أسئلة متكررة",
+      "heading": "أسئلة تصلنا كثيرًا",
+      "lead": "إجابات مباشرة، وبلا وعود لا يمكن قياسها.",
+      "items": [
+        {
+          "q": "ما الذي يقدمه ALMAS PHARMA لشركة أدوية تريد دخول العراق؟",
+          "a": "تمثيل مؤسسي يبدأ بتقييم الملف والجدوى التنظيمية، ثم التسجيل، ثم بناء مسار السوق والتوزيع، مع تقارير دورية. النطاق يُكتب قبل البدء فلا توجد صلاحيات ضمنية."
+        },
+        {
+          "q": "هل تعملون خارج العراق؟",
+          "a": "نعم، نعمل أيضًا في السوق الأردني بوصفه بوابة إقليمية. لكل سوق متطلبات تسجيل وتسعير مختلفة، لذلك تُدرَس كل حالة على حدة."
+        },
+        {
+          "q": "كيف أطلب معلومات عن منتج دوائي؟",
+          "a": "عبر نموذج طلب المعلومات أو البريد الرسمي. نطلب اسم المنتج وسؤالك وصفتك المهنية، لأن الرد يختلف بين الطبيب والصيدلي والمستشفى."
+        },
+        {
+          "q": "هل الموقع يقدم استشارة طبية؟",
+          "a": "لا. المحتوى تعريفي ومهني، ولا يُعد بديلًا عن التقييم الطبي أو النشرة المعتمدة للمنتج."
+        }
+      ]
+    }
+  ]
+}

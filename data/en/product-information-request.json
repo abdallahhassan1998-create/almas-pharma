@@ -1,0 +1,120 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "product-information-request",
+  "status": "review",
+  "source": "site/en/product-information-request.html",
+  "meta": {
+    "title": "Product Information Request | ALMAS PHARMA",
+    "description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+    "canonical": "https://almaspharma.com/en/product-information-request.html",
+    "og_title": "Product Information Request | ALMAS PHARMA",
+    "og_description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Contact Us",
+    "Product Information Request"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Product Information Request",
+      "lead": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+      "chips": [
+        "A precise question",
+        "Verification of professional role"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "Product Information Request — hospital pharmacy",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Information request",
+      "key": "cta",
+      "title": "Request scientific information about a product",
+      "lead": "State the product name and your question precisely, plus your professional role (physician, pharmacist, hospital). The answer differs by audience.",
+      "items": [
+        {
+          "key": "tel_9647710557972",
+          "title": "Phone / WhatsApp",
+          "text": "+964 771 055 7972",
+          "href": "tel:+9647710557972"
+        },
+        {
+          "key": "mailto_info_almaspharma_com",
+          "title": "Email address",
+          "text": "info@almaspharma.com",
+          "href": "mailto:info@almaspharma.com"
+        },
+        {
+          "key": "9647710557972",
+          "title": "WhatsApp",
+          "text": "+964 771 055 7972",
+          "href": "https://wa.me/9647710557972"
+        },
+        {
+          "key": "item_4",
+          "title": "Office",
+          "text": "Baghdad, Iraq"
+        },
+        {
+          "key": "item_5",
+          "title": "Working hours",
+          "text": "Sunday – Thursday · 9:00 – 17:00"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "We do not provide individual medical advice or therapeutic recommendations. Answers are limited to approved scientific information and available references."
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Before requesting",
+      "key": "facts_2",
+      "title": "Help us answer precisely",
+      "items": [
+        {
+          "key": "product-search",
+          "title": "Search the directory",
+          "text": "The information may already be published in the product directory.",
+          "cta": "Read more",
+          "href": "product-search.html"
+        },
+        {
+          "key": "scientific-leaflets",
+          "title": "Scientific leaflet",
+          "text": "The approved reference for product information.",
+          "cta": "Read more",
+          "href": "scientific-leaflets.html"
+        },
+        {
+          "key": "pharmacovigilance",
+          "title": "Pharmacovigilance",
+          "text": "To report an adverse effect, use this channel.",
+          "cta": "Read more",
+          "href": "pharmacovigilance.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

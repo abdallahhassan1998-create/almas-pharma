@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "vision-mission",
+  "source": "site/ar/vision-mission.html",
+  "meta": {
+    "title": "الرؤية والرسالة | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/vision-mission.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الرؤية والرسالة | ALMAS PHARMA",
+      "og:description": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه.",
+      "og:url": "https://almaspharma.com/ar/vision-mission.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0846-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الرؤية والرسالة | ALMAS PHARMA",
+      "twitter:description": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0846-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "من نحن",
+    "الرؤية والرسالة"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه.",
+      "title": "الرؤية والرسالة",
+      "chips": [
+        "قرار مبني على بيانات لا على تقديرات",
+        "شفافية في حدود ما نستطيع تقديمه"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0846-960.webp",
+        "alt": "الرؤية والرسالة — بيئة عمل مؤسسية",
+        "srcset": "/assets/img/pharma-0846-480.webp 480w, /assets/img/pharma-0846-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "544"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف يظهر ذلك في العمل المؤسسي",
+      "lead": "مكتب علمي دوائي يعمل من بغداد، ويبني جسرًا مباشرًا بين المصنّع الدوائي والسوق المحلي: تمثيل، تسجيل، تسويق علمي، وتوزيع منضبط."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "المحاور الثلاثة في الملف المؤسسي",
+      "lead": "ما نتولاه فعليًا في هذا الجانب، وليس ما نعلنه فقط."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "كيف يسير الملف مؤسسيًا",
+      "lead": "أربع مراحل بمسؤول محدد في كل واحدة.",
+      "items": [
+        {
+          "title": "تقييم الملف",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "بناء المسار التنظيمي",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تعريف السوق",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "متابعة الأداء",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في الشركة",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "الرئيسية",
+          "text": "منصة التعريف بجهود الشركة في مجال التمثيل الدوائي والتسويق العلمي.",
+          "cta": "اقرأ المزيد",
+          "href": "home.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "من نحن",
+          "text": "تعريف بـ ALMAS PHARMA Scientific Bureau ومقرها بغداد.",
+          "cta": "اقرأ المزيد",
+          "href": "about.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "القيم والمبادئ",
+          "text": "القيم المؤسسية المستمدة من شعار العلم والشراكة وصحة أفضل.",
+          "cta": "اقرأ المزيد",
+          "href": "values.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الإدارة والقيادة",
+          "text": "قيادة الدكتور رضا الساعدي، الرئيس التنفيذي والمؤسس.",
+          "cta": "اقرأ المزيد",
+          "href": "leadership.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

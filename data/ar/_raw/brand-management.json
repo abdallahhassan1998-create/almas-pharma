@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "brand-management",
+  "source": "site/ar/brand-management.html",
+  "meta": {
+    "title": "إدارة العلامات | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/brand-management.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "إدارة العلامات | ALMAS PHARMA",
+      "og:description": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+      "og:url": "https://almaspharma.com/ar/brand-management.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "إدارة العلامات | ALMAS PHARMA",
+      "twitter:description": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-669-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "دليل المنتجات",
+    "إدارة العلامات"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة.",
+      "title": "إدارة العلامات",
+      "chips": [
+        "هوية بصرية موحدة",
+        "رسالة لا تتجاوز المعلومة المعتمدة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-669-960.webp",
+        "alt": "إدارة العلامات — منتجات دوائية",
+        "srcset": "/assets/img/pharma-669-480.webp 480w, /assets/img/pharma-669-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "703"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تُعرض بيانات المنتج",
+      "lead": "نتعامل مع بيانات المنتج الدوائي بوصفها أمانة: الاسم، المادة الفعالة، الشكل الصيدلاني، والمصدر — كلها تُوثّق قبل أن تُنشر."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما تجده في هذا القسم",
+      "lead": "بيانات منظمة تُقرأ بسرعة من الطبيب والصيدلي والمشتري."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "من البيانات إلى النشر",
+      "lead": "أربع خطوات تحمي دقة المعلومة.",
+      "items": [
+        {
+          "title": "استلام البيانات",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التحقق",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التصنيف",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشر والتحديث",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في المنتجات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "دليل المنتجات",
+          "text": "دليل منظم لملفات المنتجات الدوائية التي يمكن إدارة محفظتها.",
+          "cta": "اقرأ المزيد",
+          "href": "products-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التصنيفات العلاجية",
+          "text": "تصنيف المنتجات وفق الفئة العلاجية والتخصص الطبي.",
+          "cta": "اقرأ المزيد",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الأشكال الصيدلانية",
+          "text": "عرض الأشكال الصيدلانية ضمن دليل المنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "dosage-forms.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المواد الفعالة",
+          "text": "ربط المنتجات بالمادة الفعالة وبياناتها العلمية.",
+          "cta": "اقرأ المزيد",
+          "href": "active-ingredients.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

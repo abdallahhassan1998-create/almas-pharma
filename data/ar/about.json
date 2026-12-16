@@ -1,0 +1,145 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "about",
+  "status": "review",
+  "source": "site/ar/about.html",
+  "meta": {
+    "title": "من نحن | ALMAS PHARMA",
+    "description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
+    "canonical": "https://almaspharma.com/ar/about.html",
+    "og_title": "من نحن | ALMAS PHARMA",
+    "og_description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "من نحن"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "من نحن",
+      "lead": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني.",
+      "chips": [
+        "تمثيل مؤسسي لا وساطة عابرة",
+        "معرفة عملية بقنوات التوريد والتوزيع"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "من نحن — بيئة عمل مؤسسية",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "من نحن",
+      "key": "intro",
+      "title": "مكتب علمي دوائي في بغداد",
+      "lead": "ALMAS PHARMA مكتب علمي دوائي متخصص في تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردن، ويغطي سلسلة العمل من تقييم الملف حتى وصول المنتج إلى قنوات التوزيع."
+    },
+    {
+      "type": "section",
+      "eyebrow": "ما يميزنا",
+      "key": "differentiators",
+      "title": "أربعة التزامات نُسأل عنها",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "نطاق مكتوب",
+          "text": "لا توجد صلاحيات ضمنية؛ كل حق ومسؤولية مكتوب قبل البدء."
+        },
+        {
+          "key": "item_2",
+          "title": "مصدر موثّق",
+          "text": "أي معلومة دوائية تُنشر ترتبط بوثيقة مرجعية يمكن الرجوع إليها."
+        },
+        {
+          "key": "item_3",
+          "title": "قياس لا انطباع",
+          "text": "نقيس التغطية والحركة والزمن بدل الاكتفاء بتقارير وصفية."
+        },
+        {
+          "key": "item_4",
+          "title": "تقدير زمني واقعي",
+          "text": "نعطي تقديرًا يمكن الالتزام به، ونعلن أي تغيّر مبكرًا."
+        }
+      ]
+    },
+    {
+      "type": "strip",
+      "eyebrow": "بنظرة سريعة",
+      "key": "facts",
+      "title": "حقائق عن العمل",
+      "items": [
+        {
+          "key": "item_1",
+          "value": "بغداد",
+          "label": "مقر العمل"
+        },
+        {
+          "key": "item_2",
+          "value": "2",
+          "label": "سوقان أساسيان: العراق والأردن"
+        },
+        {
+          "key": "item_3",
+          "value": "10",
+          "label": "مجالات عمل دوائية"
+        },
+        {
+          "key": "item_4",
+          "value": "AR/EN",
+          "label": "محتوى بلغتين"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "القيادة",
+      "key": "leadership",
+      "title": "من يقود العمل",
+      "lead": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو.",
+      "items": [
+        {
+          "key": "leadership",
+          "title": "الإدارة والقيادة",
+          "text": "من يقود الملفات والقرارات التنظيمية والتجارية.",
+          "cta": "اقرأ المزيد",
+          "href": "leadership.html"
+        },
+        {
+          "key": "methodology",
+          "title": "منهجية العمل",
+          "text": "أربع مراحل ومخرَج مكتوب لكل واحدة.",
+          "cta": "اقرأ المزيد",
+          "href": "methodology.html"
+        },
+        {
+          "key": "quality-commitment",
+          "title": "الالتزام بالجودة",
+          "text": "مراجعة مستقلة قبل النشر وليس بعده.",
+          "cta": "اقرأ المزيد",
+          "href": "quality-commitment.html"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "key": "quote",
+      "text": "لا نُعِد بما لا نستطيع قياسه، ولا ننشر ما لا نستطيع إثباته.",
+      "cite": "مبدأ العمل"
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

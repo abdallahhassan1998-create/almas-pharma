@@ -1,0 +1,142 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "partners-overview",
+  "status": "review",
+  "source": "site/ar/partners-overview.html",
+  "meta": {
+    "title": "الشركاء والمصانع | ALMAS PHARMA",
+    "description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+    "canonical": "https://almaspharma.com/ar/partners-overview.html",
+    "og_title": "الشركاء والمصانع | ALMAS PHARMA",
+    "og_description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الشركاء والمصانع"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "الشركاء والمصانع",
+      "lead": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية.",
+      "chips": [
+        "دور محدد لكل شريك",
+        "تواصل عبر مرجع واحد"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "الشركاء والمصانع — اجتماع عمل علمي",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُدار هذه الشراكة",
+      "lead": "الشراكة عندنا عقد واضح: صلاحيات محددة، التزامات متبادلة، وتقارير دورية تُظهر ما أُنجز وما هو متوقع."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما يشمله التعاون",
+      "lead": "التزامات متبادلة مكتوبة، لكل طرف دور واضح."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من الطلب إلى الشراكة",
+      "lead": "أربع مراحل واضحة قبل التوقيع وبعده.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "طلب التمثيل",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "التقييم المتبادل",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التوقيع والانطلاق",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "الدعم المستمر",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الشركاء",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "representation-request",
+          "title": "طلب التمثيل",
+          "text": "تقديم طلب لتمثيل شركة أو مصنع دوائي.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-request.html"
+        },
+        {
+          "key": "agency-model",
+          "title": "نموذج الوكالة",
+          "text": "شرح نموذج الوكالة الدوائية وآلية عمله.",
+          "cta": "اقرأ المزيد",
+          "href": "agency-model.html"
+        },
+        {
+          "key": "due-diligence",
+          "title": "تقييم الشركاء",
+          "text": "تقييم الشركاء المحتملين قبل بدء التعاون.",
+          "cta": "اقرأ المزيد",
+          "href": "due-diligence.html"
+        },
+        {
+          "key": "partner-onboarding",
+          "title": "انضمام الشركاء",
+          "text": "خطوات انضمام الشريك إلى شبكة العمل.",
+          "cta": "اقرأ المزيد",
+          "href": "partner-onboarding.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

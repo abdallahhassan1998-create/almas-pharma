@@ -1,0 +1,223 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "glossary",
+  "source": "site/ar/glossary.html",
+  "meta": {
+    "title": "المصطلحات الدوائية | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/glossary.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي. أخبار ومواد تعليمية ومصطلحات دوائية.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "المصطلحات الدوائية | ALMAS PHARMA",
+      "og:description": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي. أخبار ومواد تعليمية ومصطلحات دوائية.",
+      "og:url": "https://almaspharma.com/ar/glossary.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1143-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "المصطلحات الدوائية | ALMAS PHARMA",
+      "twitter:description": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي. أخبار ومواد تعليمية ومصطلحات دوائية.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1143-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأخبار",
+    "المصطلحات الدوائية"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي.",
+      "title": "المصطلحات الدوائية",
+      "chips": [
+        "مصطلح واحد لكل مفهوم",
+        "مقابل إنجليزي موحد"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1143-960.webp",
+        "alt": "المصطلحات الدوائية — مؤتمر علمي",
+        "srcset": "/assets/img/pharma-1143-480.webp 480w, /assets/img/pharma-1143-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسرد",
+      "heading": "مصطلحات دوائية شائعة",
+      "lead": "تعريفات مختصرة بصياغة موحدة تفيد الفرق التجارية والعلمية.",
+      "items": [
+        {
+          "title": "المادة الفعالة Active ingredient",
+          "text": "المكوّن الذي يحمل الأثر العلاجي في المنتج الدوائي.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الشكل الصيدلاني Dosage form",
+          "text": "الصيغة التي يُقدَّم بها الدواء: قرص، كبسولة، شراب، حقن.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الاسم التجاري Brand name",
+          "text": "الاسم الذي يُسوَّق به المنتج من قِبل الشركة المالكة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الاسم العلمي Generic name",
+          "text": "اسم المادة الفعالة المعتمد علميًا، ويُستخدم للمقارنة بين المنتجات.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الاستطباب Indication",
+          "text": "الحالة أو المرض الذي أُجيز استخدام الدواء لعلاجه.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "مضاد الاستطباب Contraindication",
+          "text": "حالة يمنع فيها استخدام الدواء لاحتمال ضرر أكبر من النفع.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الجرعة Dose",
+          "text": "الكمية المحددة من الدواء التي تُعطى في المرة الواحدة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الجرعة اليومية Daily dose",
+          "text": "مجموع الجرعات التي يتلقاها المريض خلال 24 ساعة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التداخل الدوائي Drug interaction",
+          "text": "تأثير دواء على آخر عند استخدامهما معًا.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الأثر الجانبي Adverse effect",
+          "text": "أثر غير مرغوب يظهر بعد استخدام الدواء بالجرعة المعتادة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "اليقظة الدوائية Pharmacovigilance",
+          "text": "نشاط رصد وتوثيق الآثار الجانبية والإبلاغ عنها.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الملف التنظيمي Registration dossier",
+          "text": "مجموعة الوثائق التي تُقدَّم للجهة المختصة لتسجيل المنتج.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشرة الدوائية Package leaflet",
+          "text": "المعلومات المكتوبة المرفقة بالمنتج والموجهة للمريض.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "ملخص خصائص المنتج Summary of product characteristics",
+          "text": "الوثيقة العلمية المرجعية التي تصف المنتج للأطباء.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسعير المرجعي Reference pricing",
+          "text": "سعر يُعتمد للمقارنة عند تحديد سعر المنتج.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التغطية Coverage",
+          "text": "نسبة الصيدليات أو المستشفيات التي يصلها المنتج فعليًا.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "سلسلة التبريد Cold chain",
+          "text": "ظروف تخزين ونقل مضبوطة حراريًا لمنتجات تحتاج ذلك.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "صلاحية المنتج Shelf life",
+          "text": "المدة التي يحتفظ فيها المنتج بمواصفاته ضمن ظروف تخزين محددة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التوزيع Distribution",
+          "text": "نقل المنتج من المستودع إلى نقاط البيع أو الاستخدام.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "سحب المنتج Product recall",
+          "text": "إجراء لسحب تشغيلة أو منتج من السوق لسبب يتعلق بالسلامة أو الجودة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ],
+      "note": "المصطلح والتعريف"
+    }
+  ]
+}

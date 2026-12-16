@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "import-supply",
+  "source": "site/ar/import-supply.html",
+  "meta": {
+    "title": "الاستيراد والتوريد | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/import-supply.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الاستيراد والتوريد | ALMAS PHARMA",
+      "og:description": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+      "og:url": "https://almaspharma.com/ar/import-supply.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1430-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الاستيراد والتوريد | ALMAS PHARMA",
+      "twitter:description": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1430-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "التمثيل الدوائي",
+    "الاستيراد والتوريد"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول.",
+      "title": "الاستيراد والتوريد",
+      "chips": [
+        "وثائق الشحنة كاملة قبل الطلب",
+        "تتبع من المصدر إلى المستودع"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1430-960.webp",
+        "alt": "الاستيراد والتوريد — بيئة عمل صيدلانية",
+        "srcset": "/assets/img/pharma-1430-480.webp 480w, /assets/img/pharma-1430-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "748"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تُنفَّذ هذه الخدمة",
+      "lead": "خدمات متكاملة تغطي دورة حياة المنتج الدوائي في السوق: من دراسة الجدوى التنظيمية إلى وصول المنتج إلى الصيدلية والمستشفى."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما تحصل عليه من هذه الخدمة",
+      "lead": "ثلاثة مخرجات ملموسة تُسلَّم للشريك في نهاية العمل."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "كيف تُسلَّم هذه الخدمة",
+      "lead": "مسار واحد من التحليل إلى قياس الأثر.",
+      "items": [
+        {
+          "title": "تحليل الاحتياج",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "اختيار الخدمة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "خطة تنفيذ",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "قياس الأثر",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في الخدمات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "التمثيل الدوائي",
+          "text": "تمثيل شركات ومصانع الأدوية العالمية لدى الجهات والأسواق المحلية.",
+          "cta": "اقرأ المزيد",
+          "href": "representation.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تسجيل المنتجات",
+          "text": "تسجيل المنتجات الدوائية ومتابعة الإجراءات التنظيمية مع الجهات المختصة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسويق العلمي",
+          "text": "تسويق علمي مستند إلى المعلومات الدوائية الموثقة.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-marketing.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الترويج الطبي",
+          "text": "ترويج معرفي موجّه للقطاع الطبي وفق المعايير المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-promotion.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

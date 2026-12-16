@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "methodology",
+  "status": "review",
+  "source": "site/en/methodology.html",
+  "meta": {
+    "title": "Methodology | ALMAS PHARMA",
+    "description": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward…",
+    "canonical": "https://almaspharma.com/en/methodology.html",
+    "og_title": "Methodology | ALMAS PHARMA",
+    "og_description": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-343-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "About Us",
+    "Methodology"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Methodology",
+      "lead": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward before closing the previous stage.",
+      "chips": [
+        "One owner per stage",
+        "Written outputs at the end of every stage"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-343-960.webp",
+        "alt": "Methodology — corporate environment",
+        "srcset": "/assets/img/pharma-343-480.webp 480w, /assets/img/pharma-343-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this shows up in institutional practice",
+      "lead": "A scientific bureau working from Baghdad, building a direct bridge between pharmaceutical manufacturers and the local market: representation, registration, scientific marketing and disciplined distribution."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "The three axes of the institutional file",
+      "lead": "What we actually handle here, not only what we announce."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "How the file moves institutionally",
+      "lead": "Four stages, each with a named owner.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Assessment of the file",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Building the regulatory path",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Market introduction",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Performance follow-up",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Company",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "home",
+          "title": "Home",
+          "text": "A gateway presenting the company&#x27;s work in pharmaceutical representation and scientific marketing.",
+          "cta": "Read more",
+          "href": "home.html"
+        },
+        {
+          "key": "about",
+          "title": "About Us",
+          "text": "An introduction to ALMAS PHARMA Scientific Bureau, headquartered in Baghdad.",
+          "cta": "Read more",
+          "href": "about.html"
+        },
+        {
+          "key": "vision-mission",
+          "title": "Vision &amp; Mission",
+          "text": "A vision and mission grounded in science, partnership and better health.",
+          "cta": "Read more",
+          "href": "vision-mission.html"
+        },
+        {
+          "key": "values",
+          "title": "Values &amp; Principles",
+          "text": "Institutional values derived from the motto of science, partnership and better health.",
+          "cta": "Read more",
+          "href": "values.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

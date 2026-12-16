@@ -1,0 +1,99 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "careers",
+  "status": "review",
+  "source": "site/en/careers.html",
+  "meta": {
+    "title": "Careers | ALMAS PHARMA",
+    "description": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver. Phone +964 771 055 7972 and official…",
+    "canonical": "https://almaspharma.com/en/careers.html",
+    "og_title": "Careers | ALMAS PHARMA",
+    "og_description": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver. Phone +964 771 055 7972 and official…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Contact Us",
+    "Careers"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Careers",
+      "lead": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver.",
+      "chips": [
+        "Precision before speed",
+        "Apply via the official email"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "Careers — hospital pharmacy",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Careers",
+      "key": "process",
+      "title": "How to join the team",
+      "lead": "We look for precise people, not hasty ones. Pharmaceutical work does not tolerate guesswork.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Choose the area",
+          "text": "Regulatory, scientific, commercial or operational — specify where you can genuinely add value."
+        },
+        {
+          "key": "item_2",
+          "title": "Send a short CV",
+          "text": "A two-page CV and a note explaining what you have delivered, not what you wish for."
+        },
+        {
+          "key": "item_3",
+          "title": "Initial review",
+          "text": "We review fit for the area, and answer every application clearly."
+        },
+        {
+          "key": "item_4",
+          "title": "Interview",
+          "text": "A short technical interview measuring precision in handling information."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "There are currently no advertised vacancies with titles or numbers. Applications are speculative, kept in the candidate record, and sent to ridha@almaspharma.com."
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Send your CV",
+      "lead": "Write in the subject line: Application — the area you are targeting.",
+      "actions": [
+        {
+          "label": "Official email",
+          "href": "mailto:ridha@almaspharma.com"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

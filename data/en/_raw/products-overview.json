@@ -1,0 +1,127 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "products-overview",
+  "source": "site/en/products-overview.html",
+  "meta": {
+    "title": "Product Directory | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/products-overview.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Product Directory | ALMAS PHARMA",
+      "og:description": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+      "og:url": "https://almaspharma.com/en/products-overview.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Product Directory | ALMAS PHARMA",
+      "twitter:description": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1132-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+      "title": "Product Directory",
+      "chips": [
+        "Documented data before display",
+        "Immediate update from the admin panel"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1132-960.webp",
+        "alt": "Product Directory — pharmaceutical products",
+        "srcset": "/assets/img/pharma-1132-480.webp 480w, /assets/img/pharma-1132-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Product directory",
+      "heading": "Search published products",
+      "lead": "This list is managed from the admin panel. Every product added appears here automatically with its data: name, category, active ingredient and dosage form.",
+      "paragraphs": [
+        "Results: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Browse by",
+      "heading": "Other ways to reach a product",
+      "items": [
+        {
+          "title": "Therapeutic categories",
+          "text": "Search by therapeutic class and specialty.",
+          "cta": "Read more",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Dosage forms",
+          "text": "Tablet, capsule, syrup, injection and more.",
+          "cta": "Read more",
+          "href": "dosage-forms.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Active ingredients",
+          "text": "Linking the product to its active ingredient data.",
+          "cta": "Read more",
+          "href": "active-ingredients.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific leaflets",
+          "text": "The scientific file linked to each product.",
+          "cta": "Read more",
+          "href": "scientific-leaflets.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "We do not display a product without documented data. If a product is not listed, it has not been published yet; you can request information through the dedicated form."
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Did not find what you were looking for?",
+      "lead": "Send the product name or active ingredient and we will confirm whether the data is available.",
+      "actions": [
+        {
+          "label": "Request product information",
+          "href": "product-information-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

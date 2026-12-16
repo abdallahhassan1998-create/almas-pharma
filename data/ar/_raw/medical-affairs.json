@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "medical-affairs",
+  "source": "site/ar/medical-affairs.html",
+  "meta": {
+    "title": "الشؤون الطبية | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/medical-affairs.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الشؤون الطبية | ALMAS PHARMA",
+      "og:description": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "og:url": "https://almaspharma.com/ar/medical-affairs.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الشؤون الطبية | ALMAS PHARMA",
+      "twitter:description": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل",
+    "الشؤون الطبية"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي.",
+      "title": "الشؤون الطبية",
+      "chips": [
+        "رد موثق بمصدر",
+        "لا استشارة فردية عبر الموقع"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "الشؤون الطبية — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "title": "الاستلام",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التنفيذ",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الإغلاق",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "آلية التمثيل",
+          "text": "خطوات التمثيل الدوائي من التقييم حتى التنفيذ.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-process.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "ملف التسجيل",
+          "text": "تنظيم ملف التسجيل والوثائق المطلوبة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration-dossier.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشرة والملفات العلمية",
+          "text": "إعداد النشرة الدوائية والملفات العلمية الخاصة بالمنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "labeling-artwork.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "هل هذا ما تبحث عنه؟",
+      "lead": "استخدم القناة الرسمية للتواصل مع الفريق المختص، وسيُخصص مرجع واحد لطلبك.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

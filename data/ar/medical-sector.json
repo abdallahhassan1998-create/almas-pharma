@@ -1,0 +1,135 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "medical-sector",
+  "status": "review",
+  "source": "site/ar/medical-sector.html",
+  "meta": {
+    "title": "القطاع الطبي | ALMAS PHARMA",
+    "description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+    "canonical": "https://almaspharma.com/ar/medical-sector.html",
+    "og_title": "القطاع الطبي | ALMAS PHARMA",
+    "og_description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "القطاع الطبي"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "القطاع الطبي",
+      "lead": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه.",
+      "chips": [
+        "مادة لكل جمهور",
+        "مراجعة علمية قبل العرض"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "القطاع الطبي — فريق طبي",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "الجمهور",
+      "key": "audience",
+      "title": "محتوى مخصص لكل جمهور طبي",
+      "lead": "نفس المنتج يُقرأ بشكل مختلف من الطبيب والصيدلي والمستشفى. لذلك نفصل المادة ونراجعها قبل النشر.",
+      "items": [
+        {
+          "key": "for-physicians",
+          "title": "للأطباء",
+          "text": "الاستطباب، الجرعة، التحذيرات، والتداخلات بمصدر واضح.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html"
+        },
+        {
+          "key": "for-pharmacists",
+          "title": "للصيادلة",
+          "text": "الشكل الصيدلاني، التخزين، البدائل، والتعامل مع الاستفسار.",
+          "cta": "اقرأ المزيد",
+          "href": "for-pharmacists.html"
+        },
+        {
+          "key": "for-hospitals",
+          "title": "للمستشفيات",
+          "text": "مواصفات، وثائق توريد، وظروف نقل قابلة للإثبات.",
+          "cta": "اقرأ المزيد",
+          "href": "for-hospitals.html"
+        },
+        {
+          "key": "scientific-resources",
+          "title": "الموارد العلمية",
+          "text": "مراجع معلنة ومواد تعليمية محدودة المصدر.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-resources.html"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "قنوات أخرى",
+      "key": "explore",
+      "title": "تواصل علمي منظم",
+      "items": [
+        {
+          "key": "medical-events",
+          "title": "الفعاليات والمؤتمرات",
+          "text": "ما نشارك فيه وما نتعلمه من الأسئلة المتكررة.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-events.html"
+        },
+        {
+          "key": "medical-team-contact",
+          "title": "الفريق العلمي",
+          "text": "قناة مباشرة لسؤال علمي محدد.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-team-contact.html"
+        },
+        {
+          "key": "continuing-education",
+          "title": "التعليم المستمر",
+          "text": "مواد موجزة قابلة للتطبيق في الممارسة.",
+          "cta": "اقرأ المزيد",
+          "href": "continuing-education.html"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "المحتوى المنشور تعريفي ومهني، ولا يُعد استشارة طبية فردية. القرار العلاجي يعود للطبيب المعالج بالاستناد إلى النشرة المعتمدة."
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل لديك سؤال علمي محدد؟",
+      "lead": "أرسل اسم المنتج وسؤالك وصفتك المهنية، وسيصلك رد موثق من الفريق العلمي.",
+      "actions": [
+        {
+          "label": "تواصل مع الفريق العلمي",
+          "href": "medical-team-contact.html"
+        },
+        {
+          "label": "طلب معلومات عن منتج",
+          "href": "product-information-request.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

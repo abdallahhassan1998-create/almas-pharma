@@ -1,0 +1,21 @@
+{# layouts/base.njk — القالب الوحيد لكل صفحة #}
+<!DOCTYPE html>
+<html lang="{{ lang }}" dir="{{ dir }}" class="no-js" data-lang="{{ lang }}">
+<head>{% include "components/head.njk" %}</head>
+<body id="top">
+<a class="skip-link" href="#main">{% if lang == 'ar' %}تخطي إلى المحتوى{% else %}Skip to content{% endif %}</a>
+{% include "components/header.njk" %}
+{% if page.crumbs and page.crumbs.length %}
+<nav class="crumbs" aria-label="{% if lang == 'ar' %}مسار التنقل{% else %}Breadcrumb{% endif %}"><div class="container"><ol>
+  {% for c in page.crumbs %}
+  <li>{% if loop.first and (c == 'الرئيسية' or c == 'Home') %}<a href="home.html">{{ c }}</a>{% elif loop.last %}<span aria-current="page">{{ c }}</span>{% else %}<span>{{ c }}</span>{% endif %}</li>
+  {% endfor %}
+</ol></div></nav>
+{% endif %}
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+{% include "components/footer.njk" %}
+<script src="/assets/app.js?v={{ asset_v }}" defer></script>
+</body>
+</html>

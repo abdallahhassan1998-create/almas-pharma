@@ -1,0 +1,29 @@
+{# components/footer.njk — التذييل من مصدر واحد #}
+<footer class="site-footer"><div class="container">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <a href="/{{ lang }}/home.html" aria-label="ALMAS PHARMA"><img src="/assets/img/logo.png" alt="Almas Pharma Logo" width="263" height="240" style="max-height: 75px; width: auto; height: auto; cursor: pointer;" loading="lazy" decoding="async"></a>
+      <p>{{ shared.footer.brand_text }}</p>
+      <p class="footer-note">{{ shared.footer.brand_note }}</p>
+    </div>
+
+    {% for col in shared.footer.columns %}
+    <div>
+      <h3>{{ col.title }}</h3>
+      <ul class="footer__list">
+        {% for l in col.links %}<li><a href="{{ l.href }}">{{ l.label }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="footer__legal">
+    <p class="m-0">© <span data-year>{{ year }}</span> ALMAS PHARMA. {% if lang == 'ar' %}جميع الحقوق محفوظة{% else %}All rights reserved{% endif %}</p>
+    <ul>{% for l in shared.footer.legal %}<li><a href="{{ l.href }}">{{ l.label }}</a></li>{% endfor %}</ul>
+  </div>
+</div></footer>
+
+<div class="float">
+  <a class="wa" href="https://wa.me/9647710557972" target="_blank" rel="noopener" {% if lang == 'ar' %}aria-label="واتساب"{% else %}aria-label="WhatsApp"{% endif %}><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9.4c.3 2.3 2.1 4.1 4.4 4.4l1-1.2 1.6.6v1.4c0 .5-.4.9-.9.9-3.6-.2-6.5-3.1-6.7-6.7 0-.5.4-.9.9-.9H11l.6 1.6z"/></svg></a>
+  <a class="to-top" href="#top" aria-label="{% if lang == 'ar' %}العودة إلى الأعلى{% else %}Back to top{% endif %}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</div>

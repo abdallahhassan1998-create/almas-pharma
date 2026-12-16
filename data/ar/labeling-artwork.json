@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "labeling-artwork",
+  "status": "review",
+  "source": "site/ar/labeling-artwork.html",
+  "meta": {
+    "title": "النشرة والملفات العلمية | ALMAS PHARMA",
+    "description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "canonical": "https://almaspharma.com/ar/labeling-artwork.html",
+    "og_title": "النشرة والملفات العلمية | ALMAS PHARMA",
+    "og_description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-328-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل",
+    "النشرة والملفات العلمية"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "النشرة والملفات العلمية",
+      "lead": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد.",
+      "chips": [
+        "مطابقة النص المعتمد",
+        "مراجعة لغوية قبل الطباعة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-328-960.webp",
+        "alt": "النشرة والملفات العلمية — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-328-480.webp 480w, /assets/img/pharma-328-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "الاستلام",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "الإغلاق",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "representation-process",
+          "title": "آلية التمثيل",
+          "text": "خطوات التمثيل الدوائي من التقييم حتى التنفيذ.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-process.html"
+        },
+        {
+          "key": "registration-dossier",
+          "title": "ملف التسجيل",
+          "text": "تنظيم ملف التسجيل والوثائق المطلوبة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration-dossier.html"
+        },
+        {
+          "key": "pricing-reimbursement",
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html"
+        },
+        {
+          "key": "distributor-selection",
+          "title": "اختيار الموزعين",
+          "text": "معايير اختيار شركاء التوزيع والتحقق من تغطيتهم.",
+          "cta": "اقرأ المزيد",
+          "href": "distributor-selection.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partner-support",
+  "source": "site/en/partner-support.html",
+  "meta": {
+    "title": "Partner Support | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/partner-support.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Partner Support | ALMAS PHARMA",
+      "og:description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…",
+      "og:url": "https://almaspharma.com/en/partner-support.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Partner Support | ALMAS PHARMA",
+      "twitter:description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-188-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers",
+    "Partner Support"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions.",
+      "title": "Partner Support",
+      "chips": [
+        "A single support channel",
+        "A reference for every request"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-188-960.webp",
+        "alt": "Partner Support — scientific business meeting",
+        "srcset": "/assets/img/pharma-188-480.webp 480w, /assets/img/pharma-188-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this partnership is managed",
+      "lead": "Partnership here is a clear contract: defined mandates, mutual obligations, and periodic reports showing what has been achieved and what is expected."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the cooperation covers",
+      "lead": "Written mutual obligations, with a clear role for each side."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From request to partnership",
+      "lead": "Four clear stages before and after signing.",
+      "items": [
+        {
+          "title": "Representation request",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Mutual assessment",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Signing and launch",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Ongoing support",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Partners",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Partners &amp; Manufacturers",
+          "text": "An overview of representation and distribution partners in Jordan and Iraq.",
+          "cta": "Read more",
+          "href": "partners-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Representation Request",
+          "text": "Submitting a request to represent a pharmaceutical company or manufacturer.",
+          "cta": "Read more",
+          "href": "representation-request.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Agency Model",
+          "text": "Explaining the pharmaceutical agency model and how it operates.",
+          "cta": "Read more",
+          "href": "agency-model.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Partner Due Diligence",
+          "text": "Assessing potential partners before cooperation begins.",
+          "cta": "Read more",
+          "href": "due-diligence.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

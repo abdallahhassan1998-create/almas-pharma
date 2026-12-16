@@ -1,0 +1,27 @@
+{# components/head.njk — كل ما يخص <head> من بيانات الصفحة #}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.meta.title }}</title>
+<meta name="description" content="{{ page.meta.description }}">
+<link rel="canonical" href="{{ page.meta.canonical }}">
+{% set other = 'ar' if lang == 'en' else 'en' %}
+<link rel="alternate" hreflang="{{ lang }}" href="{{ page.meta.canonical }}">
+<link rel="alternate" hreflang="{{ other }}" href="{{ page.meta.canonical | replace('/' + lang + '/', '/' + other + '/') }}">
+<link rel="alternate" hreflang="x-default" href="{{ page.meta.canonical | replace('/' + lang + '/', '/en/') }}">
+<meta name="robots" content="{{ page.meta.robots or 'index,follow' }}">
+<meta name="theme-color" content="#0A2239">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALMAS PHARMA">
+<meta property="og:locale" content="{{ 'en_US' if lang == 'en' else 'ar_AR' }}">
+<meta property="og:title" content="{{ page.meta.og_title }}">
+<meta property="og:description" content="{{ page.meta.og_description }}">
+<meta property="og:url" content="{{ page.meta.canonical }}">
+<meta property="og:image" content="{{ page.meta.og_image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.meta.og_title }}">
+<meta name="twitter:description" content="{{ page.meta.og_description }}">
+<meta name="twitter:image" content="{{ page.meta.og_image }}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v={{ asset_v }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ page.meta.title | dump | safe }},"description":{{ page.meta.description | dump | safe }},"inLanguage":"{{ lang }}","url":{{ page.meta.canonical | dump | safe }},"isPartOf":{"@type":"WebSite","name":"ALMAS PHARMA","url":"https://almaspharma.com/"},"publisher":{"@type":"Organization","name":"ALMAS PHARMA Scientific Bureau","url":"https://almaspharma.com/","logo":"https://almaspharma.com/assets/img/logo.png","email":"info@almaspharma.com","telephone":"+9647710557972","address":{"@type":"PostalAddress","addressLocality":"Baghdad","addressCountry":"IQ"}}}</script>

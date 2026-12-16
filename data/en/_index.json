@@ -1,0 +1,454 @@
+{
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About Us | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "active-ingredients",
+      "title": "Active Ingredients | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "agency-model",
+      "title": "Agency Model | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "announcements",
+      "title": "Announcements | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "brand-management",
+      "title": "Brand Management | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "careers",
+      "title": "Careers | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "compliance",
+      "title": "Regulatory Compliance | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "contact",
+      "title": "Contact Us | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "continuing-education",
+      "title": "Continuing Education | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "customer-support",
+      "title": "Customer Support | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "digital-engagement",
+      "title": "Digital Engagement | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "distribution-network",
+      "title": "Distribution Network | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "distribution",
+      "title": "Pharmaceutical Distribution | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "distributor-selection",
+      "title": "Distributor Selection | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "dosage-forms",
+      "title": "Dosage Forms | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "due-diligence",
+      "title": "Partner Due Diligence | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "events",
+      "title": "Events | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": false
+    },
+    {
+      "slug": "for-hospitals",
+      "title": "For Hospitals | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "for-pharmacists",
+      "title": "For Pharmacists | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "for-physicians",
+      "title": "For Physicians | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "glossary",
+      "title": "Pharma Glossary | ALMAS PHARMA",
+      "blocks": 2,
+      "curated": false
+    },
+    {
+      "slug": "history",
+      "title": "Our Journey | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "home",
+      "title": "Almas Pharma | Pharmaceutical Representation &amp; Distribution in Iraq",
+      "blocks": 14,
+      "curated": false
+    },
+    {
+      "slug": "import-supply",
+      "title": "Import &amp; Supply | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "international-partnerships",
+      "title": "International Partnerships | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "iraq",
+      "title": "Iraq Market | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "jordan",
+      "title": "Jordan Market | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "labeling-artwork",
+      "title": "Leaflets &amp; Scientific Files | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "leadership",
+      "title": "Leadership | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": false
+    },
+    {
+      "slug": "logistics-network",
+      "title": "Logistics Network | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "market-development",
+      "title": "Market Development | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "market-entry",
+      "title": "Market Entry | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "market-research",
+      "title": "Market Research | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "markets-overview",
+      "title": "Markets &amp; Coverage | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "medical-affairs",
+      "title": "Medical Affairs | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "medical-events",
+      "title": "Events &amp; Conferences | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "medical-promotion",
+      "title": "Medical Promotion | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "medical-sector",
+      "title": "Medical Sector | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": false
+    },
+    {
+      "slug": "medical-team-contact",
+      "title": "Contact the Scientific Team | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "methodology",
+      "title": "Methodology | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "news",
+      "title": "News | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": false
+    },
+    {
+      "slug": "partner-onboarding",
+      "title": "Partner Onboarding | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "partner-portal",
+      "title": "Partner Portal | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": false
+    },
+    {
+      "slug": "partner-support",
+      "title": "Partner Support | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "partners-overview",
+      "title": "Partners &amp; Manufacturers | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "partnership-faq",
+      "title": "Partnership FAQ | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": false
+    },
+    {
+      "slug": "partnership-request",
+      "title": "Partnership Request | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "pharmacovigilance",
+      "title": "Pharmacovigilance | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "portfolio-development",
+      "title": "Portfolio Development | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "pricing-reimbursement",
+      "title": "Pricing &amp; Reimbursement | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy Policy | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "product-categories",
+      "title": "Therapeutic Categories | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "product-info-request",
+      "title": "Product Information Guide | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "product-information-request",
+      "title": "Product Information Request | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "product-management",
+      "title": "Product Management | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "product-search",
+      "title": "Product Search | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": false
+    },
+    {
+      "slug": "products-overview",
+      "title": "Product Directory | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": false
+    },
+    {
+      "slug": "quality-commitment",
+      "title": "Quality Commitment | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "quality-docs",
+      "title": "Quality Documents | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "regional-expansion",
+      "title": "Regional Expansion | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "registration-dossier",
+      "title": "Registration Dossier | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "registration",
+      "title": "Product Registration | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "regulatory-affairs",
+      "title": "Regulatory Affairs | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "representation-process",
+      "title": "Representation Process | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "representation-request",
+      "title": "Representation Request | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "representation",
+      "title": "Pharmaceutical Representation | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "sales-force",
+      "title": "Sales Force Management | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "scientific-leaflets",
+      "title": "Scientific Leaflets | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "scientific-marketing",
+      "title": "Scientific Marketing | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "scientific-resources",
+      "title": "Scientific Resources | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "tender-support",
+      "title": "Tender Support | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "terms",
+      "title": "Terms &amp; Conditions | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "values",
+      "title": "Values &amp; Principles | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "vision-mission",
+      "title": "Vision &amp; Mission | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    }
+  ]
+}

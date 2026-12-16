@@ -1,0 +1,115 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "products-overview",
+  "status": "review",
+  "source": "site/ar/products-overview.html",
+  "meta": {
+    "title": "دليل المنتجات | ALMAS PHARMA",
+    "description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+    "canonical": "https://almaspharma.com/ar/products-overview.html",
+    "og_title": "دليل المنتجات | ALMAS PHARMA",
+    "og_description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "دليل المنتجات"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "دليل المنتجات",
+      "lead": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة.",
+      "chips": [
+        "بيانات موثقة قبل العرض",
+        "تحديث فوري من لوحة الإدارة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1132-960.webp",
+        "alt": "دليل المنتجات — منتجات دوائية",
+        "srcset": "/assets/img/pharma-1132-480.webp 480w, /assets/img/pharma-1132-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "دليل المنتجات",
+      "key": "explore",
+      "title": "ابحث في المنتجات المنشورة",
+      "lead": "تُدار هذه القائمة من لوحة الإدارة. كل منتج يُضاف يظهر هنا تلقائيًا مع بياناته: الاسم، التصنيف، المادة الفعالة، والشكل الصيدلاني.",
+      "paragraphs": [
+        "عدد النتائج: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "تصفح حسب",
+      "key": "explore_2",
+      "title": "طرق أخرى للوصول إلى المنتج",
+      "items": [
+        {
+          "key": "product-categories",
+          "title": "التصنيفات العلاجية",
+          "text": "ابحث حسب الفئة العلاجية والتخصص.",
+          "cta": "اقرأ المزيد",
+          "href": "product-categories.html"
+        },
+        {
+          "key": "dosage-forms",
+          "title": "الأشكال الصيدلانية",
+          "text": "قرص، كبسولة، شراب، حقن وغيرها.",
+          "cta": "اقرأ المزيد",
+          "href": "dosage-forms.html"
+        },
+        {
+          "key": "active-ingredients",
+          "title": "المواد الفعالة",
+          "text": "ربط المنتج بالمادة الفعالة وبياناتها.",
+          "cta": "اقرأ المزيد",
+          "href": "active-ingredients.html"
+        },
+        {
+          "key": "scientific-leaflets",
+          "title": "النشرات العلمية",
+          "text": "الملف العلمي المرتبط بكل منتج.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-leaflets.html"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "لا نعرض منتجًا بلا بيانات موثقة. إذا لم تجد منتجًا في القائمة فذلك يعني أنه لم يُنشر بعد، ويمكن طلب معلوماته عبر النموذج المخصص."
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "لم تجد ما تبحث عنه؟",
+      "lead": "أرسل اسم المنتج أو المادة الفعالة وسنوضح إن كانت البيانات متوفرة.",
+      "actions": [
+        {
+          "label": "طلب معلومات عن منتج",
+          "href": "product-information-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

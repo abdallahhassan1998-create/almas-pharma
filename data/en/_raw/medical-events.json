@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "medical-events",
+  "source": "site/en/medical-events.html",
+  "meta": {
+    "title": "Events &amp; Conferences | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/medical-events.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Participating in scientific events is an opportunity to hear the real questions physicians and pharmacists ask. Reviewed content for physicians, pharmacists…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Events & Conferences | ALMAS PHARMA",
+      "og:description": "Participating in scientific events is an opportunity to hear the real questions physicians and pharmacists ask. Reviewed content for physicians, pharmacists…",
+      "og:url": "https://almaspharma.com/en/medical-events.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Events & Conferences | ALMAS PHARMA",
+      "twitter:description": "Participating in scientific events is an opportunity to hear the real questions physicians and pharmacists ask. Reviewed content for physicians, pharmacists…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Medical Sector",
+    "Events &amp; Conferences"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Participating in scientific events is an opportunity to hear the real questions physicians and pharmacists ask.",
+      "title": "Events &amp; Conferences",
+      "chips": [
+        "Scientific presence, not advertising",
+        "Documenting recurring questions"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "Events & Conferences — medical team",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How the medical content is built",
+      "lead": "The physician, pharmacist and hospital are the final checkpoint for everything we publish. Any scientific content is reviewed before it reaches them."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the medical content contains",
+      "lead": "Every item is reviewed before publication, with a version suited to each audience."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From question to answer",
+      "lead": "A documented path protecting scientific accuracy.",
+      "items": [
+        {
+          "title": "Information request",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific review",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Documented answer",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Follow-up",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Medical",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Medical Sector",
+          "text": "A section dedicated to physicians, pharmacists and hospitals.",
+          "cta": "Read more",
+          "href": "medical-sector.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For Physicians",
+          "text": "Scientific information and services directed to physicians.",
+          "cta": "Read more",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For Pharmacists",
+          "text": "Information and services directed to pharmacists.",
+          "cta": "Read more",
+          "href": "for-pharmacists.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For Hospitals",
+          "text": "Supporting hospitals with supply and pharmaceutical information.",
+          "cta": "Read more",
+          "href": "for-hospitals.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

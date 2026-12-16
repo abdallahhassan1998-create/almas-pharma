@@ -1,0 +1,116 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "leadership",
+  "source": "site/ar/leadership.html",
+  "meta": {
+    "title": "الإدارة والقيادة | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/leadership.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية. ALMAS PHARMA — بغداد، العراق.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الإدارة والقيادة | ALMAS PHARMA",
+      "og:description": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية. ALMAS PHARMA — بغداد، العراق.",
+      "og:url": "https://almaspharma.com/ar/leadership.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الإدارة والقيادة | ALMAS PHARMA",
+      "twitter:description": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية. ALMAS PHARMA — بغداد، العراق.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-086-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "من نحن",
+    "الإدارة والقيادة"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية.",
+      "title": "الإدارة والقيادة",
+      "chips": [
+        "خبرة في التمثيل والتسويق الدوائي",
+        "قرارات موثقة وقابلة للمراجعة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "الإدارة والقيادة — بيئة عمل مؤسسية",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "الإدارة والقيادة",
+      "heading": "قيادة الملفات العلمية والتنظيمية",
+      "lead": "الدكتور رضا الساعدي، الرئيس التنفيذي والمؤسس، يقود عمل ALMAS PHARMA في التمثيل الدوائي والتسويق العلمي وتطوير الأسواق. يتركّز دوره على تقييم جدوى الملف، وبناء المسار التنظيمي، وإدارة العلاقة مع الشركات المصنّعة."
+    },
+    {
+      "type": "quote",
+      "class": "section section--tight",
+      "text": "الطبيب لا يسأل عن حجم الشركة، بل عن دقة المعلومة التي أمامه. هذه هي البوصلة.",
+      "cite": "د. رضا الساعدي — الرئيس التنفيذي والمؤسس"
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "مبادئ الإدارة",
+      "heading": "ثلاث قواعد لا تُخالف",
+      "items": [
+        {
+          "title": "الدقة أولًا",
+          "text": "أي معلومة تُنشر تمر على مراجعة علمية وتنظيمية قبل الظهور.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "مسؤولية واحدة",
+          "text": "لكل ملف مسؤول واحد معروف، لا مسؤولية موزعة بلا قرار.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "كل شيء مكتوب",
+          "text": "القرارات والحدود والتوقعات تُوثّق، لأن الشفهي يضيع.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "تواصل مع الإدارة",
+      "lead": "للاستفسارات المتعلقة بالشراكة أو الملفات التنظيمية، استخدم القناة الرسمية.",
+      "actions": [
+        {
+          "label": "نموذج التواصل",
+          "href": "contact.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

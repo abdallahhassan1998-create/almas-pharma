@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "representation-request",
+  "status": "review",
+  "source": "site/ar/representation-request.html",
+  "meta": {
+    "title": "طلب التمثيل | ALMAS PHARMA",
+    "description": "طلب التمثيل يبدأ بمعلومات دقيقة عن الشركة والمنتج والسوق المستهدف؛ كلما كانت أوضح كان الرد أسرع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+    "canonical": "https://almaspharma.com/ar/representation-request.html",
+    "og_title": "طلب التمثيل | ALMAS PHARMA",
+    "og_description": "طلب التمثيل يبدأ بمعلومات دقيقة عن الشركة والمنتج والسوق المستهدف؛ كلما كانت أوضح كان الرد أسرع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الشركاء والمصانع",
+    "طلب التمثيل"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "طلب التمثيل",
+      "lead": "طلب التمثيل يبدأ بمعلومات دقيقة عن الشركة والمنتج والسوق المستهدف؛ كلما كانت أوضح كان الرد أسرع.",
+      "chips": [
+        "بيانات الشركة والمنتج",
+        "سوق مستهدف محدد"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-181-960.webp",
+        "alt": "طلب التمثيل — اجتماع عمل علمي",
+        "srcset": "/assets/img/pharma-181-480.webp 480w, /assets/img/pharma-181-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُدار هذه الشراكة",
+      "lead": "الشراكة عندنا عقد واضح: صلاحيات محددة، التزامات متبادلة، وتقارير دورية تُظهر ما أُنجز وما هو متوقع."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما يشمله التعاون",
+      "lead": "التزامات متبادلة مكتوبة، لكل طرف دور واضح."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من الطلب إلى الشراكة",
+      "lead": "أربع مراحل واضحة قبل التوقيع وبعده.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "طلب التمثيل",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "التقييم المتبادل",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التوقيع والانطلاق",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "الدعم المستمر",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الشركاء",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "partners-overview",
+          "title": "الشركاء والمصانع",
+          "text": "نظرة عامة على شركاء التمثيل والتوزيع في الأردن والعراق.",
+          "cta": "اقرأ المزيد",
+          "href": "partners-overview.html"
+        },
+        {
+          "key": "agency-model",
+          "title": "نموذج الوكالة",
+          "text": "شرح نموذج الوكالة الدوائية وآلية عمله.",
+          "cta": "اقرأ المزيد",
+          "href": "agency-model.html"
+        },
+        {
+          "key": "due-diligence",
+          "title": "تقييم الشركاء",
+          "text": "تقييم الشركاء المحتملين قبل بدء التعاون.",
+          "cta": "اقرأ المزيد",
+          "href": "due-diligence.html"
+        },
+        {
+          "key": "partner-onboarding",
+          "title": "انضمام الشركاء",
+          "text": "خطوات انضمام الشريك إلى شبكة العمل.",
+          "cta": "اقرأ المزيد",
+          "href": "partner-onboarding.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل هذا ما تبحث عنه؟",
+      "lead": "استخدم القناة الرسمية للتواصل مع الفريق المختص، وسيُخصص مرجع واحد لطلبك.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

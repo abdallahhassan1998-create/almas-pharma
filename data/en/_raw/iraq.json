@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "iraq",
+  "source": "site/en/iraq.html",
+  "meta": {
+    "title": "Iraq Market | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/iraq.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Iraq Market | ALMAS PHARMA",
+      "og:description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+      "og:url": "https://almaspharma.com/en/iraq.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Iraq Market | ALMAS PHARMA",
+      "twitter:description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage",
+    "Iraq Market"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+      "title": "Iraq Market",
+      "chips": [
+        "Coverage across multiple channels",
+        "Strict regulatory compliance"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "Iraq Market — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "title": "Market study",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Channel selection",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pricing",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Coverage",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Markets &amp; Coverage",
+          "text": "An overview of the markets in which the company operates.",
+          "cta": "Read more",
+          "href": "markets-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Regional Expansion",
+          "text": "Opportunities for expansion into neighboring regional markets.",
+          "cta": "Read more",
+          "href": "regional-expansion.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Distribution Network",
+          "text": "Organizing the distribution network between Iraq and Jordan.",
+          "cta": "Read more",
+          "href": "distribution-network.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "almas/keys@1",
+  "status": "frozen",
+  "frozen_at": "2026-12-16",
+  "owner_approved": [
+    "overview",
+    "outputs",
+    "workflow",
+    "explore",
+    "cta",
+    "quote",
+    "facts",
+    "differentiators"
+  ],
+  "structural": [
+    "hero",
+    "intro",
+    "leadership",
+    "management_principles",
+    "next_step",
+    "faq",
+    "process",
+    "services",
+    "strip",
+    "presence",
+    "portfolio",
+    "audience",
+    "markets",
+    "partners",
+    "contact",
+    "products",
+    "company",
+    "about",
+    "pillars",
+    "news",
+    "cta_band"
+  ],
+  "item_key_rule": "^[a-z0-9_-]+$ — derived from the target page slug (e.g. representation, for-physicians), never positional when a href exists",
+  "duplicate_suffix": "يُسمح بلاحقة رقمية لمفتاح القسم المتكرر داخل الصفحة نفسها: <key>_2, <key>_3 — الأساس يجب أن يكون في القائمة",
+  "rule": "قائمة المفاتيح مجمّدة: أي مفتاح جديد يجب أن يُضاف هنا بقرار من صاحب المشروع قبل استخدامه."
+}

@@ -1,0 +1,119 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "contact",
+  "status": "review",
+  "source": "site/en/contact.html",
+  "meta": {
+    "title": "Contact Us | ALMAS PHARMA",
+    "description": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person.",
+    "canonical": "https://almaspharma.com/en/contact.html",
+    "og_title": "Contact Us | ALMAS PHARMA",
+    "og_description": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Contact Us"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Contact Us",
+      "lead": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person.",
+      "chips": [
+        "A response from the responsible person",
+        "Declared working hours"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-188-960.webp",
+        "alt": "Contact Us — hospital pharmacy",
+        "srcset": "/assets/img/pharma-188-480.webp 480w, /assets/img/pharma-188-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Contact",
+      "key": "contact",
+      "title": "Send your request",
+      "lead": "Complete the fields below accurately. The clearer the request, the faster and more precise the answer.",
+      "items": [
+        {
+          "key": "tel_9647710557972",
+          "title": "Phone / WhatsApp",
+          "text": "+964 771 055 7972",
+          "href": "tel:+9647710557972"
+        },
+        {
+          "key": "mailto_info_almaspharma_com",
+          "title": "Email address",
+          "text": "info@almaspharma.com",
+          "href": "mailto:info@almaspharma.com"
+        },
+        {
+          "key": "9647710557972",
+          "title": "WhatsApp",
+          "text": "+964 771 055 7972",
+          "href": "https://wa.me/9647710557972"
+        },
+        {
+          "key": "item_4",
+          "title": "Office",
+          "text": "Baghdad, Iraq"
+        },
+        {
+          "key": "item_5",
+          "title": "Working hours",
+          "text": "Sunday – Thursday · 9:00 – 17:00"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Direct channels",
+      "key": "contact_2",
+      "title": "Or reach us directly",
+      "items": [
+        {
+          "key": "tel_9647710557972",
+          "title": "Phone",
+          "text": "+964 771 055 7972",
+          "cta": "Read more",
+          "href": "tel:+9647710557972"
+        },
+        {
+          "key": "9647710557972",
+          "title": "WhatsApp",
+          "text": "Quick messaging during working hours",
+          "cta": "Read more",
+          "href": "https://wa.me/9647710557972"
+        },
+        {
+          "key": "mailto_info_almaspharma_com",
+          "title": "Official email",
+          "text": "info@almaspharma.com",
+          "cta": "Read more",
+          "href": "mailto:info@almaspharma.com"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "The office is in Baghdad, Iraq. Visits are arranged in advance through the official channels above."
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

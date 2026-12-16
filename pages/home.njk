@@ -1,0 +1,143 @@
+{% extends "layouts/base.njk" %}
+
+{% set ico = {
+  pin: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+  globe: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>',
+  path: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 17h5l3-10h8"/><circle cx="20" cy="7" r="1.6"/><circle cx="4" cy="17" r="1.6"/></svg>',
+  check: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg>',
+  arrow: '<svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+} %}
+{% set strip_icons = [ico.pin, ico.globe, ico.path, ico.check] %}
+
+{% block content %}
+<section class="hero hero--home" style="background-image:linear-gradient(rgba(10,34,57,.85),rgba(10,34,57,.6)),url('{{ page.hero.background }}')">
+  <div class="hero__fx" id="hero-fx" aria-hidden="true"></div>
+  <div class="hero__in"><div class="hero__grid"><div>
+    <span class="hero__kicker">{{ page.hero.kicker }}</span>
+    <h1>{{ page.hero.title }}</h1>
+    <p class="hero__lead">{{ page.hero.lead }}</p>
+    <div class="hero__actions">
+      <a class="btn btn--light" href="{{ page.hero.cta_primary.href }}">{{ page.hero.cta_primary.label }} {{ ico.arrow | safe }}</a>
+      <a class="btn btn--outline-light" href="{{ page.hero.cta_secondary.href }}">{{ page.hero.cta_secondary.label }}</a>
+    </div>
+    <ul class="hero__points">
+      {% for p in page.hero.points %}<li>{{ ico.check | safe }}{{ p }}</li>{% endfor %}
+    </ul>
+  </div></div></div>
+</section>
+
+<section class="strip"><div class="container strip__in">
+  {% for cell in page.strip %}
+  <div class="strip__cell">{{ strip_icons[loop.index0 % 4] | safe }}<div><b>{{ cell.value }}</b><span>{{ cell.label }}</span></div></div>
+  {% endfor %}
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.services.eyebrow }}</span><h2>{{ page.services.title }}</h2><p>{{ page.services.lead }}</p></div>
+  <div class="grid grid-3">
+    {% for it in page.services.items %}
+    <article class="card card--link card--media reveal"><a href="{{ it.href }}">
+      <div class="card__media"><img src="{{ it.image.src }}" width="{{ it.image.width }}" height="{{ it.image.height }}" alt="{{ it.image.alt }}" loading="lazy" decoding="async"></div>
+      <div class="card__body"><h3>{{ it.title }}</h3><p>{{ it.text }}</p><span class="card__more link-arrow">{{ it.cta }} {{ ico.arrow | safe }}</span></div>
+    </a></article>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="section section--dark"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.pillars.eyebrow }}</span><h2>{{ page.pillars.title }}</h2><p>{{ page.pillars.lead }}</p></div>
+  <div class="pillars">
+    {% for it in page.pillars.items %}
+    <article class="pillar reveal">
+      <div class="pillar__media"><img src="{{ it.image.src }}" width="{{ it.image.width }}" height="{{ it.image.height }}" alt="{{ it.image.alt }}" loading="lazy" decoding="async"><span class="pillar__tag">{{ it.tag }}</span></div>
+      <div class="pillar__body"><h3>{{ it.title }}</h3><p>{{ it.text }}</p></div>
+    </article>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.process.eyebrow }}</span><h2>{{ page.process.title }}</h2><p>{{ page.process.lead }}</p></div>
+  <ol class="steps">
+    {% for s in page.process.items %}
+    <li class="step"><span class="step__num" aria-hidden="true">{{ s.num }}</span><div><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div></li>
+    {% endfor %}
+  </ol>
+</div></section>
+
+<section class="section section--tight section--dark"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.presence.eyebrow }}</span><h2>{{ page.presence.title }}</h2></div>
+  <div class="stats">
+    {% for s in page.presence.items %}<div class="stat"><b>{{ s.value }}</b><span>{{ s.label }}</span></div>{% endfor %}
+  </div>
+</div></section>
+
+<section class="section section--dark section--tight"><div class="container">
+  <div class="grid grid-2">
+    {% for it in page.markets.items %}
+    <article class="card card--link card--dark"><a href="{{ it.href }}">
+      <h3>{{ it.title }}</h3><p>{{ it.text }}</p><span class="card__more link-arrow">{{ it.cta }} {{ ico.arrow | safe }}</span>
+    </a></article>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.portfolio.eyebrow }}</span><h2>{{ page.portfolio.title }}</h2><p>{{ page.portfolio.lead }}</p></div>
+  <div class="grid grid-3">
+    {% for it in page.portfolio.items %}
+    <article class="card card--link"><a href="{{ it.href }}">
+      <h3>{{ it.title }}</h3><p>{{ it.text }}</p><span class="card__more link-arrow">{{ it.cta }} {{ ico.arrow | safe }}</span>
+    </a></article>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="section section--alt"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.audience.eyebrow }}</span><h2>{{ page.audience.title }}</h2><p>{{ page.audience.lead }}</p></div>
+  <div class="grid grid-3">
+    {% for it in page.audience.items %}
+    <article class="card card--link"><a href="{{ it.href }}">
+      <h3>{{ it.title }}</h3><p>{{ it.text }}</p><span class="card__more link-arrow">{{ it.cta }} {{ ico.arrow | safe }}</span>
+    </a></article>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="split"><div>
+    <span class="eyebrow">{{ page.about.eyebrow }}</span>
+    <h2>{{ page.about.title }}</h2>
+    <p>{{ page.about.text }}</p>
+    <a class="link-arrow" href="{{ page.about.cta.href }}">{{ page.about.cta.label }} {{ ico.arrow | safe }}</a>
+  </div></div>
+</div></section>
+
+<section class="section section--tight"><div class="container container--narrow">
+  <blockquote class="quote"><p>{{ page.quote.text }}</p><cite>{{ page.quote.cite }}</cite></blockquote>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section__head"><span class="eyebrow">{{ page.news.eyebrow }}</span><h2>{{ page.news.title }}</h2></div>
+  <div class="grid grid-3" data-news-feed></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="cta-band"><div><h2>{{ page.cta_band.title }}</h2><p>{{ page.cta_band.lead }}</p></div>
+    <div class="cta-band__actions">
+      {% for a in page.cta_band.actions %}
+      <a class="btn {{ 'btn--light' if loop.first else 'btn--outline-light' }}" href="{{ a.href }}">{{ a.label }}{% if loop.first %} {{ ico.arrow | safe }}{% endif %}</a>
+      {% endfor %}
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container container--narrow">
+  <div class="section__head"><span class="eyebrow">{{ page.faq.eyebrow }}</span><h2>{{ page.faq.title }}</h2><p>{{ page.faq.lead }}</p></div>
+  <div class="accordion">
+    {% for f in page.faq.items %}
+    <details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+    {% endfor %}
+  </div>
+</div></section>
+{% endblock %}

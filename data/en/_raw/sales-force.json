@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "sales-force",
+  "source": "site/en/sales-force.html",
+  "meta": {
+    "title": "Sales Force Management | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/sales-force.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Sales Force Management | ALMAS PHARMA",
+      "og:description": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper.",
+      "og:url": "https://almaspharma.com/en/sales-force.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Sales Force Management | ALMAS PHARMA",
+      "twitter:description": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Representation Process",
+    "Sales Force Management"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper.",
+      "title": "Sales Force Management",
+      "chips": [
+        "Scientific training before the commercial message",
+        "Clear performance indicators"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "Sales Force Management — pharmaceutical laboratory",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this stage runs",
+      "lead": "We work through defined steps and distributed responsibilities, because procedural discipline is what protects the pharmaceutical file and shortens time to market."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "Outputs of this stage",
+      "lead": "We do not move to the next stage before closing these outputs."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "The order of stages",
+      "lead": "No stage is skipped at the expense of another.",
+      "items": [
+        {
+          "title": "Intake",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Review",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Execution",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Closure",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Process",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Representation Process",
+          "text": "The steps of pharmaceutical representation from assessment to execution.",
+          "cta": "Read more",
+          "href": "representation-process.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Registration Dossier",
+          "text": "Organizing the registration dossier and required documents.",
+          "cta": "Read more",
+          "href": "registration-dossier.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Leaflets &amp; Scientific Files",
+          "text": "Preparing the medicinal leaflet and scientific files for products.",
+          "cta": "Read more",
+          "href": "labeling-artwork.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pricing &amp; Reimbursement",
+          "text": "Pricing and reimbursement pathways in target markets.",
+          "cta": "Read more",
+          "href": "pricing-reimbursement.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

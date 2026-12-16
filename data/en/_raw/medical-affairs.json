@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "medical-affairs",
+  "source": "site/en/medical-affairs.html",
+  "meta": {
+    "title": "Medical Affairs | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/medical-affairs.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Medical affairs answers the scientific question precisely, and separates approved information from personal opinion. Documented steps from file assessment to…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Medical Affairs | ALMAS PHARMA",
+      "og:description": "Medical affairs answers the scientific question precisely, and separates approved information from personal opinion. Documented steps from file assessment to…",
+      "og:url": "https://almaspharma.com/en/medical-affairs.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Medical Affairs | ALMAS PHARMA",
+      "twitter:description": "Medical affairs answers the scientific question precisely, and separates approved information from personal opinion. Documented steps from file assessment to…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Representation Process",
+    "Medical Affairs"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Medical affairs answers the scientific question precisely, and separates approved information from personal opinion.",
+      "title": "Medical Affairs",
+      "chips": [
+        "Sourced, documented answers",
+        "No individual medical advice via the site"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "Medical Affairs — pharmaceutical laboratory",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this stage runs",
+      "lead": "We work through defined steps and distributed responsibilities, because procedural discipline is what protects the pharmaceutical file and shortens time to market."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "Outputs of this stage",
+      "lead": "We do not move to the next stage before closing these outputs."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "The order of stages",
+      "lead": "No stage is skipped at the expense of another.",
+      "items": [
+        {
+          "title": "Intake",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Review",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Execution",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Closure",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Process",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Representation Process",
+          "text": "The steps of pharmaceutical representation from assessment to execution.",
+          "cta": "Read more",
+          "href": "representation-process.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Registration Dossier",
+          "text": "Organizing the registration dossier and required documents.",
+          "cta": "Read more",
+          "href": "registration-dossier.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Leaflets &amp; Scientific Files",
+          "text": "Preparing the medicinal leaflet and scientific files for products.",
+          "cta": "Read more",
+          "href": "labeling-artwork.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pricing &amp; Reimbursement",
+          "text": "Pricing and reimbursement pathways in target markets.",
+          "cta": "Read more",
+          "href": "pricing-reimbursement.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "import-supply",
+  "status": "review",
+  "source": "site/ar/import-supply.html",
+  "meta": {
+    "title": "الاستيراد والتوريد | ALMAS PHARMA",
+    "description": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+    "canonical": "https://almaspharma.com/ar/import-supply.html",
+    "og_title": "الاستيراد والتوريد | ALMAS PHARMA",
+    "og_description": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1430-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "التمثيل الدوائي",
+    "الاستيراد والتوريد"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "الاستيراد والتوريد",
+      "lead": "تنسيق الاستيراد والتوريد يعني التعامل مع الوثائق والمواعيد والكميات، لا مع الوعود. كل شحنة لها مرجع ومسؤول.",
+      "chips": [
+        "وثائق الشحنة كاملة قبل الطلب",
+        "تتبع من المصدر إلى المستودع"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1430-960.webp",
+        "alt": "الاستيراد والتوريد — بيئة عمل صيدلانية",
+        "srcset": "/assets/img/pharma-1430-480.webp 480w, /assets/img/pharma-1430-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "748"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُنفَّذ هذه الخدمة",
+      "lead": "خدمات متكاملة تغطي دورة حياة المنتج الدوائي في السوق: من دراسة الجدوى التنظيمية إلى وصول المنتج إلى الصيدلية والمستشفى."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما تحصل عليه من هذه الخدمة",
+      "lead": "ثلاثة مخرجات ملموسة تُسلَّم للشريك في نهاية العمل."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "كيف تُسلَّم هذه الخدمة",
+      "lead": "مسار واحد من التحليل إلى قياس الأثر.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "تحليل الاحتياج",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "اختيار الخدمة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "خطة تنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "قياس الأثر",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الخدمات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "representation",
+          "title": "التمثيل الدوائي",
+          "text": "تمثيل شركات ومصانع الأدوية العالمية لدى الجهات والأسواق المحلية.",
+          "cta": "اقرأ المزيد",
+          "href": "representation.html"
+        },
+        {
+          "key": "registration",
+          "title": "التسجيل الدوائي",
+          "text": "التسجيل الدوائي الدوائية ومتابعة الإجراءات التنظيمية مع الجهات المختصة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration.html"
+        },
+        {
+          "key": "scientific-marketing",
+          "title": "التسويق العلمي",
+          "text": "تسويق علمي مستند إلى المعلومات الدوائية الموثقة.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-marketing.html"
+        },
+        {
+          "key": "medical-promotion",
+          "title": "الترويج الطبي",
+          "text": "ترويج معرفي موجّه للقطاع الطبي وفق المعايير المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-promotion.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": [
+    {
+      "path": "sections[4].items[1].title",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    },
+    {
+      "path": "sections[4].items[1].text",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    }
+  ]
+}

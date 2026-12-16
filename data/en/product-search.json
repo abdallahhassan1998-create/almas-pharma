@@ -1,0 +1,64 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "product-search",
+  "status": "review",
+  "source": "site/en/product-search.html",
+  "meta": {
+    "title": "Product Search | ALMAS PHARMA",
+    "description": "Search by name, active ingredient or category, and results come only from published data. Documented product data with instant directory search.",
+    "canonical": "https://almaspharma.com/en/product-search.html",
+    "og_title": "Product Search | ALMAS PHARMA",
+    "og_description": "Search by name, active ingredient or category, and results come only from published data. Documented product data with instant directory search.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1143-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory",
+    "Product Search"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Product Search",
+      "lead": "Search by name, active ingredient or category, and results come only from published data.",
+      "chips": [
+        "Instant search and filtering",
+        "Results from published data"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1143-960.webp",
+        "alt": "Product Search — pharmaceutical products",
+        "srcset": "/assets/img/pharma-1143-480.webp 480w, /assets/img/pharma-1143-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Product search",
+      "key": "explore",
+      "title": "Search by name, active ingredient or category",
+      "lead": "Search is instant across published data. Results update as you type without reloading the page.",
+      "paragraphs": [
+        "Results: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "Data comes from the site admin panel. Any product missing from results has not been published yet or its data is incomplete."
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

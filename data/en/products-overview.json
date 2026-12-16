@@ -1,0 +1,115 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "products-overview",
+  "status": "review",
+  "source": "site/en/products-overview.html",
+  "meta": {
+    "title": "Product Directory | ALMAS PHARMA",
+    "description": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+    "canonical": "https://almaspharma.com/en/products-overview.html",
+    "og_title": "Product Directory | ALMAS PHARMA",
+    "og_description": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Product Directory",
+      "lead": "The product directory shows only what we hold documented data for. Products added from the admin panel appear here immediately.",
+      "chips": [
+        "Documented data before display",
+        "Immediate update from the admin panel"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1132-960.webp",
+        "alt": "Product Directory — pharmaceutical products",
+        "srcset": "/assets/img/pharma-1132-480.webp 480w, /assets/img/pharma-1132-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Product directory",
+      "key": "explore",
+      "title": "Search published products",
+      "lead": "This list is managed from the admin panel. Every product added appears here automatically with its data: name, category, active ingredient and dosage form.",
+      "paragraphs": [
+        "Results: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Browse by",
+      "key": "explore_2",
+      "title": "Other ways to reach a product",
+      "items": [
+        {
+          "key": "product-categories",
+          "title": "Therapeutic categories",
+          "text": "Search by therapeutic class and specialty.",
+          "cta": "Read more",
+          "href": "product-categories.html"
+        },
+        {
+          "key": "dosage-forms",
+          "title": "Dosage forms",
+          "text": "Tablet, capsule, syrup, injection and more.",
+          "cta": "Read more",
+          "href": "dosage-forms.html"
+        },
+        {
+          "key": "active-ingredients",
+          "title": "Active ingredients",
+          "text": "Linking the product to its active ingredient data.",
+          "cta": "Read more",
+          "href": "active-ingredients.html"
+        },
+        {
+          "key": "scientific-leaflets",
+          "title": "Scientific leaflets",
+          "text": "The scientific file linked to each product.",
+          "cta": "Read more",
+          "href": "scientific-leaflets.html"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "We do not display a product without documented data. If a product is not listed, it has not been published yet; you can request information through the dedicated form."
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Did not find what you were looking for?",
+      "lead": "Send the product name or active ingredient and we will confirm whether the data is available.",
+      "actions": [
+        {
+          "label": "Request product information",
+          "href": "product-information-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

@@ -1,0 +1,156 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "for-pharmacists",
+  "status": "review",
+  "source": "site/en/for-pharmacists.html",
+  "meta": {
+    "title": "For Pharmacists | ALMAS PHARMA",
+    "description": "For pharmacists we provide dosage form details, storage, alternatives and how to handle enquiries. Scientifically reviewed content for physicians, pharmacists and hospitals.",
+    "canonical": "https://almaspharma.com/en/for-pharmacists.html",
+    "og_title": "For Pharmacists | ALMAS PHARMA",
+    "og_description": "For pharmacists we provide dosage form details, storage, alternatives and how to handle enquiries. Scientifically reviewed content for physicians, pharmacists and hospitals.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Medical Sector",
+    "For Pharmacists"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "For Pharmacists",
+      "lead": "For pharmacists we provide dosage form details, storage, alternatives and how to handle enquiries.",
+      "chips": [
+        "Storage and handling information",
+        "A direct enquiry channel"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-171-960.webp",
+        "alt": "For Pharmacists — medical team",
+        "srcset": "/assets/img/pharma-171-480.webp 480w, /assets/img/pharma-171-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How the medical content is built",
+      "lead": "The physician, pharmacist and hospital are the final checkpoint for everything we publish. Any scientific content is reviewed before it reaches them."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the medical content contains",
+      "lead": "Every item is reviewed before publication, with a version suited to each audience."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From question to answer",
+      "lead": "A documented path protecting scientific accuracy.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Information request",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Scientific review",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Documented answer",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Follow-up",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Medical",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "medical-sector",
+          "title": "Medical Sector",
+          "text": "A section dedicated to physicians, pharmacists and hospitals.",
+          "cta": "Read more",
+          "href": "medical-sector.html"
+        },
+        {
+          "key": "for-physicians",
+          "title": "For Physicians",
+          "text": "Scientific information and services directed to physicians.",
+          "cta": "Read more",
+          "href": "for-physicians.html"
+        },
+        {
+          "key": "for-hospitals",
+          "title": "For Hospitals",
+          "text": "Supporting hospitals with supply and pharmaceutical information.",
+          "cta": "Read more",
+          "href": "for-hospitals.html"
+        },
+        {
+          "key": "scientific-resources",
+          "title": "Scientific Resources",
+          "text": "Scientific information sources that may be consulted.",
+          "cta": "Read more",
+          "href": "scientific-resources.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": [
+    {
+      "path": "meta.description",
+      "from": "Reviewed content",
+      "to": "Scientifically reviewed content",
+      "glossary": "scientific_review"
+    },
+    {
+      "path": "meta.og_description",
+      "from": "Reviewed content",
+      "to": "Scientifically reviewed content",
+      "glossary": "scientific_review"
+    }
+  ]
+}

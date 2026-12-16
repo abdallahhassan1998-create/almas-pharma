@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "international-partnerships",
+  "status": "review",
+  "source": "site/en/international-partnerships.html",
+  "meta": {
+    "title": "International Partnerships | ALMAS PHARMA",
+    "description": "We build relationships with international companies and suppliers on a clear basis: what we can deliver, what the partner needs, and the limits of the market.",
+    "canonical": "https://almaspharma.com/en/international-partnerships.html",
+    "og_title": "International Partnerships | ALMAS PHARMA",
+    "og_description": "We build relationships with international companies and suppliers on a clear basis: what we can deliver, what the partner needs, and the limits of the market.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Pharmaceutical Representation",
+    "International Partnerships"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "International Partnerships",
+      "lead": "We build relationships with international companies and suppliers on a clear basis: what we can deliver, what the partner needs, and the limits of the market.",
+      "chips": [
+        "Expectations managed from the start",
+        "A single point of contact"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "International Partnerships — pharmaceutical workplace",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this service is delivered",
+      "lead": "End-to-end services covering the pharmaceutical product lifecycle in market: from regulatory feasibility to reaching the pharmacy and the hospital."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What you get from this service",
+      "lead": "Three concrete outputs delivered to the partner at the end of the work."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "How this service is delivered",
+      "lead": "One route from analysis to impact measurement.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Needs analysis",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Service selection",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Execution plan",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Impact measurement",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Services",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "representation",
+          "title": "Pharmaceutical Representation",
+          "text": "Representing global pharmaceutical companies and manufacturers before local authorities and markets.",
+          "cta": "Read more",
+          "href": "representation.html"
+        },
+        {
+          "key": "registration",
+          "title": "Product Registration",
+          "text": "Registering pharmaceutical products and following regulatory procedures with competent authorities.",
+          "cta": "Read more",
+          "href": "registration.html"
+        },
+        {
+          "key": "scientific-marketing",
+          "title": "Scientific Marketing",
+          "text": "Scientific marketing grounded in documented pharmaceutical information.",
+          "cta": "Read more",
+          "href": "scientific-marketing.html"
+        },
+        {
+          "key": "medical-promotion",
+          "title": "Medical Promotion",
+          "text": "Educational promotion directed to the medical sector under professional standards.",
+          "cta": "Read more",
+          "href": "medical-promotion.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

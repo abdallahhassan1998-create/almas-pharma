@@ -1,0 +1,117 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partner-portal",
+  "status": "review",
+  "source": "site/en/partner-portal.html",
+  "meta": {
+    "title": "Partner Portal | ALMAS PHARMA",
+    "description": "The partner portal is the structured space for tracking requests and documents. Access is granted through an official request to the team.",
+    "canonical": "https://almaspharma.com/en/partner-portal.html",
+    "og_title": "Partner Portal | ALMAS PHARMA",
+    "og_description": "The partner portal is the structured space for tracking requests and documents. Access is granted through an official request to the team.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-191-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers",
+    "Partner Portal"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Partner Portal",
+      "lead": "The partner portal is the structured space for tracking requests and documents. Access is granted through an official request to the team.",
+      "chips": [
+        "Requests and documents in one place",
+        "Access by official request"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-191-960.webp",
+        "alt": "Partner Portal — scientific business meeting",
+        "srcset": "/assets/img/pharma-191-480.webp 480w, /assets/img/pharma-191-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Partner portal",
+      "key": "outputs",
+      "title": "A structured space for requests and documents",
+      "lead": "The portal is not an open account; access is granted through an official request to the team, to protect the confidentiality of commercial documents.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Documents",
+          "text": "Product file, leaflet and registration documents in one place."
+        },
+        {
+          "key": "item_2",
+          "title": "Requests",
+          "text": "Tracking each request with a clear reference and a named owner."
+        },
+        {
+          "key": "item_3",
+          "title": "Support",
+          "text": "A single support channel for operational enquiries."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How access works",
+      "key": "process",
+      "title": "Three steps",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Official request",
+          "text": "Send a request from the company&#x27;s official email stating the documents needed."
+        },
+        {
+          "key": "item_2",
+          "title": "Verification",
+          "text": "We verify role and authority before granting access."
+        },
+        {
+          "key": "item_3",
+          "title": "Activation",
+          "text": "One reference is assigned per company and an approved contact channel."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "There are currently no automated accounts on the site. Access is arranged manually by the team, and any access link is sent only from an official email."
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Request access",
+      "lead": "Send your request through the official channel with the company name and document type.",
+      "actions": [
+        {
+          "label": "Contact form",
+          "href": "contact.html"
+        },
+        {
+          "label": "Partner support",
+          "href": "partner-support.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

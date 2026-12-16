@@ -1,0 +1,454 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "home",
+  "source": "site/en/home.html",
+  "meta": {
+    "title": "Almas Pharma | Pharmaceutical Representation &amp; Distribution in Iraq",
+    "canonical": "https://almaspharma.com/en/home.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "A specialized scientific bureau connecting global manufacturers with local markets through integrated registration, distribution, and medical marketing services.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Almas Pharma | Pharmaceutical Representation & Distribution in Iraq",
+      "og:description": "A specialized scientific bureau connecting global manufacturers with local markets through integrated registration, distribution, and medical marketing services.",
+      "og:url": "https://almaspharma.com/en/home.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Almas Pharma | Pharmaceutical Representation & Distribution in Iraq",
+      "twitter:description": "A specialized scientific bureau connecting global manufacturers with local markets through integrated registration, distribution, and medical marketing services.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-181-960.webp"
+    }
+  },
+  "crumbs": [],
+  "blocks": [
+    {
+      "type": "hero",
+      "class": "hero hero--home",
+      "lead": "A specialized scientific bureau connecting global manufacturers with local markets through integrated registration, distribution, and medical marketing services.",
+      "kicker": "ALMAS PHARMA · SCIENTIFIC BUREAU · Baghdad, Iraq",
+      "title": "Your Trusted Partner in Pharmaceutical Representation, Registration, and Distribution in Iraq and Jordan",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "What we do",
+          "href": "representation.html",
+          "variant": "btn btn--outline-light"
+        }
+      ],
+      "points": [
+        "One path from registration to the pharmacy",
+        "Scientific content reviewed before publication"
+      ],
+      "image": null
+    },
+    {
+      "type": "strip",
+      "class": "strip",
+      "items": [
+        {
+          "title": "Baghdad, Iraq",
+          "text": "Head office"
+        },
+        {
+          "title": "Iraq &amp; Jordan",
+          "text": "Coverage"
+        },
+        {
+          "title": "Registration to distribution",
+          "text": "End-to-end"
+        },
+        {
+          "title": "Reviewed content",
+          "text": "Before publication"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "What we do",
+      "heading": "One path across the pharmaceutical product lifecycle",
+      "lead": "We do not sell isolated services; we connect representation, registration, scientific marketing and distribution into one measurable plan.",
+      "items": [
+        {
+          "title": "Pharmaceutical representation",
+          "text": "Representing companies and manufacturers under a written mandate and defined scope.",
+          "cta": "Read more",
+          "href": "representation.html",
+          "image": {
+            "src": "/assets/img/service-rep.webp",
+            "alt": "Medical team in an operating theatre looking up at the camera",
+            "srcset": "",
+            "sizes": "",
+            "width": "800",
+            "height": "800"
+          },
+          "tag": ""
+        },
+        {
+          "title": "Product registration",
+          "text": "Structuring the regulatory file and following queries through to a decision.",
+          "cta": "Read more",
+          "href": "registration.html",
+          "image": {
+            "src": "/assets/img/service-reg.webp",
+            "alt": "Orange and white capsules spilling from a vial",
+            "srcset": "",
+            "sizes": "",
+            "width": "800",
+            "height": "534"
+          },
+          "tag": ""
+        },
+        {
+          "title": "Scientific marketing",
+          "text": "Physician- and pharmacist-facing content with documented sources.",
+          "cta": "Read more",
+          "href": "scientific-marketing.html",
+          "image": {
+            "src": "/assets/img/service-mkt.webp",
+            "alt": "Bright, fully equipped operating theatre",
+            "srcset": "",
+            "sizes": "",
+            "width": "800",
+            "height": "450"
+          },
+          "tag": ""
+        },
+        {
+          "title": "Pharmaceutical distribution",
+          "text": "Coordinating distribution channels and measuring actual coverage.",
+          "cta": "Read more",
+          "href": "distribution.html",
+          "image": {
+            "src": "/assets/img/pharma-1430-480.webp",
+            "alt": "Organised pharmaceutical warehouse with tall racking",
+            "srcset": "/assets/img/pharma-1430-480.webp 480w, /assets/img/pharma-1430-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 30vw",
+            "width": "480",
+            "height": "374"
+          },
+          "tag": ""
+        },
+        {
+          "title": "Market development",
+          "text": "Reading demand, price and channel before any entry decision.",
+          "cta": "Read more",
+          "href": "market-development.html",
+          "image": {
+            "src": "/assets/img/pharma-0846-480.webp",
+            "alt": "Aerial view of a city business district",
+            "srcset": "/assets/img/pharma-0846-480.webp 480w, /assets/img/pharma-0846-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 30vw",
+            "width": "480",
+            "height": "272"
+          },
+          "tag": ""
+        },
+        {
+          "title": "Compliance &amp; vigilance",
+          "text": "Following regulatory compliance and the integrity of pharmaceutical information.",
+          "cta": "Read more",
+          "href": "compliance.html",
+          "image": {
+            "src": "/assets/img/pharma-191-480.webp",
+            "alt": "Technicians in a clean room under pharmaceutical manufacturing standards",
+            "srcset": "/assets/img/pharma-191-480.webp 480w, /assets/img/pharma-191-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 30vw",
+            "width": "480",
+            "height": "270"
+          },
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--dark",
+      "eyebrow": "Scientific depth",
+      "heading": "Three pillars that make us a trusted reference",
+      "lead": "Every recommendation rests on scientific review and regulatory reading, not personal judgement.",
+      "items": [
+        {
+          "title": "Research &amp; Development",
+          "text": "Literature review and gap assessment before any investment decision.",
+          "cta": "",
+          "href": "",
+          "image": {
+            "src": "/assets/img/pharma-0952-480.webp",
+            "alt": "Researcher preparing an experiment in a laboratory",
+            "srcset": "/assets/img/pharma-0952-480.webp 480w, /assets/img/pharma-0952-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 31vw",
+            "width": "480",
+            "height": "359"
+          },
+          "tag": "R&amp;D"
+        },
+        {
+          "title": "Clinical Studies",
+          "text": "A critical reading of data and outcomes before scientific messaging is built.",
+          "cta": "",
+          "href": "",
+          "image": {
+            "src": "/assets/img/pharma-684-480.webp",
+            "alt": "Scientist examining a sample in a clinical laboratory",
+            "srcset": "/assets/img/pharma-684-480.webp 480w, /assets/img/pharma-684-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 31vw",
+            "width": "480",
+            "height": "320"
+          },
+          "tag": "CLINICAL"
+        },
+        {
+          "title": "Global Accreditation",
+          "text": "Alignment with registration and quality requirements in target markets.",
+          "cta": "",
+          "href": "",
+          "image": {
+            "src": "/assets/img/pharma-443-480.webp",
+            "alt": "Samples analysed on a laboratory instrument under quality standards",
+            "srcset": "/assets/img/pharma-443-480.webp 480w, /assets/img/pharma-443-960.webp 960w",
+            "sizes": "(max-width:620px) 92vw, (max-width:940px) 46vw, 31vw",
+            "width": "480",
+            "height": "270"
+          },
+          "tag": "GLOBAL"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "class": "section",
+      "eyebrow": "How we work",
+      "heading": "Four stages, a written output at the end of each",
+      "lead": "Procedural discipline is what protects the file and shortens time to market.",
+      "items": [
+        {
+          "title": "Understand the file",
+          "text": "Reviewing documents, specifications and indication, and identifying gaps before any submission.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Build the regulatory path",
+          "text": "Defining requirements, authorities and deadlines, and assembling the file in the right order.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Introduce the market",
+          "text": "Defining the medical audience, distribution channels and reference price before launch.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Measure impact",
+          "text": "A periodic report showing coverage, achievements, blockers and the required decision.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "strip",
+      "class": "section section--tight section--dark",
+      "eyebrow": "Presence",
+      "heading": "Where we operate",
+      "items": [
+        {
+          "title": "Baghdad",
+          "text": "Base of operations"
+        },
+        {
+          "title": "Iraq",
+          "text": "Primary market"
+        },
+        {
+          "title": "Jordan",
+          "text": "Regional gateway"
+        },
+        {
+          "title": "One path",
+          "text": "Registration to distribution"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--dark section--tight",
+      "lead": "Coverage across multiple channels, with strict regulatory compliance at every stage.",
+      "items": [
+        {
+          "title": "The Iraqi market",
+          "text": "Coverage across multiple channels, with strict regulatory compliance at every stage.",
+          "cta": "Read more",
+          "href": "iraq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "The Jordanian market",
+          "text": "A regulated market used as a gateway for assessed regional expansion.",
+          "cta": "Read more",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Portfolio",
+      "heading": "A product directory showing only what we hold documented data for",
+      "lead": "Products and categories are added from the admin panel and appear here immediately, with search by name, active ingredient or category.",
+      "items": [
+        {
+          "title": "Product directory",
+          "text": "Browse everything published in one place.",
+          "cta": "Read more",
+          "href": "products-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Therapeutic categories",
+          "text": "Organising products by class and specialty.",
+          "cta": "Read more",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Search &amp; filter",
+          "text": "Search by name, active ingredient or dosage form.",
+          "cta": "Read more",
+          "href": "product-search.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Medical sector",
+      "heading": "Material suited to each audience",
+      "lead": "Physicians, pharmacists and hospitals read the same thing differently, so we separate the content and review each version before publishing.",
+      "items": [
+        {
+          "title": "For physicians",
+          "text": "Indication, dose and warnings with a clear source.",
+          "cta": "Read more",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For pharmacists",
+          "text": "Dosage form, storage and alternatives.",
+          "cta": "Read more",
+          "href": "for-pharmacists.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For hospitals",
+          "text": "Procurement documents, specifications and transport conditions.",
+          "cta": "Read more",
+          "href": "for-hospitals.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific resources",
+          "text": "Declared references and sourced educational material.",
+          "cta": "Read more",
+          "href": "scientific-resources.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "About us",
+      "heading": "A scientific bureau, not a trading intermediary",
+      "lead": "ALMAS PHARMA works from Baghdad representing pharmaceutical companies and manufacturers and developing their presence in the Iraqi and Jordanian markets. The founding idea is that a bureau should represent the manufacturer honestly, not merely relay orders."
+    },
+    {
+      "type": "quote",
+      "class": "section section--tight",
+      "text": "Pharmaceutical representation is a scientific responsibility before it is a commercial opportunity; every statement we publish must withstand a physician&#x27;s question.",
+      "cite": "The working philosophy at ALMAS PHARMA"
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Latest",
+      "heading": "News and updates"
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Let us start with a clear conversation",
+      "lead": "Tell us about the product and target market and we will come back with an initial scope — or reach us directly on WhatsApp.",
+      "actions": [
+        {
+          "label": "Request a partnership",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "class": "section",
+      "eyebrow": "FAQ",
+      "heading": "Questions we often receive",
+      "lead": "Direct answers, without unmeasurable promises.",
+      "items": [
+        {
+          "q": "What does ALMAS PHARMA offer a pharmaceutical company entering Iraq?",
+          "a": "Institutional representation starting with file and regulatory feasibility assessment, then registration, then building the market and distribution route, with periodic reports. Scope is agreed in writing before starting, so there are no implied mandates."
+        },
+        {
+          "q": "Do you work outside Iraq?",
+          "a": "Yes, we also operate in the Jordanian market as a regional gateway. Each market has different registration and pricing requirements, so every case is assessed separately."
+        },
+        {
+          "q": "How do I request information about a pharmaceutical product?",
+          "a": "Through the information request form or the official email. We ask for the product name, your question and your professional role, because the answer differs between physician, pharmacist and hospital."
+        },
+        {
+          "q": "Does the site provide medical advice?",
+          "a": "No. The content is informational and professional, and is not a substitute for medical assessment or the product&#x27;s approved leaflet."
+        }
+      ]
+    }
+  ]
+}

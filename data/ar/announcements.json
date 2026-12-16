@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "announcements",
+  "status": "review",
+  "source": "site/ar/announcements.html",
+  "meta": {
+    "title": "الإعلانات والتحديثات | ALMAS PHARMA",
+    "description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
+    "canonical": "https://almaspharma.com/ar/announcements.html",
+    "og_title": "الإعلانات والتحديثات | ALMAS PHARMA",
+    "og_description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأخبار",
+    "الإعلانات والتحديثات"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "الإعلانات والتحديثات",
+      "lead": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة.",
+      "chips": [
+        "إعلانات قصيرة",
+        "مصدر واحد للنشر"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "الإعلانات والتحديثات — مؤتمر علمي",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف يُدار هذا المحتوى",
+      "lead": "ننشر ما يمكن التحقق منه: تحديثات الشركة، مواد تعليمية، ومصطلحات دوائية موحّدة تسهّل التواصل المهني."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما تجده في هذا القسم",
+      "lead": "محتوى محدود المصدر، يُحدَّث من لوحة الإدارة."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "دورة نشر المحتوى",
+      "lead": "من التحرير إلى التحديث، بمراجعة في المنتصف.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "التحرير",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "النشر",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "التحديث",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في المعارف",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "news",
+          "title": "الأخبار",
+          "text": "أخبار الشركة وتحديثاتها المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "news.html"
+        },
+        {
+          "key": "events",
+          "title": "الفعاليات",
+          "text": "الفعاليات والمؤتمرات ذات الصلة بالصناعة الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "events.html"
+        },
+        {
+          "key": "glossary",
+          "title": "المصطلحات الدوائية",
+          "text": "مصطلحات دوائية شائعة لتيسير الفهم المهني.",
+          "cta": "اقرأ المزيد",
+          "href": "glossary.html"
+        },
+        {
+          "key": "faq",
+          "title": "الأسئلة الشائعة",
+          "text": "إجابات مختصرة عن الأسئلة الأكثر تكراراً.",
+          "cta": "اقرأ المزيد",
+          "href": "faq.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

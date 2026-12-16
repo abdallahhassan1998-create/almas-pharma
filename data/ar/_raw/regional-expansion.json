@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "regional-expansion",
+  "source": "site/ar/regional-expansion.html",
+  "meta": {
+    "title": "التوسع الإقليمي | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/regional-expansion.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "التوسع الإقليمي قرار مرحلي: لا يُفتح سوق جديد قبل تثبيت السوق الحالي وتغطية تكاليفه. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "التوسع الإقليمي | ALMAS PHARMA",
+      "og:description": "التوسع الإقليمي قرار مرحلي: لا يُفتح سوق جديد قبل تثبيت السوق الحالي وتغطية تكاليفه. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+      "og:url": "https://almaspharma.com/ar/regional-expansion.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1430-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "التوسع الإقليمي | ALMAS PHARMA",
+      "twitter:description": "التوسع الإقليمي قرار مرحلي: لا يُفتح سوق جديد قبل تثبيت السوق الحالي وتغطية تكاليفه. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1430-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأسواق والتغطية",
+    "التوسع الإقليمي"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "التوسع الإقليمي قرار مرحلي: لا يُفتح سوق جديد قبل تثبيت السوق الحالي وتغطية تكاليفه.",
+      "title": "التوسع الإقليمي",
+      "chips": [
+        "توسع مرحلي لا متزامن",
+        "دراسة تكلفة الدخول أولًا"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1430-960.webp",
+        "alt": "التوسع الإقليمي — مستودع أدوية ولوجستيات",
+        "srcset": "/assets/img/pharma-1430-480.webp 480w, /assets/img/pharma-1430-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "748"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تُقرأ هذه السوق",
+      "lead": "نعمل في سوقين لهما منطق تنظيمي وتجاري مختلف: العراق والأردن. هذا الاختلاف هو أساس أي خطة دخول أو توسع."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما يتضمنه التحليل",
+      "lead": "قرار الدخول أو التأجيل يُبنى على هذه العناصر مجتمعة."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "من الدراسة إلى التغطية",
+      "lead": "كل خطوة تُقاس قبل الانتقال إلى التالية.",
+      "items": [
+        {
+          "title": "دراسة السوق",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "اختيار القناة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسعير",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التغطية",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في الأسواق",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "الأسواق والتغطية",
+          "text": "عرض الأسواق التي تعمل فيها الشركة.",
+          "cta": "اقرأ المزيد",
+          "href": "markets-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "السوق العراقي",
+          "text": "التوزيع والتمثيل الدوائي داخل العراق.",
+          "cta": "اقرأ المزيد",
+          "href": "iraq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "السوق الأردني",
+          "text": "التعامل مع الشركات الدولية والتوزيع في الأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "شبكة التوزيع",
+          "text": "تنظيم شبكة التوزيع بين العراق والأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "distribution-network.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "هل تحتاج تفاصيل أكثر عن هذا الموضوع؟",
+      "lead": "أرسل سؤالك وسيصلك رد من المسؤول المختص، أو اطلب شراكة مباشرة.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

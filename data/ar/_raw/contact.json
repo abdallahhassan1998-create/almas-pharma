@@ -1,0 +1,140 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "contact",
+  "source": "site/ar/contact.html",
+  "meta": {
+    "title": "تواصل معنا | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/contact.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "هاتف، واتساب، بريد إلكتروني، ونموذج منظم. اختر القناة الأنسب لطلبك وستجد ردًا من المسؤول المختص. هاتف +964 771 055 7972 وبريد رسمي.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "تواصل معنا | ALMAS PHARMA",
+      "og:description": "هاتف، واتساب، بريد إلكتروني، ونموذج منظم. اختر القناة الأنسب لطلبك وستجد ردًا من المسؤول المختص. هاتف +964 771 055 7972 وبريد رسمي.",
+      "og:url": "https://almaspharma.com/ar/contact.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "تواصل معنا | ALMAS PHARMA",
+      "twitter:description": "هاتف، واتساب، بريد إلكتروني، ونموذج منظم. اختر القناة الأنسب لطلبك وستجد ردًا من المسؤول المختص. هاتف +964 771 055 7972 وبريد رسمي.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-188-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "تواصل معنا"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "هاتف، واتساب، بريد إلكتروني، ونموذج منظم. اختر القناة الأنسب لطلبك وستجد ردًا من المسؤول المختص.",
+      "title": "تواصل معنا",
+      "chips": [
+        "رد من المسؤول المختص",
+        "ساعات عمل معلنة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-188-960.webp",
+        "alt": "تواصل معنا — صيدلية مستشفى",
+        "srcset": "/assets/img/pharma-188-480.webp 480w, /assets/img/pharma-188-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "تواصل",
+      "heading": "أرسل طلبك",
+      "lead": "املأ الحقول التالية بدقة. كلما كان الطلب أوضح كان الرد أسرع وأدق.",
+      "items": [
+        {
+          "title": "الهاتف / واتساب",
+          "text": "+964 771 055 7972",
+          "cta": "",
+          "href": "tel:+9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "البريد الإلكتروني",
+          "text": "info@almaspharma.com",
+          "cta": "",
+          "href": "mailto:info@almaspharma.com",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "WhatsApp",
+          "text": "+964 771 055 7972",
+          "cta": "",
+          "href": "https://wa.me/9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المقر",
+          "text": "بغداد، العراق",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "ساعات العمل",
+          "text": "الأحد – الخميس · 9:00 – 17:00",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "قنوات مباشرة",
+      "heading": "أو تواصل فورًا",
+      "items": [
+        {
+          "title": "هاتف",
+          "text": "+964 771 055 7972",
+          "cta": "اقرأ المزيد",
+          "href": "tel:+9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "واتساب",
+          "text": "مراسلة سريعة خلال ساعات العمل",
+          "cta": "اقرأ المزيد",
+          "href": "https://wa.me/9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "البريد الرسمي",
+          "text": "info@almaspharma.com",
+          "cta": "اقرأ المزيد",
+          "href": "mailto:info@almaspharma.com",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "الموقع في بغداد، العراق. الزيارات تُرتَّب مسبقًا عبر القنوات الرسمية أعلاه."
+      ]
+    }
+  ]
+}

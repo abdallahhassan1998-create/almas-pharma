@@ -1,0 +1,166 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "partners-overview",
+  "source": "site/ar/partners-overview.html",
+  "meta": {
+    "title": "الشركاء والمصانع | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/partners-overview.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الشركاء والمصانع | ALMAS PHARMA",
+      "og:description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "og:url": "https://almaspharma.com/ar/partners-overview.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الشركاء والمصانع | ALMAS PHARMA",
+      "twitter:description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-646-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الشركاء والمصانع"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية.",
+      "title": "الشركاء والمصانع",
+      "chips": [
+        "دور محدد لكل شريك",
+        "تواصل عبر مرجع واحد"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "الشركاء والمصانع — اجتماع عمل علمي",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تُدار هذه الشراكة",
+      "lead": "الشراكة عندنا عقد واضح: صلاحيات محددة، التزامات متبادلة، وتقارير دورية تُظهر ما أُنجز وما هو متوقع."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما يشمله التعاون",
+      "lead": "التزامات متبادلة مكتوبة، لكل طرف دور واضح."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "من الطلب إلى الشراكة",
+      "lead": "أربع مراحل واضحة قبل التوقيع وبعده.",
+      "items": [
+        {
+          "title": "طلب التمثيل",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التقييم المتبادل",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التوقيع والانطلاق",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الدعم المستمر",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في الشركاء",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "طلب التمثيل",
+          "text": "تقديم طلب لتمثيل شركة أو مصنع دوائي.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-request.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "نموذج الوكالة",
+          "text": "شرح نموذج الوكالة الدوائية وآلية عمله.",
+          "cta": "اقرأ المزيد",
+          "href": "agency-model.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تقييم الشركاء",
+          "text": "تقييم الشركاء المحتملين قبل بدء التعاون.",
+          "cta": "اقرأ المزيد",
+          "href": "due-diligence.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "انضمام الشركاء",
+          "text": "خطوات انضمام الشريك إلى شبكة العمل.",
+          "cta": "اقرأ المزيد",
+          "href": "partner-onboarding.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

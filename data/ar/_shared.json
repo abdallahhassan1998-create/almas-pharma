@@ -1,0 +1,981 @@
+{
+  "$schema": "almas/shared@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "header": {
+    "topbar": {
+      "contacts": [
+        {
+          "text": "+964 771 055 7972",
+          "href": "tel:+9647710557972"
+        },
+        {
+          "text": "info@almaspharma.com",
+          "href": "mailto:info@almaspharma.com"
+        },
+        {
+          "text": "بغداد، العراق",
+          "href": ""
+        }
+      ],
+      "badge": "صحة أفضل · غدٌ أكثر إشراقًا",
+      "lang": {
+        "label": "English",
+        "href": "../en/about.html",
+        "lang": "en"
+      }
+    },
+    "nav": [
+      {
+        "label": "الشركة",
+        "href": "about.html",
+        "columns": [
+          {
+            "title": "الشركة",
+            "links": [
+              {
+                "label": "الرئيسية",
+                "href": "home.html"
+              },
+              {
+                "label": "من نحن",
+                "href": "about.html"
+              },
+              {
+                "label": "الرؤية والرسالة",
+                "href": "vision-mission.html"
+              },
+              {
+                "label": "القيم والمبادئ",
+                "href": "values.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "الإدارة والقيادة",
+                "href": "leadership.html"
+              },
+              {
+                "label": "منهجية العمل",
+                "href": "methodology.html"
+              },
+              {
+                "label": "الالتزام بالجودة",
+                "href": "quality-commitment.html"
+              },
+              {
+                "label": "مسيرتنا",
+                "href": "history.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "قيادة الملفات",
+          "text": "من يقود القرار العلمي والتنظيمي في الشركة.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "leadership.html"
+          }
+        }
+      },
+      {
+        "label": "الخدمات",
+        "href": "representation.html",
+        "columns": [
+          {
+            "title": "الخدمات",
+            "links": [
+              {
+                "label": "التمثيل الدوائي",
+                "href": "representation.html"
+              },
+              {
+                "label": "تسجيل المنتجات",
+                "href": "registration.html"
+              },
+              {
+                "label": "التسويق العلمي",
+                "href": "scientific-marketing.html"
+              },
+              {
+                "label": "الترويج الطبي",
+                "href": "medical-promotion.html"
+              },
+              {
+                "label": "تطوير الأسواق",
+                "href": "market-development.html"
+              },
+              {
+                "label": "إدارة المنتجات",
+                "href": "product-management.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "الاستيراد والتوريد",
+                "href": "import-supply.html"
+              },
+              {
+                "label": "التوزيع الدوائي",
+                "href": "distribution.html"
+              },
+              {
+                "label": "الشراكات الدولية",
+                "href": "international-partnerships.html"
+              },
+              {
+                "label": "دعم العملاء",
+                "href": "customer-support.html"
+              },
+              {
+                "label": "الشؤون التنظيمية",
+                "href": "regulatory-affairs.html"
+              },
+              {
+                "label": "اليقظة الدوائية",
+                "href": "pharmacovigilance.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "التمثيل الدوائي",
+          "text": "نطاق مكتوب وصلاحيات محددة من أول يوم.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "representation.html"
+          }
+        }
+      },
+      {
+        "label": "آليات العمل",
+        "href": "representation-process.html",
+        "columns": [
+          {
+            "title": "آليات العمل",
+            "links": [
+              {
+                "label": "آلية التمثيل",
+                "href": "representation-process.html"
+              },
+              {
+                "label": "ملف التسجيل",
+                "href": "registration-dossier.html"
+              },
+              {
+                "label": "النشرة والملفات العلمية",
+                "href": "labeling-artwork.html"
+              },
+              {
+                "label": "التسعير والتغطية",
+                "href": "pricing-reimbursement.html"
+              },
+              {
+                "label": "اختيار الموزعين",
+                "href": "distributor-selection.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "الشؤون الطبية",
+                "href": "medical-affairs.html"
+              },
+              {
+                "label": "إدارة فريق المبيعات",
+                "href": "sales-force.html"
+              },
+              {
+                "label": "التواصل الرقمي",
+                "href": "digital-engagement.html"
+              },
+              {
+                "label": "شبكة اللوجستيات",
+                "href": "logistics-network.html"
+              },
+              {
+                "label": "الامتثال التنظيمي",
+                "href": "compliance.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "آلية التمثيل",
+          "text": "خمس مراحل من أول اتصال إلى أول تقرير.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "representation-process.html"
+          }
+        }
+      },
+      {
+        "label": "المنتجات",
+        "href": "products-overview.html",
+        "columns": [
+          {
+            "title": "المنتجات",
+            "links": [
+              {
+                "label": "دليل المنتجات",
+                "href": "products-overview.html"
+              },
+              {
+                "label": "التصنيفات العلاجية",
+                "href": "product-categories.html"
+              },
+              {
+                "label": "الأشكال الصيدلانية",
+                "href": "dosage-forms.html"
+              },
+              {
+                "label": "المواد الفعالة",
+                "href": "active-ingredients.html"
+              },
+              {
+                "label": "النشرات العلمية",
+                "href": "scientific-leaflets.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "البحث في المنتجات",
+                "href": "product-search.html"
+              },
+              {
+                "label": "دليل معلومات المنتجات",
+                "href": "product-info-request.html"
+              },
+              {
+                "label": "وثائق الجودة",
+                "href": "quality-docs.html"
+              },
+              {
+                "label": "إدارة العلامات",
+                "href": "brand-management.html"
+              },
+              {
+                "label": "تطوير المحفظة",
+                "href": "portfolio-development.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "البحث في المنتجات",
+          "text": "ابحث بالاسم أو المادة الفعالة أو التصنيف.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "product-search.html"
+          }
+        }
+      },
+      {
+        "label": "الشركاء",
+        "href": "partners-overview.html",
+        "columns": [
+          {
+            "title": "الشركاء",
+            "links": [
+              {
+                "label": "الشركاء والمصانع",
+                "href": "partners-overview.html"
+              },
+              {
+                "label": "طلب التمثيل",
+                "href": "representation-request.html"
+              },
+              {
+                "label": "نموذج الوكالة",
+                "href": "agency-model.html"
+              },
+              {
+                "label": "تقييم الشركاء",
+                "href": "due-diligence.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "انضمام الشركاء",
+                "href": "partner-onboarding.html"
+              },
+              {
+                "label": "دعم الشركاء",
+                "href": "partner-support.html"
+              },
+              {
+                "label": "بوابة الشركاء",
+                "href": "partner-portal.html"
+              },
+              {
+                "label": "أسئلة الشراكة",
+                "href": "partnership-faq.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "طلب التمثيل",
+          "text": "أرسل بيانات الشركة والمنتج والسوق المستهدف.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "representation-request.html"
+          }
+        }
+      },
+      {
+        "label": "الأسواق",
+        "href": "markets-overview.html",
+        "columns": [
+          {
+            "title": "الأسواق",
+            "links": [
+              {
+                "label": "الأسواق والتغطية",
+                "href": "markets-overview.html"
+              },
+              {
+                "label": "السوق العراقي",
+                "href": "iraq.html"
+              },
+              {
+                "label": "السوق الأردني",
+                "href": "jordan.html"
+              },
+              {
+                "label": "التوسع الإقليمي",
+                "href": "regional-expansion.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "شبكة التوزيع",
+                "href": "distribution-network.html"
+              },
+              {
+                "label": "دخول الأسواق",
+                "href": "market-entry.html"
+              },
+              {
+                "label": "أبحاث السوق",
+                "href": "market-research.html"
+              },
+              {
+                "label": "دعم المناقصات",
+                "href": "tender-support.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "السوق العراقي",
+          "text": "السوق الأساسي: تغطية متعددة القنوات.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "iraq.html"
+          }
+        }
+      },
+      {
+        "label": "القطاع الطبي",
+        "href": "medical-sector.html",
+        "columns": [
+          {
+            "title": "القطاع الطبي",
+            "links": [
+              {
+                "label": "القطاع الطبي",
+                "href": "medical-sector.html"
+              },
+              {
+                "label": "للأطباء",
+                "href": "for-physicians.html"
+              },
+              {
+                "label": "للصيادلة",
+                "href": "for-pharmacists.html"
+              },
+              {
+                "label": "للمستشفيات",
+                "href": "for-hospitals.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "الموارد العلمية",
+                "href": "scientific-resources.html"
+              },
+              {
+                "label": "الفعاليات والمؤتمرات",
+                "href": "medical-events.html"
+              },
+              {
+                "label": "التواصل مع الفريق العلمي",
+                "href": "medical-team-contact.html"
+              },
+              {
+                "label": "التعليم المستمر",
+                "href": "continuing-education.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "للأطباء",
+          "text": "معلومة تخدم القرار السريري بمصدر واضح.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "for-physicians.html"
+          }
+        }
+      },
+      {
+        "label": "المعارف",
+        "href": "news.html",
+        "columns": [
+          {
+            "title": "المعارف",
+            "links": [
+              {
+                "label": "الأخبار",
+                "href": "news.html"
+              },
+              {
+                "label": "الفعاليات",
+                "href": "events.html"
+              },
+              {
+                "label": "الإعلانات والتحديثات",
+                "href": "announcements.html"
+              },
+              {
+                "label": "المصطلحات الدوائية",
+                "href": "glossary.html"
+              }
+            ]
+          },
+          {
+            "title": "المزيد",
+            "links": [
+              {
+                "label": "الأسئلة الشائعة",
+                "href": "faq.html"
+              },
+              {
+                "label": "سياسة الخصوصية",
+                "href": "privacy.html"
+              },
+              {
+                "label": "الشروط والأحكام",
+                "href": "terms.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "الأسئلة الشائعة",
+          "text": "إجابات مباشرة عن الأسئلة المتكررة.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "faq.html"
+          }
+        }
+      },
+      {
+        "label": "التواصل",
+        "href": "contact.html",
+        "columns": [
+          {
+            "title": "التواصل",
+            "links": [
+              {
+                "label": "تواصل معنا",
+                "href": "contact.html"
+              },
+              {
+                "label": "طلب شراكة",
+                "href": "partnership-request.html"
+              },
+              {
+                "label": "طلب معلومات عن منتج",
+                "href": "product-information-request.html"
+              },
+              {
+                "label": "الوظائف والتقديم",
+                "href": "careers.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "طلب شراكة",
+          "text": "نموذج رسمي لطلب شراكة أو وكالة.",
+          "cta": {
+            "label": "اكتشف",
+            "href": "partnership-request.html"
+          }
+        }
+      }
+    ],
+    "drawer": [
+      {
+        "title": "الشركة",
+        "links": [
+          {
+            "label": "الرئيسية",
+            "href": "home.html"
+          },
+          {
+            "label": "من نحن",
+            "href": "about.html"
+          },
+          {
+            "label": "الرؤية والرسالة",
+            "href": "vision-mission.html"
+          },
+          {
+            "label": "القيم والمبادئ",
+            "href": "values.html"
+          },
+          {
+            "label": "الإدارة والقيادة",
+            "href": "leadership.html"
+          },
+          {
+            "label": "منهجية العمل",
+            "href": "methodology.html"
+          },
+          {
+            "label": "الالتزام بالجودة",
+            "href": "quality-commitment.html"
+          },
+          {
+            "label": "مسيرتنا",
+            "href": "history.html"
+          }
+        ]
+      },
+      {
+        "title": "الخدمات",
+        "links": [
+          {
+            "label": "التمثيل الدوائي",
+            "href": "representation.html"
+          },
+          {
+            "label": "تسجيل المنتجات",
+            "href": "registration.html"
+          },
+          {
+            "label": "التسويق العلمي",
+            "href": "scientific-marketing.html"
+          },
+          {
+            "label": "الترويج الطبي",
+            "href": "medical-promotion.html"
+          },
+          {
+            "label": "تطوير الأسواق",
+            "href": "market-development.html"
+          },
+          {
+            "label": "إدارة المنتجات",
+            "href": "product-management.html"
+          },
+          {
+            "label": "الاستيراد والتوريد",
+            "href": "import-supply.html"
+          },
+          {
+            "label": "التوزيع الدوائي",
+            "href": "distribution.html"
+          },
+          {
+            "label": "الشراكات الدولية",
+            "href": "international-partnerships.html"
+          },
+          {
+            "label": "دعم العملاء",
+            "href": "customer-support.html"
+          },
+          {
+            "label": "الشؤون التنظيمية",
+            "href": "regulatory-affairs.html"
+          },
+          {
+            "label": "اليقظة الدوائية",
+            "href": "pharmacovigilance.html"
+          }
+        ]
+      },
+      {
+        "title": "آليات العمل",
+        "links": [
+          {
+            "label": "آلية التمثيل",
+            "href": "representation-process.html"
+          },
+          {
+            "label": "ملف التسجيل",
+            "href": "registration-dossier.html"
+          },
+          {
+            "label": "النشرة والملفات العلمية",
+            "href": "labeling-artwork.html"
+          },
+          {
+            "label": "التسعير والتغطية",
+            "href": "pricing-reimbursement.html"
+          },
+          {
+            "label": "اختيار الموزعين",
+            "href": "distributor-selection.html"
+          },
+          {
+            "label": "الشؤون الطبية",
+            "href": "medical-affairs.html"
+          },
+          {
+            "label": "إدارة فريق المبيعات",
+            "href": "sales-force.html"
+          },
+          {
+            "label": "التواصل الرقمي",
+            "href": "digital-engagement.html"
+          },
+          {
+            "label": "شبكة اللوجستيات",
+            "href": "logistics-network.html"
+          },
+          {
+            "label": "الامتثال التنظيمي",
+            "href": "compliance.html"
+          }
+        ]
+      },
+      {
+        "title": "المنتجات",
+        "links": [
+          {
+            "label": "دليل المنتجات",
+            "href": "products-overview.html"
+          },
+          {
+            "label": "التصنيفات العلاجية",
+            "href": "product-categories.html"
+          },
+          {
+            "label": "الأشكال الصيدلانية",
+            "href": "dosage-forms.html"
+          },
+          {
+            "label": "المواد الفعالة",
+            "href": "active-ingredients.html"
+          },
+          {
+            "label": "النشرات العلمية",
+            "href": "scientific-leaflets.html"
+          },
+          {
+            "label": "البحث في المنتجات",
+            "href": "product-search.html"
+          },
+          {
+            "label": "دليل معلومات المنتجات",
+            "href": "product-info-request.html"
+          },
+          {
+            "label": "وثائق الجودة",
+            "href": "quality-docs.html"
+          },
+          {
+            "label": "إدارة العلامات",
+            "href": "brand-management.html"
+          },
+          {
+            "label": "تطوير المحفظة",
+            "href": "portfolio-development.html"
+          }
+        ]
+      },
+      {
+        "title": "الشركاء",
+        "links": [
+          {
+            "label": "الشركاء والمصانع",
+            "href": "partners-overview.html"
+          },
+          {
+            "label": "طلب التمثيل",
+            "href": "representation-request.html"
+          },
+          {
+            "label": "نموذج الوكالة",
+            "href": "agency-model.html"
+          },
+          {
+            "label": "تقييم الشركاء",
+            "href": "due-diligence.html"
+          },
+          {
+            "label": "انضمام الشركاء",
+            "href": "partner-onboarding.html"
+          },
+          {
+            "label": "دعم الشركاء",
+            "href": "partner-support.html"
+          },
+          {
+            "label": "بوابة الشركاء",
+            "href": "partner-portal.html"
+          },
+          {
+            "label": "أسئلة الشراكة",
+            "href": "partnership-faq.html"
+          }
+        ]
+      },
+      {
+        "title": "الأسواق",
+        "links": [
+          {
+            "label": "الأسواق والتغطية",
+            "href": "markets-overview.html"
+          },
+          {
+            "label": "السوق العراقي",
+            "href": "iraq.html"
+          },
+          {
+            "label": "السوق الأردني",
+            "href": "jordan.html"
+          },
+          {
+            "label": "التوسع الإقليمي",
+            "href": "regional-expansion.html"
+          },
+          {
+            "label": "شبكة التوزيع",
+            "href": "distribution-network.html"
+          },
+          {
+            "label": "دخول الأسواق",
+            "href": "market-entry.html"
+          },
+          {
+            "label": "أبحاث السوق",
+            "href": "market-research.html"
+          },
+          {
+            "label": "دعم المناقصات",
+            "href": "tender-support.html"
+          }
+        ]
+      },
+      {
+        "title": "القطاع الطبي",
+        "links": [
+          {
+            "label": "القطاع الطبي",
+            "href": "medical-sector.html"
+          },
+          {
+            "label": "للأطباء",
+            "href": "for-physicians.html"
+          },
+          {
+            "label": "للصيادلة",
+            "href": "for-pharmacists.html"
+          },
+          {
+            "label": "للمستشفيات",
+            "href": "for-hospitals.html"
+          },
+          {
+            "label": "الموارد العلمية",
+            "href": "scientific-resources.html"
+          },
+          {
+            "label": "الفعاليات والمؤتمرات",
+            "href": "medical-events.html"
+          },
+          {
+            "label": "التواصل مع الفريق العلمي",
+            "href": "medical-team-contact.html"
+          },
+          {
+            "label": "التعليم المستمر",
+            "href": "continuing-education.html"
+          }
+        ]
+      },
+      {
+        "title": "المعارف",
+        "links": [
+          {
+            "label": "الأخبار",
+            "href": "news.html"
+          },
+          {
+            "label": "الفعاليات",
+            "href": "events.html"
+          },
+          {
+            "label": "الإعلانات والتحديثات",
+            "href": "announcements.html"
+          },
+          {
+            "label": "المصطلحات الدوائية",
+            "href": "glossary.html"
+          },
+          {
+            "label": "الأسئلة الشائعة",
+            "href": "faq.html"
+          },
+          {
+            "label": "سياسة الخصوصية",
+            "href": "privacy.html"
+          },
+          {
+            "label": "الشروط والأحكام",
+            "href": "terms.html"
+          }
+        ]
+      },
+      {
+        "title": "التواصل",
+        "links": [
+          {
+            "label": "تواصل معنا",
+            "href": "contact.html"
+          },
+          {
+            "label": "طلب شراكة",
+            "href": "partnership-request.html"
+          },
+          {
+            "label": "طلب معلومات عن منتج",
+            "href": "product-information-request.html"
+          },
+          {
+            "label": "الوظائف والتقديم",
+            "href": "careers.html"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "brand_text": "مكتب علمي دوائي في بغداد يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في العراق والأردن.",
+    "brand_note": "صحة أفضل · غدٌ أكثر إشراقًا",
+    "columns": [
+      {
+        "title": "الشركة",
+        "links": [
+          {
+            "label": "من نحن",
+            "href": "about.html"
+          },
+          {
+            "label": "الرؤية والرسالة",
+            "href": "vision-mission.html"
+          },
+          {
+            "label": "القيم والمبادئ",
+            "href": "values.html"
+          },
+          {
+            "label": "الإدارة والقيادة",
+            "href": "leadership.html"
+          },
+          {
+            "label": "منهجية العمل",
+            "href": "methodology.html"
+          }
+        ]
+      },
+      {
+        "title": "الخدمات",
+        "links": [
+          {
+            "label": "التمثيل الدوائي",
+            "href": "representation.html"
+          },
+          {
+            "label": "تسجيل المنتجات",
+            "href": "registration.html"
+          },
+          {
+            "label": "التسويق العلمي",
+            "href": "scientific-marketing.html"
+          },
+          {
+            "label": "التوزيع الدوائي",
+            "href": "distribution.html"
+          },
+          {
+            "label": "تطوير الأسواق",
+            "href": "market-development.html"
+          }
+        ]
+      },
+      {
+        "title": "التواصل",
+        "links": [
+          {
+            "label": "info@almaspharma.com",
+            "href": "mailto:info@almaspharma.com"
+          },
+          {
+            "label": "واتساب",
+            "href": "https://wa.me/9647710557972"
+          }
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "label": "سياسة الخصوصية",
+        "href": "privacy.html"
+      },
+      {
+        "label": "الشروط والأحكام",
+        "href": "terms.html"
+      },
+      {
+        "label": "FAQ",
+        "href": "faq.html"
+      },
+      {
+        "label": "المصطلحات",
+        "href": "glossary.html"
+      },
+      {
+        "label": "خريطة الموقع",
+        "href": "../sitemap.xml"
+      }
+    ],
+    "copyright": "© 2026 ALMAS PHARMA. جميع الحقوق محفوظة"
+  }
+}

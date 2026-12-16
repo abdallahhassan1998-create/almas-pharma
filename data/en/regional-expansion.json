@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "regional-expansion",
+  "status": "review",
+  "source": "site/en/regional-expansion.html",
+  "meta": {
+    "title": "Regional Expansion | ALMAS PHARMA",
+    "description": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered.",
+    "canonical": "https://almaspharma.com/en/regional-expansion.html",
+    "og_title": "Regional Expansion | ALMAS PHARMA",
+    "og_description": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1430-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage",
+    "Regional Expansion"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Regional Expansion",
+      "lead": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered.",
+      "chips": [
+        "Staged, not simultaneous, expansion",
+        "Entry cost studied first"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1430-960.webp",
+        "alt": "Regional Expansion — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-1430-480.webp 480w, /assets/img/pharma-1430-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "748"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Market study",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Channel selection",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Pricing",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Coverage",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "markets-overview",
+          "title": "Markets &amp; Coverage",
+          "text": "An overview of the markets in which the company operates.",
+          "cta": "Read more",
+          "href": "markets-overview.html"
+        },
+        {
+          "key": "iraq",
+          "title": "Iraq Market",
+          "text": "Pharmaceutical distribution and representation inside Iraq.",
+          "cta": "Read more",
+          "href": "iraq.html"
+        },
+        {
+          "key": "jordan",
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html"
+        },
+        {
+          "key": "distribution-network",
+          "title": "Distribution Network",
+          "text": "Organizing the distribution network between Iraq and Jordan.",
+          "cta": "Read more",
+          "href": "distribution-network.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Need more detail on this topic?",
+      "lead": "Send your question and you will hear from the responsible person, or request a partnership directly.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

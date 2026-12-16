@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "registration-dossier",
+  "status": "review",
+  "source": "site/ar/registration-dossier.html",
+  "meta": {
+    "title": "ملف التسجيل | ALMAS PHARMA",
+    "description": "ملف التسجيل الجيد هو الذي يجيب عن أسئلة المراجع قبل أن يسألها: المصدر، الثبات، الطريقة، والمواصفات. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "canonical": "https://almaspharma.com/ar/registration-dossier.html",
+    "og_title": "ملف التسجيل | ALMAS PHARMA",
+    "og_description": "ملف التسجيل الجيد هو الذي يجيب عن أسئلة المراجع قبل أن يسألها: المصدر، الثبات، الطريقة، والمواصفات. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0952-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل",
+    "ملف التسجيل"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "ملف التسجيل",
+      "lead": "ملف التسجيل الجيد هو الذي يجيب عن أسئلة المراجع قبل أن يسألها: المصدر، الثبات، الطريقة، والمواصفات.",
+      "chips": [
+        "فهرس موحد لكل ملف",
+        "نقص واحد يعطّل الملف كله"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0952-960.webp",
+        "alt": "ملف التسجيل — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-0952-480.webp 480w, /assets/img/pharma-0952-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "717"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "الاستلام",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "الإغلاق",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "representation-process",
+          "title": "آلية التمثيل",
+          "text": "خطوات التمثيل الدوائي من التقييم حتى التنفيذ.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-process.html"
+        },
+        {
+          "key": "labeling-artwork",
+          "title": "النشرة والملفات العلمية",
+          "text": "إعداد النشرة الدوائية والملفات العلمية الخاصة بالمنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "labeling-artwork.html"
+        },
+        {
+          "key": "pricing-reimbursement",
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html"
+        },
+        {
+          "key": "distributor-selection",
+          "title": "اختيار الموزعين",
+          "text": "معايير اختيار شركاء التوزيع والتحقق من تغطيتهم.",
+          "cta": "اقرأ المزيد",
+          "href": "distributor-selection.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل هذا ما تبحث عنه؟",
+      "lead": "استخدم القناة الرسمية للتواصل مع الفريق المختص، وسيُخصص مرجع واحد لطلبك.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

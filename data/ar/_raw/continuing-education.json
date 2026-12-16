@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "continuing-education",
+  "source": "site/ar/continuing-education.html",
+  "meta": {
+    "title": "التعليم المستمر | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/continuing-education.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "التعليم المستمر | ALMAS PHARMA",
+      "og:description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+      "og:url": "https://almaspharma.com/ar/continuing-education.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "التعليم المستمر | ALMAS PHARMA",
+      "twitter:description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "القطاع الطبي",
+    "التعليم المستمر"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى.",
+      "title": "التعليم المستمر",
+      "chips": [
+        "محتوى موجز وعملي",
+        "تحديث وفق المستجدات"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "التعليم المستمر — فريق طبي",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف يُبنى المحتوى الطبي",
+      "lead": "الطبيب والصيدلي والمستشفى هم نقطة التحقق الأخيرة لكل ما ننشره. لذلك يُراجع أي محتوى علمي قبل أن يصل إليهم."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما يحتويه المحتوى الطبي",
+      "lead": "كل مادة تُراجع قبل النشر، ولكل جمهور نسخة مناسبة."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "من السؤال إلى الرد",
+      "lead": "مسار موثق يحمي دقة المعلومة العلمية.",
+      "items": [
+        {
+          "title": "طلب المعلومة",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة العلمية",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الرد الموثق",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المتابعة",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في القطاع الطبي",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "القطاع الطبي",
+          "text": "قسم موجّه للأطباء والصيادلة والمستشفيات.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-sector.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للأطباء",
+          "text": "معلومات علمية وخدمات موجّهة للأطباء.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للصيادلة",
+          "text": "معلومات وخدمات موجّهة للصيادلة.",
+          "cta": "اقرأ المزيد",
+          "href": "for-pharmacists.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للمستشفيات",
+          "text": "دعم المستشفيات في التوريد والمعلومات الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "for-hospitals.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "هل تحتاج تفاصيل أكثر عن هذا الموضوع؟",
+      "lead": "أرسل سؤالك وسيصلك رد من المسؤول المختص، أو اطلب شراكة مباشرة.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

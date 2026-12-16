@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "registration",
+  "status": "review",
+  "source": "site/en/registration.html",
+  "meta": {
+    "title": "Product Registration | ALMAS PHARMA",
+    "description": "Registration is the product's gateway to the market. We structure the file, follow up on queries, and close each point before moving on.",
+    "canonical": "https://almaspharma.com/en/registration.html",
+    "og_title": "Product Registration | ALMAS PHARMA",
+    "og_description": "Registration is the product's gateway to the market. We structure the file, follow up on queries, and close each point before moving on.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1244-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Pharmaceutical Representation",
+    "Product Registration"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Product Registration",
+      "lead": "Registration is the product&#x27;s gateway to the market. We structure the file, follow up on queries, and close each point before moving on.",
+      "chips": [
+        "A complete file before submission",
+        "Documented follow-up on queries"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1244-960.webp",
+        "alt": "Product Registration — pharmaceutical workplace",
+        "srcset": "/assets/img/pharma-1244-480.webp 480w, /assets/img/pharma-1244-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this service is delivered",
+      "lead": "End-to-end services covering the pharmaceutical product lifecycle in market: from regulatory feasibility to reaching the pharmacy and the hospital."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What you get from this service",
+      "lead": "Three concrete outputs delivered to the partner at the end of the work."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "How this service is delivered",
+      "lead": "One route from analysis to impact measurement.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Needs analysis",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Service selection",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Execution plan",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Impact measurement",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Services",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "representation",
+          "title": "Pharmaceutical Representation",
+          "text": "Representing global pharmaceutical companies and manufacturers before local authorities and markets.",
+          "cta": "Read more",
+          "href": "representation.html"
+        },
+        {
+          "key": "scientific-marketing",
+          "title": "Scientific Marketing",
+          "text": "Scientific marketing grounded in documented pharmaceutical information.",
+          "cta": "Read more",
+          "href": "scientific-marketing.html"
+        },
+        {
+          "key": "medical-promotion",
+          "title": "Medical Promotion",
+          "text": "Educational promotion directed to the medical sector under professional standards.",
+          "cta": "Read more",
+          "href": "medical-promotion.html"
+        },
+        {
+          "key": "market-development",
+          "title": "Market Development",
+          "text": "Developing markets and sales and distribution channels in Iraq and Jordan.",
+          "cta": "Read more",
+          "href": "market-development.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

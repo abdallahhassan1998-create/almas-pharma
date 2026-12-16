@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "methodology",
+  "status": "review",
+  "source": "site/ar/methodology.html",
+  "meta": {
+    "title": "منهجية العمل | ALMAS PHARMA",
+    "description": "منهجيتنا أربع مراحل: فهم الملف، بناء المسار التنظيمي، تعريف السوق، ثم قياس الأثر. لا ننتقل إلى مرحلة قبل إغلاق سابقتها. ALMAS PHARMA — بغداد، العراق.",
+    "canonical": "https://almaspharma.com/ar/methodology.html",
+    "og_title": "منهجية العمل | ALMAS PHARMA",
+    "og_description": "منهجيتنا أربع مراحل: فهم الملف، بناء المسار التنظيمي، تعريف السوق، ثم قياس الأثر. لا ننتقل إلى مرحلة قبل إغلاق سابقتها. ALMAS PHARMA — بغداد، العراق.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-343-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "من نحن",
+    "منهجية العمل"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "منهجية العمل",
+      "lead": "منهجيتنا أربع مراحل: فهم الملف، بناء المسار التنظيمي، تعريف السوق، ثم قياس الأثر. لا ننتقل إلى مرحلة قبل إغلاق سابقتها.",
+      "chips": [
+        "مسؤولية واحدة لكل مرحلة",
+        "مخرجات مكتوبة في نهاية كل مرحلة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-343-960.webp",
+        "alt": "منهجية العمل — بيئة عمل مؤسسية",
+        "srcset": "/assets/img/pharma-343-480.webp 480w, /assets/img/pharma-343-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف يظهر ذلك في العمل المؤسسي",
+      "lead": "مكتب علمي دوائي يعمل من بغداد، ويبني جسرًا مباشرًا بين المصنّع الدوائي والسوق المحلي: تمثيل، تسجيل، تسويق علمي، وتوزيع منضبط."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "المحاور الثلاثة في الملف المؤسسي",
+      "lead": "ما نتولاه فعليًا في هذا الجانب، وليس ما نعلنه فقط."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "كيف يسير الملف مؤسسيًا",
+      "lead": "أربع مراحل بمسؤول محدد في كل واحدة.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "تقييم الملف",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "بناء المسار التنظيمي",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "تعريف السوق",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "متابعة الأداء",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الشركة",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "home",
+          "title": "الرئيسية",
+          "text": "منصة التعريف بجهود الشركة في مجال التمثيل الدوائي والتسويق العلمي.",
+          "cta": "اقرأ المزيد",
+          "href": "home.html"
+        },
+        {
+          "key": "about",
+          "title": "من نحن",
+          "text": "تعريف بـ ALMAS PHARMA Scientific Bureau ومقرها بغداد.",
+          "cta": "اقرأ المزيد",
+          "href": "about.html"
+        },
+        {
+          "key": "vision-mission",
+          "title": "الرؤية والرسالة",
+          "text": "رؤية ورسالة تستندان إلى العلم والشراكة وتحسين الصحة.",
+          "cta": "اقرأ المزيد",
+          "href": "vision-mission.html"
+        },
+        {
+          "key": "values",
+          "title": "القيم والمبادئ",
+          "text": "القيم المؤسسية المستمدة من شعار العلم والشراكة وصحة أفضل.",
+          "cta": "اقرأ المزيد",
+          "href": "values.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل هذا ما تبحث عنه؟",
+      "lead": "استخدم القناة الرسمية للتواصل مع الفريق المختص، وسيُخصص مرجع واحد لطلبك.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

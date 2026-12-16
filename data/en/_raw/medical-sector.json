@@ -1,0 +1,150 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "medical-sector",
+  "source": "site/en/medical-sector.html",
+  "meta": {
+    "title": "Medical Sector | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/medical-sector.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "The medical sector is where the product's impact actually lands. We therefore build material suited to each audience. Reviewed content for physicians…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Medical Sector | ALMAS PHARMA",
+      "og:description": "The medical sector is where the product's impact actually lands. We therefore build material suited to each audience. Reviewed content for physicians…",
+      "og:url": "https://almaspharma.com/en/medical-sector.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Medical Sector | ALMAS PHARMA",
+      "twitter:description": "The medical sector is where the product's impact actually lands. We therefore build material suited to each audience. Reviewed content for physicians…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-646-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Medical Sector"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "The medical sector is where the product&#x27;s impact actually lands. We therefore build material suited to each audience.",
+      "title": "Medical Sector",
+      "chips": [
+        "Material for each audience",
+        "Scientific review before presentation"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "Medical Sector — medical team",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Audiences",
+      "heading": "Dedicated content for each medical audience",
+      "lead": "The same product is read differently by a physician, a pharmacist and a hospital. We separate the material and review it before publishing.",
+      "items": [
+        {
+          "title": "For physicians",
+          "text": "Indication, dose, warnings and interactions with a clear source.",
+          "cta": "Read more",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For pharmacists",
+          "text": "Dosage form, storage, alternatives and handling enquiries.",
+          "cta": "Read more",
+          "href": "for-pharmacists.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "For hospitals",
+          "text": "Specifications, procurement documents and provable transport conditions.",
+          "cta": "Read more",
+          "href": "for-hospitals.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific resources",
+          "text": "Declared references and sourced educational material.",
+          "cta": "Read more",
+          "href": "scientific-resources.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Other channels",
+      "heading": "Structured scientific contact",
+      "items": [
+        {
+          "title": "Events and conferences",
+          "text": "What we attend and what we learn from recurring questions.",
+          "cta": "Read more",
+          "href": "medical-events.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific team",
+          "text": "A direct channel for a specific scientific question.",
+          "cta": "Read more",
+          "href": "medical-team-contact.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Continuing education",
+          "text": "Concise material applicable in practice.",
+          "cta": "Read more",
+          "href": "continuing-education.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "Published content is informational and professional, and is not individual medical advice. Therapeutic decisions remain with the treating physician, based on the approved leaflet."
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Do you have a specific scientific question?",
+      "lead": "Send the product name, your question and your professional role, and you will receive a documented answer from the scientific team.",
+      "actions": [
+        {
+          "label": "Contact the scientific team",
+          "href": "medical-team-contact.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Request product information",
+          "href": "product-information-request.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

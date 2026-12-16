@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "active-ingredients",
+  "source": "site/en/active-ingredients.html",
+  "meta": {
+    "title": "Active Ingredients | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/active-ingredients.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "The active ingredient is the basis for comparing products; any listing without it remains incomplete. Documented product data with instant directory search.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Active Ingredients | ALMAS PHARMA",
+      "og:description": "The active ingredient is the basis for comparing products; any listing without it remains incomplete. Documented product data with instant directory search.",
+      "og:url": "https://almaspharma.com/en/active-ingredients.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1142-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Active Ingredients | ALMAS PHARMA",
+      "twitter:description": "The active ingredient is the basis for comparing products; any listing without it remains incomplete. Documented product data with instant directory search.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1142-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory",
+    "Active Ingredients"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "The active ingredient is the basis for comparing products; any listing without it remains incomplete.",
+      "title": "Active Ingredients",
+      "chips": [
+        "Active ingredient name and strength",
+        "A scientific source for each entry"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1142-960.webp",
+        "alt": "Active Ingredients — pharmaceutical products",
+        "srcset": "/assets/img/pharma-1142-480.webp 480w, /assets/img/pharma-1142-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "707"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How product data is presented",
+      "lead": "We treat pharmaceutical product data as a trust: name, active ingredient, dosage form and source are all documented before publication."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What you find in this section",
+      "lead": "Structured data read quickly by physicians, pharmacists and buyers."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From data to publication",
+      "lead": "Four steps that protect data accuracy.",
+      "items": [
+        {
+          "title": "Data intake",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Verification",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Classification",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Publish and update",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Products",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Product Directory",
+          "text": "An organized directory of pharmaceutical product files that can be managed in the portfolio.",
+          "cta": "Read more",
+          "href": "products-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Therapeutic Categories",
+          "text": "Classifying products by therapeutic category and medical specialty.",
+          "cta": "Read more",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Dosage Forms",
+          "text": "Presenting dosage forms within the product directory.",
+          "cta": "Read more",
+          "href": "dosage-forms.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific Leaflets",
+          "text": "Scientific files and medicinal leaflets linked to products.",
+          "cta": "Read more",
+          "href": "scientific-leaflets.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

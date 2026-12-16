@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "portfolio-development",
+  "status": "review",
+  "source": "site/ar/portfolio-development.html",
+  "meta": {
+    "title": "تطوير المحفظة | ALMAS PHARMA",
+    "description": "تطوير المحفظة قرار توزيع موارد: أي منتج يُضاف، وأي منتج يُوقف، وبأي أولوية. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد.",
+    "canonical": "https://almaspharma.com/ar/portfolio-development.html",
+    "og_title": "تطوير المحفظة | ALMAS PHARMA",
+    "og_description": "تطوير المحفظة قرار توزيع موارد: أي منتج يُضاف، وأي منتج يُوقف، وبأي أولوية. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "دليل المنتجات",
+    "تطوير المحفظة"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "تطوير المحفظة",
+      "lead": "تطوير المحفظة قرار توزيع موارد: أي منتج يُضاف، وأي منتج يُوقف، وبأي أولوية.",
+      "chips": [
+        "تحليل فجوات المحفظة",
+        "أولوية حسب الجدوى التنظيمية والتجارية"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1132-960.webp",
+        "alt": "تطوير المحفظة — منتجات دوائية",
+        "srcset": "/assets/img/pharma-1132-480.webp 480w, /assets/img/pharma-1132-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُعرض بيانات المنتج",
+      "lead": "نتعامل مع بيانات المنتج الدوائي بوصفها أمانة: الاسم، المادة الفعالة، الشكل الصيدلاني، والمصدر — كلها تُوثّق قبل أن تُنشر."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما تجده في هذا القسم",
+      "lead": "بيانات منظمة تُقرأ بسرعة من الطبيب والصيدلي والمشتري."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من البيانات إلى النشر",
+      "lead": "أربع خطوات تحمي دقة المعلومة.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "استلام البيانات",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "التحقق",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التصنيف",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "النشر والتحديث",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في المنتجات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "products-overview",
+          "title": "دليل المنتجات",
+          "text": "دليل منظم لملفات المنتجات الدوائية التي يمكن إدارة محفظتها.",
+          "cta": "اقرأ المزيد",
+          "href": "products-overview.html"
+        },
+        {
+          "key": "product-categories",
+          "title": "التصنيفات العلاجية",
+          "text": "تصنيف المنتجات وفق الفئة العلاجية والتخصص الطبي.",
+          "cta": "اقرأ المزيد",
+          "href": "product-categories.html"
+        },
+        {
+          "key": "dosage-forms",
+          "title": "الأشكال الصيدلانية",
+          "text": "عرض الأشكال الصيدلانية ضمن دليل المنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "dosage-forms.html"
+        },
+        {
+          "key": "active-ingredients",
+          "title": "المواد الفعالة",
+          "text": "ربط المنتجات بالمادة الفعالة وبياناتها العلمية.",
+          "cta": "اقرأ المزيد",
+          "href": "active-ingredients.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل تحتاج تفاصيل أكثر عن هذا الموضوع؟",
+      "lead": "أرسل سؤالك وسيصلك رد من المسؤول المختص، أو اطلب شراكة مباشرة.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

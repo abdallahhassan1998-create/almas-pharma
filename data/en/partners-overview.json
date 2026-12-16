@@ -1,0 +1,142 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partners-overview",
+  "status": "review",
+  "source": "site/en/partners-overview.html",
+  "meta": {
+    "title": "Partners &amp; Manufacturers | ALMAS PHARMA",
+    "description": "We work with representation and distribution partners in Iraq and Jordan, defining each partner's role, scope and responsibility.",
+    "canonical": "https://almaspharma.com/en/partners-overview.html",
+    "og_title": "Partners & Manufacturers | ALMAS PHARMA",
+    "og_description": "We work with representation and distribution partners in Iraq and Jordan, defining each partner's role, scope and responsibility.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Partners &amp; Manufacturers",
+      "lead": "We work with representation and distribution partners in Iraq and Jordan, defining each partner&#x27;s role, scope and responsibility.",
+      "chips": [
+        "A defined role for each partner",
+        "Contact through one reference"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "Partners & Manufacturers — scientific business meeting",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this partnership is managed",
+      "lead": "Partnership here is a clear contract: defined mandates, mutual obligations, and periodic reports showing what has been achieved and what is expected."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the cooperation covers",
+      "lead": "Written mutual obligations, with a clear role for each side."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From request to partnership",
+      "lead": "Four clear stages before and after signing.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Representation request",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Mutual assessment",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Signing and launch",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Ongoing support",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Partners",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "representation-request",
+          "title": "Representation Request",
+          "text": "Submitting a request to represent a pharmaceutical company or manufacturer.",
+          "cta": "Read more",
+          "href": "representation-request.html"
+        },
+        {
+          "key": "agency-model",
+          "title": "Agency Model",
+          "text": "Explaining the pharmaceutical agency model and how it operates.",
+          "cta": "Read more",
+          "href": "agency-model.html"
+        },
+        {
+          "key": "due-diligence",
+          "title": "Partner Due Diligence",
+          "text": "Assessing potential partners before cooperation begins.",
+          "cta": "Read more",
+          "href": "due-diligence.html"
+        },
+        {
+          "key": "partner-onboarding",
+          "title": "Partner Onboarding",
+          "text": "Steps for a partner joining the business network.",
+          "cta": "Read more",
+          "href": "partner-onboarding.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

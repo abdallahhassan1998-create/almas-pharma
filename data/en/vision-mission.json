@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "vision-mission",
+  "status": "review",
+  "source": "site/en/vision-mission.html",
+  "meta": {
+    "title": "Vision &amp; Mission | ALMAS PHARMA",
+    "description": "Our vision is that pharmaceutical representation be disciplined scientific work; our mission is to shorten the distance between a documented pharmaceutical…",
+    "canonical": "https://almaspharma.com/en/vision-mission.html",
+    "og_title": "Vision & Mission | ALMAS PHARMA",
+    "og_description": "Our vision is that pharmaceutical representation be disciplined scientific work; our mission is to shorten the distance between a documented pharmaceutical…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0846-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "About Us",
+    "Vision &amp; Mission"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Vision &amp; Mission",
+      "lead": "Our vision is that pharmaceutical representation be disciplined scientific work; our mission is to shorten the distance between a documented pharmaceutical product and the patient who needs it.",
+      "chips": [
+        "Decisions built on data, not estimates",
+        "Transparency about the limits of what we can deliver"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0846-960.webp",
+        "alt": "Vision & Mission — corporate environment",
+        "srcset": "/assets/img/pharma-0846-480.webp 480w, /assets/img/pharma-0846-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "544"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this shows up in institutional practice",
+      "lead": "A scientific bureau working from Baghdad, building a direct bridge between pharmaceutical manufacturers and the local market: representation, registration, scientific marketing and disciplined distribution."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "The three axes of the institutional file",
+      "lead": "What we actually handle here, not only what we announce."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "How the file moves institutionally",
+      "lead": "Four stages, each with a named owner.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Assessment of the file",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Building the regulatory path",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Market introduction",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Performance follow-up",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Company",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "home",
+          "title": "Home",
+          "text": "A gateway presenting the company&#x27;s work in pharmaceutical representation and scientific marketing.",
+          "cta": "Read more",
+          "href": "home.html"
+        },
+        {
+          "key": "about",
+          "title": "About Us",
+          "text": "An introduction to ALMAS PHARMA Scientific Bureau, headquartered in Baghdad.",
+          "cta": "Read more",
+          "href": "about.html"
+        },
+        {
+          "key": "values",
+          "title": "Values &amp; Principles",
+          "text": "Institutional values derived from the motto of science, partnership and better health.",
+          "cta": "Read more",
+          "href": "values.html"
+        },
+        {
+          "key": "leadership",
+          "title": "Leadership",
+          "text": "Leadership of Dr. Ridha Alsaedi, Chief Executive Officer and Founder.",
+          "cta": "Read more",
+          "href": "leadership.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

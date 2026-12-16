@@ -1,0 +1,70 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "product-search",
+  "source": "site/en/product-search.html",
+  "meta": {
+    "title": "Product Search | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/product-search.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Search by name, active ingredient or category, and results come only from published data. Documented product data with instant directory search.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Product Search | ALMAS PHARMA",
+      "og:description": "Search by name, active ingredient or category, and results come only from published data. Documented product data with instant directory search.",
+      "og:url": "https://almaspharma.com/en/product-search.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1143-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Product Search | ALMAS PHARMA",
+      "twitter:description": "Search by name, active ingredient or category, and results come only from published data. Documented product data with instant directory search.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1143-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory",
+    "Product Search"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Search by name, active ingredient or category, and results come only from published data.",
+      "title": "Product Search",
+      "chips": [
+        "Instant search and filtering",
+        "Results from published data"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1143-960.webp",
+        "alt": "Product Search — pharmaceutical products",
+        "srcset": "/assets/img/pharma-1143-480.webp 480w, /assets/img/pharma-1143-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Product search",
+      "heading": "Search by name, active ingredient or category",
+      "lead": "Search is instant across published data. Results update as you type without reloading the page.",
+      "paragraphs": [
+        "Results: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "Data comes from the site admin panel. Any product missing from results has not been published yet or its data is incomplete."
+      ]
+    }
+  ]
+}

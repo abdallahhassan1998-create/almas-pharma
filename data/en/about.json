@@ -1,0 +1,145 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "about",
+  "status": "review",
+  "source": "site/en/about.html",
+  "meta": {
+    "title": "About Us | ALMAS PHARMA",
+    "description": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in…",
+    "canonical": "https://almaspharma.com/en/about.html",
+    "og_title": "About Us | ALMAS PHARMA",
+    "og_description": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "About Us"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "About Us",
+      "lead": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in the Iraqi and Jordanian markets.",
+      "chips": [
+        "Institutional representation, not transient brokerage",
+        "Practical knowledge of supply and distribution channels"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "About Us — corporate environment",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Who we are",
+      "key": "intro",
+      "title": "A pharmaceutical scientific bureau in Baghdad",
+      "lead": "ALMAS PHARMA is a pharmaceutical scientific bureau specialising in representing pharmaceutical companies and manufacturers and developing their presence in the Iraqi and Jordanian markets, covering the chain from file assessment to the product reaching distribution channels."
+    },
+    {
+      "type": "section",
+      "eyebrow": "What defines us",
+      "key": "differentiators",
+      "title": "Four commitments we are answerable for",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "A written scope",
+          "text": "No implied mandates; every right and responsibility is written before starting."
+        },
+        {
+          "key": "item_2",
+          "title": "A documented source",
+          "text": "Any published pharmaceutical information is tied to a reference document."
+        },
+        {
+          "key": "item_3",
+          "title": "Measurement, not impression",
+          "text": "We measure coverage, movement and time instead of descriptive reports."
+        },
+        {
+          "key": "item_4",
+          "title": "Realistic timing",
+          "text": "We give an estimate we can meet and announce any change early."
+        }
+      ]
+    },
+    {
+      "type": "strip",
+      "eyebrow": "At a glance",
+      "key": "facts",
+      "title": "Facts about the work",
+      "items": [
+        {
+          "key": "item_1",
+          "value": "Baghdad",
+          "label": "Head office"
+        },
+        {
+          "key": "item_2",
+          "value": "2",
+          "label": "Two core markets: Iraq and Jordan"
+        },
+        {
+          "key": "item_3",
+          "value": "10",
+          "label": "Pharmaceutical activity areas"
+        },
+        {
+          "key": "item_4",
+          "value": "AR/EN",
+          "label": "Bilingual content"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Leadership",
+      "key": "leadership",
+      "title": "Who leads the work",
+      "lead": "Leadership is a responsibility for accuracy before it is a responsibility for growth.",
+      "items": [
+        {
+          "key": "leadership",
+          "title": "Leadership",
+          "text": "Who leads files and regulatory and commercial decisions.",
+          "cta": "Read more",
+          "href": "leadership.html"
+        },
+        {
+          "key": "methodology",
+          "title": "Methodology",
+          "text": "Four stages, with a written output for each.",
+          "cta": "Read more",
+          "href": "methodology.html"
+        },
+        {
+          "key": "quality-commitment",
+          "title": "Quality commitment",
+          "text": "Independent review before publication, not after.",
+          "cta": "Read more",
+          "href": "quality-commitment.html"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "key": "quote",
+      "text": "We do not promise what we cannot measure, nor publish what we cannot evidence.",
+      "cite": "Working principle"
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

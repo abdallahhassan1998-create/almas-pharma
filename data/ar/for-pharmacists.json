@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "for-pharmacists",
+  "status": "review",
+  "source": "site/ar/for-pharmacists.html",
+  "meta": {
+    "title": "للصيادلة | ALMAS PHARMA",
+    "description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+    "canonical": "https://almaspharma.com/ar/for-pharmacists.html",
+    "og_title": "للصيادلة | ALMAS PHARMA",
+    "og_description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "القطاع الطبي",
+    "للصيادلة"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "للصيادلة",
+      "lead": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات.",
+      "chips": [
+        "معلومات تخزين وتعامل",
+        "قناة مباشرة للاستفسار"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-171-960.webp",
+        "alt": "للصيادلة — فريق طبي",
+        "srcset": "/assets/img/pharma-171-480.webp 480w, /assets/img/pharma-171-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف يُبنى المحتوى الطبي",
+      "lead": "الطبيب والصيدلي والمستشفى هم نقطة التحقق الأخيرة لكل ما ننشره. لذلك يُراجع أي محتوى علمي قبل أن يصل إليهم."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما يحتويه المحتوى الطبي",
+      "lead": "كل مادة تُراجع قبل النشر، ولكل جمهور نسخة مناسبة."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من السؤال إلى الرد",
+      "lead": "مسار موثق يحمي دقة المعلومة العلمية.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "طلب المعلومة",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة العلمية",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "الرد الموثق",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "المتابعة",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في القطاع الطبي",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "medical-sector",
+          "title": "القطاع الطبي",
+          "text": "قسم موجّه للأطباء والصيادلة والمستشفيات.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-sector.html"
+        },
+        {
+          "key": "for-physicians",
+          "title": "للأطباء",
+          "text": "معلومات علمية وخدمات موجّهة للأطباء.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html"
+        },
+        {
+          "key": "for-hospitals",
+          "title": "للمستشفيات",
+          "text": "دعم المستشفيات في التوريد والمعلومات الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "for-hospitals.html"
+        },
+        {
+          "key": "scientific-resources",
+          "title": "الموارد العلمية",
+          "text": "مصادر المعلومات العلمية التي يمكن الرجوع إليها.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-resources.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

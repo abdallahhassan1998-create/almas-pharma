@@ -1,0 +1,166 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "markets-overview",
+  "source": "site/en/markets-overview.html",
+  "meta": {
+    "title": "Markets &amp; Coverage | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/markets-overview.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Markets & Coverage | ALMAS PHARMA",
+      "og:description": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements.",
+      "og:url": "https://almaspharma.com/en/markets-overview.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0846-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Markets & Coverage | ALMAS PHARMA",
+      "twitter:description": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0846-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements.",
+      "title": "Markets &amp; Coverage",
+      "chips": [
+        "Comparing requirements before entry",
+        "A local partner in each market"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0846-960.webp",
+        "alt": "Markets & Coverage — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-0846-480.webp 480w, /assets/img/pharma-0846-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "544"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "title": "Market study",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Channel selection",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pricing",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Coverage",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Iraq Market",
+          "text": "Pharmaceutical distribution and representation inside Iraq.",
+          "cta": "Read more",
+          "href": "iraq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Regional Expansion",
+          "text": "Opportunities for expansion into neighboring regional markets.",
+          "cta": "Read more",
+          "href": "regional-expansion.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Distribution Network",
+          "text": "Organizing the distribution network between Iraq and Jordan.",
+          "cta": "Read more",
+          "href": "distribution-network.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

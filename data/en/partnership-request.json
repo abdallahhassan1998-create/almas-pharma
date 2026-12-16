@@ -1,0 +1,114 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partnership-request",
+  "status": "review",
+  "source": "site/en/partnership-request.html",
+  "meta": {
+    "title": "Partnership Request | ALMAS PHARMA",
+    "description": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment.",
+    "canonical": "https://almaspharma.com/en/partnership-request.html",
+    "og_title": "Partnership Request | ALMAS PHARMA",
+    "og_description": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Contact Us",
+    "Partnership Request"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Partnership Request",
+      "lead": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment.",
+      "chips": [
+        "Complete data saves time",
+        "A written official response"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-181-960.webp",
+        "alt": "Partnership Request — hospital pharmacy",
+        "srcset": "/assets/img/pharma-181-480.webp 480w, /assets/img/pharma-181-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Partnership request",
+      "key": "cta",
+      "title": "Submit a partnership or agency request",
+      "lead": "In your message, include: company name, product(s), target market and the type of cooperation requested. We will come back with an initial scope.",
+      "items": [
+        {
+          "key": "tel_9647710557972",
+          "title": "Phone / WhatsApp",
+          "text": "+964 771 055 7972",
+          "href": "tel:+9647710557972"
+        },
+        {
+          "key": "mailto_info_almaspharma_com",
+          "title": "Email address",
+          "text": "info@almaspharma.com",
+          "href": "mailto:info@almaspharma.com"
+        },
+        {
+          "key": "9647710557972",
+          "title": "WhatsApp",
+          "text": "+964 771 055 7972",
+          "href": "https://wa.me/9647710557972"
+        },
+        {
+          "key": "item_4",
+          "title": "Office",
+          "text": "Baghdad, Iraq"
+        },
+        {
+          "key": "item_5",
+          "title": "Working hours",
+          "text": "Sunday – Thursday · 9:00 – 17:00"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "Do not send sensitive personal data or confidential documents in the first message. Documents are requested later through a secure channel after initial assessment."
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Before sending",
+      "key": "facts_2",
+      "title": "What speeds up the answer",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Company details",
+          "text": "Official name, country of origin and activity."
+        },
+        {
+          "key": "item_2",
+          "title": "The product",
+          "text": "Name, active ingredient and dosage form."
+        },
+        {
+          "key": "item_3",
+          "title": "The market",
+          "text": "Iraq, Jordan or both, with priority."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

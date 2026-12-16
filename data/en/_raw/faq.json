@@ -1,0 +1,134 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "faq",
+  "source": "site/en/faq.html",
+  "meta": {
+    "title": "FAQ | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/faq.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Questions we actually receive: about partnership, representation, information requests, and the limits of what we can provide.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "FAQ | ALMAS PHARMA",
+      "og:description": "Questions we actually receive: about partnership, representation, information requests, and the limits of what we can provide.",
+      "og:url": "https://almaspharma.com/en/faq.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "FAQ | ALMAS PHARMA",
+      "twitter:description": "Questions we actually receive: about partnership, representation, information requests, and the limits of what we can provide.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-086-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "News",
+    "FAQ"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Questions we actually receive: about partnership, representation, information requests, and the limits of what we can provide.",
+      "title": "FAQ",
+      "chips": [
+        "Answers without exaggeration",
+        "We say what we do not know"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "FAQ — scientific conference",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "faq",
+      "class": "section",
+      "eyebrow": "FAQ",
+      "heading": "Questions we actually receive",
+      "lead": "If your question is not here, send it through the contact form; we add recurring ones.",
+      "items": [
+        {
+          "q": "How do I start a representation request?",
+          "a": "Send the company, product and target market details through the representation request form. We will come back with an initial scope and a request for the required documents."
+        },
+        {
+          "q": "Which documents are usually required?",
+          "a": "Company registration, product specification, leaflet, certificate of origin or analysis where needed, and any regulatory documents issued in the country of origin."
+        },
+        {
+          "q": "Do you represent every product?",
+          "a": "No. We represent what can be defended scientifically and regulatorily in the target market, and the scope is defined in writing for each product."
+        },
+        {
+          "q": "How long does registration take?",
+          "a": "We do not give a fixed figure; the duration depends on file completeness and the authority&#x27;s response. We provide an initial estimate after assessing the file."
+        },
+        {
+          "q": "Do you work in Jordan?",
+          "a": "Yes, within our regional scope and with a local partner where needed."
+        },
+        {
+          "q": "What is the difference between representation and distribution?",
+          "a": "Representation concerns rights and responsibility toward the marketing authorisation holder; distribution concerns the product&#x27;s actual movement through channels. Both may sit in one contract with clear boundaries."
+        },
+        {
+          "q": "Do you provide pharmacovigilance?",
+          "a": "We receive any adverse-effect report, route it to the competent authority and document it; we do not provide individual medical assessment."
+        },
+        {
+          "q": "How do you protect my data?",
+          "a": "We collect the minimum data needed to answer, retain it as long as the work requires, and do not share it for commercial purposes."
+        },
+        {
+          "q": "Can I visit your office?",
+          "a": "The office is in Baghdad, and visits are arranged in advance through official channels."
+        },
+        {
+          "q": "Where do I find product information?",
+          "a": "In the product directory, which shows data published from the admin panel, with search and filtering by name, active ingredient or category."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Related",
+      "heading": "Looking for something else?",
+      "items": [
+        {
+          "title": "Partnership FAQ",
+          "text": "Questions about scope, contract and obligations.",
+          "cta": "Read more",
+          "href": "partnership-faq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pharma glossary",
+          "text": "Standard definitions of common terms.",
+          "cta": "Read more",
+          "href": "glossary.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Contact us",
+          "text": "An official channel for a new question.",
+          "cta": "Read more",
+          "href": "contact.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

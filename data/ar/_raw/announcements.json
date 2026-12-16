@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "announcements",
+  "source": "site/ar/announcements.html",
+  "meta": {
+    "title": "الإعلانات والتحديثات | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/announcements.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الإعلانات والتحديثات | ALMAS PHARMA",
+      "og:description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
+      "og:url": "https://almaspharma.com/ar/announcements.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الإعلانات والتحديثات | ALMAS PHARMA",
+      "twitter:description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأخبار",
+    "الإعلانات والتحديثات"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة.",
+      "title": "الإعلانات والتحديثات",
+      "chips": [
+        "إعلانات قصيرة",
+        "مصدر واحد للنشر"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "الإعلانات والتحديثات — مؤتمر علمي",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف يُدار هذا المحتوى",
+      "lead": "ننشر ما يمكن التحقق منه: تحديثات الشركة، مواد تعليمية، ومصطلحات دوائية موحّدة تسهّل التواصل المهني."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما تجده في هذا القسم",
+      "lead": "محتوى محدود المصدر، يُحدَّث من لوحة الإدارة."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "دورة نشر المحتوى",
+      "lead": "من التحرير إلى التحديث، بمراجعة في المنتصف.",
+      "items": [
+        {
+          "title": "التحرير",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشر",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التحديث",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في المعارف",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "الأخبار",
+          "text": "أخبار الشركة وتحديثاتها المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "news.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الفعاليات",
+          "text": "الفعاليات والمؤتمرات ذات الصلة بالصناعة الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "events.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المصطلحات الدوائية",
+          "text": "مصطلحات دوائية شائعة لتيسير الفهم المهني.",
+          "cta": "اقرأ المزيد",
+          "href": "glossary.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الأسئلة الشائعة",
+          "text": "إجابات مختصرة عن الأسئلة الأكثر تكراراً.",
+          "cta": "اقرأ المزيد",
+          "href": "faq.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

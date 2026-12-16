@@ -1,0 +1,119 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "careers",
+  "source": "site/en/careers.html",
+  "meta": {
+    "title": "Careers | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/careers.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver. Phone +964 771 055 7972 and official…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Careers | ALMAS PHARMA",
+      "og:description": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver. Phone +964 771 055 7972 and official…",
+      "og:url": "https://almaspharma.com/en/careers.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Careers | ALMAS PHARMA",
+      "twitter:description": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver. Phone +964 771 055 7972 and official…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-086-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Contact Us",
+    "Careers"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "We look for precise people, not hasty ones. Applying starts with a short CV and a note explaining what you can deliver.",
+      "title": "Careers",
+      "chips": [
+        "Precision before speed",
+        "Apply via the official email"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "Careers — hospital pharmacy",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "steps",
+      "class": "section",
+      "eyebrow": "Careers",
+      "heading": "How to join the team",
+      "lead": "We look for precise people, not hasty ones. Pharmaceutical work does not tolerate guesswork.",
+      "items": [
+        {
+          "title": "Choose the area",
+          "text": "Regulatory, scientific, commercial or operational — specify where you can genuinely add value.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Send a short CV",
+          "text": "A two-page CV and a note explaining what you have delivered, not what you wish for.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Initial review",
+          "text": "We review fit for the area, and answer every application clearly.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Interview",
+          "text": "A short technical interview measuring precision in handling information.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "There are currently no advertised vacancies with titles or numbers. Applications are speculative, kept in the candidate record, and sent to ridha@almaspharma.com."
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Send your CV",
+      "lead": "Write in the subject line: Application — the area you are targeting.",
+      "actions": [
+        {
+          "label": "Official email",
+          "href": "mailto:ridha@almaspharma.com",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

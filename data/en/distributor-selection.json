@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "distributor-selection",
+  "status": "review",
+  "source": "site/en/distributor-selection.html",
+  "meta": {
+    "title": "Distributor Selection | ALMAS PHARMA",
+    "description": "Choosing a distributor is based on actual coverage, compliance with the cold chain where needed, and reporting quality — not on declared size.",
+    "canonical": "https://almaspharma.com/en/distributor-selection.html",
+    "og_title": "Distributor Selection | ALMAS PHARMA",
+    "og_description": "Choosing a distributor is based on actual coverage, compliance with the cold chain where needed, and reporting quality — not on declared size.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-619-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Representation Process",
+    "Distributor Selection"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Distributor Selection",
+      "lead": "Choosing a distributor is based on actual coverage, compliance with the cold chain where needed, and reporting quality — not on declared size.",
+      "chips": [
+        "Field verification of coverage",
+        "Quarterly performance review"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-619-960.webp",
+        "alt": "Distributor Selection — pharmaceutical laboratory",
+        "srcset": "/assets/img/pharma-619-480.webp 480w, /assets/img/pharma-619-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "614"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this stage runs",
+      "lead": "We work through defined steps and distributed responsibilities, because procedural discipline is what protects the pharmaceutical file and shortens time to market."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "Outputs of this stage",
+      "lead": "We do not move to the next stage before closing these outputs."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "The order of stages",
+      "lead": "No stage is skipped at the expense of another.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Intake",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Review",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Execution",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Closure",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Process",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "representation-process",
+          "title": "Representation Process",
+          "text": "The steps of pharmaceutical representation from assessment to execution.",
+          "cta": "Read more",
+          "href": "representation-process.html"
+        },
+        {
+          "key": "registration-dossier",
+          "title": "Registration Dossier",
+          "text": "Organizing the registration dossier and required documents.",
+          "cta": "Read more",
+          "href": "registration-dossier.html"
+        },
+        {
+          "key": "labeling-artwork",
+          "title": "Leaflets &amp; Scientific Files",
+          "text": "Preparing the medicinal leaflet and scientific files for products.",
+          "cta": "Read more",
+          "href": "labeling-artwork.html"
+        },
+        {
+          "key": "pricing-reimbursement",
+          "title": "Pricing &amp; Reimbursement",
+          "text": "Pricing and reimbursement pathways in target markets.",
+          "cta": "Read more",
+          "href": "pricing-reimbursement.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

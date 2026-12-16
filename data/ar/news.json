@@ -1,0 +1,88 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "news",
+  "status": "review",
+  "source": "site/ar/news.html",
+  "meta": {
+    "title": "الأخبار | ALMAS PHARMA",
+    "description": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق. أخبار ومواد تعليمية ومصطلحات دوائية.",
+    "canonical": "https://almaspharma.com/ar/news.html",
+    "og_title": "الأخبار | ALMAS PHARMA",
+    "og_description": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق. أخبار ومواد تعليمية ومصطلحات دوائية.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأخبار"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "الأخبار",
+      "lead": "كل خبر هنا منشور من لوحة الإدارة، أي أنه يمر بمراجعة قبل الظهور. لا أخبار تلقائية ولا محتوى غير موثّق.",
+      "chips": [
+        "نشر عبر لوحة الإدارة",
+        "مراجعة قبل الظهور"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "الأخبار — مؤتمر علمي",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "الأخبار",
+      "key": "news",
+      "title": "أحدث ما نُشر"
+    },
+    {
+      "type": "section",
+      "eyebrow": "أقسام مرتبطة",
+      "key": "explore",
+      "title": "أين تجد بقية المحتوى",
+      "items": [
+        {
+          "key": "events",
+          "title": "الفعاليات",
+          "text": "الفعاليات والمؤتمرات ذات الصلة.",
+          "cta": "اقرأ المزيد",
+          "href": "events.html"
+        },
+        {
+          "key": "announcements",
+          "title": "الإعلانات والتحديثات",
+          "text": "تحديثات قصيرة عن الخدمة والمواعيد.",
+          "cta": "اقرأ المزيد",
+          "href": "announcements.html"
+        },
+        {
+          "key": "glossary",
+          "title": "المصطلحات الدوائية",
+          "text": "مسرد موحد للمصطلحات المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "glossary.html"
+        },
+        {
+          "key": "faq",
+          "title": "الأسئلة الشائعة",
+          "text": "إجابات عن الأسئلة المتكررة.",
+          "cta": "اقرأ المزيد",
+          "href": "faq.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

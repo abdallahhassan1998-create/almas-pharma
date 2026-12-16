@@ -1,0 +1,166 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "representation",
+  "source": "site/ar/representation.html",
+  "meta": {
+    "title": "التمثيل الدوائي | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/representation.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "التمثيل الدوائي | ALMAS PHARMA",
+      "og:description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
+      "og:url": "https://almaspharma.com/ar/representation.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "التمثيل الدوائي | ALMAS PHARMA",
+      "twitter:description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-171-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "التمثيل الدوائي"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد.",
+      "title": "التمثيل الدوائي",
+      "chips": [
+        "نطاق تمثيل مكتوب قبل البدء",
+        "تقرير دوري عن كل ملف"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-171-960.webp",
+        "alt": "التمثيل الدوائي — بيئة عمل صيدلانية",
+        "srcset": "/assets/img/pharma-171-480.webp 480w, /assets/img/pharma-171-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تُنفَّذ هذه الخدمة",
+      "lead": "خدمات متكاملة تغطي دورة حياة المنتج الدوائي في السوق: من دراسة الجدوى التنظيمية إلى وصول المنتج إلى الصيدلية والمستشفى."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما تحصل عليه من هذه الخدمة",
+      "lead": "ثلاثة مخرجات ملموسة تُسلَّم للشريك في نهاية العمل."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "كيف تُسلَّم هذه الخدمة",
+      "lead": "مسار واحد من التحليل إلى قياس الأثر.",
+      "items": [
+        {
+          "title": "تحليل الاحتياج",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "اختيار الخدمة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "خطة تنفيذ",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "قياس الأثر",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في الخدمات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "تسجيل المنتجات",
+          "text": "تسجيل المنتجات الدوائية ومتابعة الإجراءات التنظيمية مع الجهات المختصة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسويق العلمي",
+          "text": "تسويق علمي مستند إلى المعلومات الدوائية الموثقة.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-marketing.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الترويج الطبي",
+          "text": "ترويج معرفي موجّه للقطاع الطبي وفق المعايير المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-promotion.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تطوير الأسواق",
+          "text": "تطوير الأسواق وقنوات البيع والتوزيع في العراق والأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "market-development.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

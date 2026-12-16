@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "for-pharmacists",
+  "source": "site/ar/for-pharmacists.html",
+  "meta": {
+    "title": "للصيادلة | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/for-pharmacists.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "للصيادلة | ALMAS PHARMA",
+      "og:description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+      "og:url": "https://almaspharma.com/ar/for-pharmacists.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "للصيادلة | ALMAS PHARMA",
+      "twitter:description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-171-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "القطاع الطبي",
+    "للصيادلة"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات.",
+      "title": "للصيادلة",
+      "chips": [
+        "معلومات تخزين وتعامل",
+        "قناة مباشرة للاستفسار"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-171-960.webp",
+        "alt": "للصيادلة — فريق طبي",
+        "srcset": "/assets/img/pharma-171-480.webp 480w, /assets/img/pharma-171-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف يُبنى المحتوى الطبي",
+      "lead": "الطبيب والصيدلي والمستشفى هم نقطة التحقق الأخيرة لكل ما ننشره. لذلك يُراجع أي محتوى علمي قبل أن يصل إليهم."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما يحتويه المحتوى الطبي",
+      "lead": "كل مادة تُراجع قبل النشر، ولكل جمهور نسخة مناسبة."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "من السؤال إلى الرد",
+      "lead": "مسار موثق يحمي دقة المعلومة العلمية.",
+      "items": [
+        {
+          "title": "طلب المعلومة",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة العلمية",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الرد الموثق",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المتابعة",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في القطاع الطبي",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "القطاع الطبي",
+          "text": "قسم موجّه للأطباء والصيادلة والمستشفيات.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-sector.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للأطباء",
+          "text": "معلومات علمية وخدمات موجّهة للأطباء.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للمستشفيات",
+          "text": "دعم المستشفيات في التوريد والمعلومات الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "for-hospitals.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الموارد العلمية",
+          "text": "مصادر المعلومات العلمية التي يمكن الرجوع إليها.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-resources.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

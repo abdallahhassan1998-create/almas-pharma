@@ -1,0 +1,88 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "news",
+  "status": "review",
+  "source": "site/en/news.html",
+  "meta": {
+    "title": "News | ALMAS PHARMA",
+    "description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+    "canonical": "https://almaspharma.com/en/news.html",
+    "og_title": "News | ALMAS PHARMA",
+    "og_description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "News"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "News",
+      "lead": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+      "chips": [
+        "Published through the admin panel",
+        "Review before publication"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "News — scientific conference",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "News",
+      "key": "news",
+      "title": "Latest published"
+    },
+    {
+      "type": "section",
+      "eyebrow": "Related sections",
+      "key": "explore",
+      "title": "Where to find the rest",
+      "items": [
+        {
+          "key": "events",
+          "title": "Events",
+          "text": "Related events and conferences.",
+          "cta": "Read more",
+          "href": "events.html"
+        },
+        {
+          "key": "announcements",
+          "title": "Announcements",
+          "text": "Short updates about service and schedules.",
+          "cta": "Read more",
+          "href": "announcements.html"
+        },
+        {
+          "key": "glossary",
+          "title": "Pharma glossary",
+          "text": "A standard glossary of professional terms.",
+          "cta": "Read more",
+          "href": "glossary.html"
+        },
+        {
+          "key": "faq",
+          "title": "FAQ",
+          "text": "Answers to frequently asked questions.",
+          "cta": "Read more",
+          "href": "faq.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

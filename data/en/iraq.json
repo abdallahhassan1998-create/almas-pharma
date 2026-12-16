@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "iraq",
+  "status": "review",
+  "source": "site/en/iraq.html",
+  "meta": {
+    "title": "Iraq Market | ALMAS PHARMA",
+    "description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+    "canonical": "https://almaspharma.com/en/iraq.html",
+    "og_title": "Iraq Market | ALMAS PHARMA",
+    "og_description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage",
+    "Iraq Market"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Iraq Market",
+      "lead": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
+      "chips": [
+        "Coverage across multiple channels",
+        "Strict regulatory compliance"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "Iraq Market — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Market study",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Channel selection",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Pricing",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Coverage",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "markets-overview",
+          "title": "Markets &amp; Coverage",
+          "text": "An overview of the markets in which the company operates.",
+          "cta": "Read more",
+          "href": "markets-overview.html"
+        },
+        {
+          "key": "jordan",
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html"
+        },
+        {
+          "key": "regional-expansion",
+          "title": "Regional Expansion",
+          "text": "Opportunities for expansion into neighboring regional markets.",
+          "cta": "Read more",
+          "href": "regional-expansion.html"
+        },
+        {
+          "key": "distribution-network",
+          "title": "Distribution Network",
+          "text": "Organizing the distribution network between Iraq and Jordan.",
+          "cta": "Read more",
+          "href": "distribution-network.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

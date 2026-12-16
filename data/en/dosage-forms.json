@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "dosage-forms",
+  "status": "review",
+  "source": "site/en/dosage-forms.html",
+  "meta": {
+    "title": "Dosage Forms | ALMAS PHARMA",
+    "description": "Dosage form determines administration, storage and adherence potential — it is not a technical footnote. Documented product data with instant directory…",
+    "canonical": "https://almaspharma.com/en/dosage-forms.html",
+    "og_title": "Dosage Forms | ALMAS PHARMA",
+    "og_description": "Dosage form determines administration, storage and adherence potential — it is not a technical footnote. Documented product data with instant directory…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-656-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory",
+    "Dosage Forms"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Dosage Forms",
+      "lead": "Dosage form determines administration, storage and adherence potential — it is not a technical footnote.",
+      "chips": [
+        "Linking form to administration",
+        "Special storage requirements where needed"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-656-960.webp",
+        "alt": "Dosage Forms — pharmaceutical products",
+        "srcset": "/assets/img/pharma-656-480.webp 480w, /assets/img/pharma-656-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "638"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How product data is presented",
+      "lead": "We treat pharmaceutical product data as a trust: name, active ingredient, dosage form and source are all documented before publication."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What you find in this section",
+      "lead": "Structured data read quickly by physicians, pharmacists and buyers."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From data to publication",
+      "lead": "Four steps that protect data accuracy.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Data intake",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Verification",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Classification",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Publish and update",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Products",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "products-overview",
+          "title": "Product Directory",
+          "text": "An organized directory of pharmaceutical product files that can be managed in the portfolio.",
+          "cta": "Read more",
+          "href": "products-overview.html"
+        },
+        {
+          "key": "product-categories",
+          "title": "Therapeutic Categories",
+          "text": "Classifying products by therapeutic category and medical specialty.",
+          "cta": "Read more",
+          "href": "product-categories.html"
+        },
+        {
+          "key": "active-ingredients",
+          "title": "Active Ingredients",
+          "text": "Linking products to their active ingredient and scientific data.",
+          "cta": "Read more",
+          "href": "active-ingredients.html"
+        },
+        {
+          "key": "scientific-leaflets",
+          "title": "Scientific Leaflets",
+          "text": "Scientific files and medicinal leaflets linked to products.",
+          "cta": "Read more",
+          "href": "scientific-leaflets.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

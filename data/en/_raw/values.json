@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "values",
+  "source": "site/en/values.html",
+  "meta": {
+    "title": "Values &amp; Principles | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/values.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Six values govern our daily work: science, integrity, commitment, transparency, partnership and health first. They are review criteria, not slogans.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Values & Principles | ALMAS PHARMA",
+      "og:description": "Six values govern our daily work: science, integrity, commitment, transparency, partnership and health first. They are review criteria, not slogans.",
+      "og:url": "https://almaspharma.com/en/values.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Values & Principles | ALMAS PHARMA",
+      "twitter:description": "Six values govern our daily work: science, integrity, commitment, transparency, partnership and health first. They are review criteria, not slogans.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-086-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "About Us",
+    "Values &amp; Principles"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Six values govern our daily work: science, integrity, commitment, transparency, partnership and health first. They are review criteria, not slogans.",
+      "title": "Values &amp; Principles",
+      "chips": [
+        "Integrity in pharmaceutical information",
+        "Transparency about what we know and what we do not"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "Values & Principles — corporate environment",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this shows up in institutional practice",
+      "lead": "A scientific bureau working from Baghdad, building a direct bridge between pharmaceutical manufacturers and the local market: representation, registration, scientific marketing and disciplined distribution."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "The three axes of the institutional file",
+      "lead": "What we actually handle here, not only what we announce."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "How the file moves institutionally",
+      "lead": "Four stages, each with a named owner.",
+      "items": [
+        {
+          "title": "Assessment of the file",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Building the regulatory path",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Market introduction",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Performance follow-up",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Company",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Home",
+          "text": "A gateway presenting the company&#x27;s work in pharmaceutical representation and scientific marketing.",
+          "cta": "Read more",
+          "href": "home.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "About Us",
+          "text": "An introduction to ALMAS PHARMA Scientific Bureau, headquartered in Baghdad.",
+          "cta": "Read more",
+          "href": "about.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Vision &amp; Mission",
+          "text": "A vision and mission grounded in science, partnership and better health.",
+          "cta": "Read more",
+          "href": "vision-mission.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Leadership",
+          "text": "Leadership of Dr. Ridha Alsaedi, Chief Executive Officer and Founder.",
+          "cta": "Read more",
+          "href": "leadership.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Need more detail on this topic?",
+      "lead": "Send your question and you will hear from the responsible person, or request a partnership directly.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

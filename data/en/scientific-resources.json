@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "scientific-resources",
+  "status": "review",
+  "source": "site/en/scientific-resources.html",
+  "meta": {
+    "title": "Scientific Resources | ALMAS PHARMA",
+    "description": "Scientific resources here are limited and declared: approved leaflets, pharmaceutical references and educational material — no anonymous sources.",
+    "canonical": "https://almaspharma.com/en/scientific-resources.html",
+    "og_title": "Scientific Resources | ALMAS PHARMA",
+    "og_description": "Scientific resources here are limited and declared: approved leaflets, pharmaceutical references and educational material — no anonymous sources.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-407-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Medical Sector",
+    "Scientific Resources"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Scientific Resources",
+      "lead": "Scientific resources here are limited and declared: approved leaflets, pharmaceutical references and educational material — no anonymous sources.",
+      "chips": [
+        "Declared sources",
+        "Periodic content updates"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-407-960.webp",
+        "alt": "Scientific Resources — medical team",
+        "srcset": "/assets/img/pharma-407-480.webp 480w, /assets/img/pharma-407-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How the medical content is built",
+      "lead": "The physician, pharmacist and hospital are the final checkpoint for everything we publish. Any scientific content is reviewed before it reaches them."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the medical content contains",
+      "lead": "Every item is reviewed before publication, with a version suited to each audience."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From question to answer",
+      "lead": "A documented path protecting scientific accuracy.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Information request",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Scientific review",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Documented answer",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Follow-up",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Medical",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "medical-sector",
+          "title": "Medical Sector",
+          "text": "A section dedicated to physicians, pharmacists and hospitals.",
+          "cta": "Read more",
+          "href": "medical-sector.html"
+        },
+        {
+          "key": "for-physicians",
+          "title": "For Physicians",
+          "text": "Scientific information and services directed to physicians.",
+          "cta": "Read more",
+          "href": "for-physicians.html"
+        },
+        {
+          "key": "for-pharmacists",
+          "title": "For Pharmacists",
+          "text": "Information and services directed to pharmacists.",
+          "cta": "Read more",
+          "href": "for-pharmacists.html"
+        },
+        {
+          "key": "for-hospitals",
+          "title": "For Hospitals",
+          "text": "Supporting hospitals with supply and pharmaceutical information.",
+          "cta": "Read more",
+          "href": "for-hospitals.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

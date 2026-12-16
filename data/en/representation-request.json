@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "representation-request",
+  "status": "review",
+  "source": "site/en/representation-request.html",
+  "meta": {
+    "title": "Representation Request | ALMAS PHARMA",
+    "description": "A representation request starts with accurate information about the company, the product and the target market; the clearer it is, the faster the answer.",
+    "canonical": "https://almaspharma.com/en/representation-request.html",
+    "og_title": "Representation Request | ALMAS PHARMA",
+    "og_description": "A representation request starts with accurate information about the company, the product and the target market; the clearer it is, the faster the answer.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers",
+    "Representation Request"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Representation Request",
+      "lead": "A representation request starts with accurate information about the company, the product and the target market; the clearer it is, the faster the answer.",
+      "chips": [
+        "Company and product details",
+        "A defined target market"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-181-960.webp",
+        "alt": "Representation Request — scientific business meeting",
+        "srcset": "/assets/img/pharma-181-480.webp 480w, /assets/img/pharma-181-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this partnership is managed",
+      "lead": "Partnership here is a clear contract: defined mandates, mutual obligations, and periodic reports showing what has been achieved and what is expected."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the cooperation covers",
+      "lead": "Written mutual obligations, with a clear role for each side."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From request to partnership",
+      "lead": "Four clear stages before and after signing.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Representation request",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Mutual assessment",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Signing and launch",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Ongoing support",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Partners",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "partners-overview",
+          "title": "Partners &amp; Manufacturers",
+          "text": "An overview of representation and distribution partners in Jordan and Iraq.",
+          "cta": "Read more",
+          "href": "partners-overview.html"
+        },
+        {
+          "key": "agency-model",
+          "title": "Agency Model",
+          "text": "Explaining the pharmaceutical agency model and how it operates.",
+          "cta": "Read more",
+          "href": "agency-model.html"
+        },
+        {
+          "key": "due-diligence",
+          "title": "Partner Due Diligence",
+          "text": "Assessing potential partners before cooperation begins.",
+          "cta": "Read more",
+          "href": "due-diligence.html"
+        },
+        {
+          "key": "partner-onboarding",
+          "title": "Partner Onboarding",
+          "text": "Steps for a partner joining the business network.",
+          "cta": "Read more",
+          "href": "partner-onboarding.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

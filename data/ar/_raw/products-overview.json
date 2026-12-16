@@ -1,0 +1,127 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "products-overview",
+  "source": "site/ar/products-overview.html",
+  "meta": {
+    "title": "دليل المنتجات | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/products-overview.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "دليل المنتجات | ALMAS PHARMA",
+      "og:description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+      "og:url": "https://almaspharma.com/ar/products-overview.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "دليل المنتجات | ALMAS PHARMA",
+      "twitter:description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1132-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "دليل المنتجات"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة.",
+      "title": "دليل المنتجات",
+      "chips": [
+        "بيانات موثقة قبل العرض",
+        "تحديث فوري من لوحة الإدارة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1132-960.webp",
+        "alt": "دليل المنتجات — منتجات دوائية",
+        "srcset": "/assets/img/pharma-1132-480.webp 480w, /assets/img/pharma-1132-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "دليل المنتجات",
+      "heading": "ابحث في المنتجات المنشورة",
+      "lead": "تُدار هذه القائمة من لوحة الإدارة. كل منتج يُضاف يظهر هنا تلقائيًا مع بياناته: الاسم، التصنيف، المادة الفعالة، والشكل الصيدلاني.",
+      "paragraphs": [
+        "عدد النتائج: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "تصفح حسب",
+      "heading": "طرق أخرى للوصول إلى المنتج",
+      "items": [
+        {
+          "title": "التصنيفات العلاجية",
+          "text": "ابحث حسب الفئة العلاجية والتخصص.",
+          "cta": "اقرأ المزيد",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الأشكال الصيدلانية",
+          "text": "قرص، كبسولة، شراب، حقن وغيرها.",
+          "cta": "اقرأ المزيد",
+          "href": "dosage-forms.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المواد الفعالة",
+          "text": "ربط المنتج بالمادة الفعالة وبياناتها.",
+          "cta": "اقرأ المزيد",
+          "href": "active-ingredients.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشرات العلمية",
+          "text": "الملف العلمي المرتبط بكل منتج.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-leaflets.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "لا نعرض منتجًا بلا بيانات موثقة. إذا لم تجد منتجًا في القائمة فذلك يعني أنه لم يُنشر بعد، ويمكن طلب معلوماته عبر النموذج المخصص."
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "لم تجد ما تبحث عنه؟",
+      "lead": "أرسل اسم المنتج أو المادة الفعالة وسنوضح إن كانت البيانات متوفرة.",
+      "actions": [
+        {
+          "label": "طلب معلومات عن منتج",
+          "href": "product-information-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

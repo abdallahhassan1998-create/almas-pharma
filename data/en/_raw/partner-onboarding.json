@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partner-onboarding",
+  "source": "site/en/partner-onboarding.html",
+  "meta": {
+    "title": "Partner Onboarding | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/partner-onboarding.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan. Written scope, periodic reporting and long-term…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Partner Onboarding | ALMAS PHARMA",
+      "og:description": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan. Written scope, periodic reporting and long-term…",
+      "og:url": "https://almaspharma.com/en/partner-onboarding.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Partner Onboarding | ALMAS PHARMA",
+      "twitter:description": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan. Written scope, periodic reporting and long-term…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-086-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers",
+    "Partner Onboarding"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan.",
+      "title": "Partner Onboarding",
+      "chips": [
+        "An onboarding checklist",
+        "A first-90-days plan"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "Partner Onboarding — scientific business meeting",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this partnership is managed",
+      "lead": "Partnership here is a clear contract: defined mandates, mutual obligations, and periodic reports showing what has been achieved and what is expected."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the cooperation covers",
+      "lead": "Written mutual obligations, with a clear role for each side."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From request to partnership",
+      "lead": "Four clear stages before and after signing.",
+      "items": [
+        {
+          "title": "Representation request",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Mutual assessment",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Signing and launch",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Ongoing support",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Partners",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Partners &amp; Manufacturers",
+          "text": "An overview of representation and distribution partners in Jordan and Iraq.",
+          "cta": "Read more",
+          "href": "partners-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Representation Request",
+          "text": "Submitting a request to represent a pharmaceutical company or manufacturer.",
+          "cta": "Read more",
+          "href": "representation-request.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Agency Model",
+          "text": "Explaining the pharmaceutical agency model and how it operates.",
+          "cta": "Read more",
+          "href": "agency-model.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Partner Due Diligence",
+          "text": "Assessing potential partners before cooperation begins.",
+          "cta": "Read more",
+          "href": "due-diligence.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

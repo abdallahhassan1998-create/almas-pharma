@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "announcements",
+  "status": "review",
+  "source": "site/en/announcements.html",
+  "meta": {
+    "title": "Announcements | ALMAS PHARMA",
+    "description": "Short announcements about site, service or schedule updates, published from the admin panel. News, educational material and pharmaceutical terminology.",
+    "canonical": "https://almaspharma.com/en/announcements.html",
+    "og_title": "Announcements | ALMAS PHARMA",
+    "og_description": "Short announcements about site, service or schedule updates, published from the admin panel. News, educational material and pharmaceutical terminology.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "News",
+    "Announcements"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Announcements",
+      "lead": "Short announcements about site, service or schedule updates, published from the admin panel.",
+      "chips": [
+        "Short announcements",
+        "A single publishing source"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "Announcements — scientific conference",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this content is managed",
+      "lead": "We publish what can be verified: company updates, educational material, and standardised pharmaceutical terminology that eases professional communication."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What you find here",
+      "lead": "Sourced content, updated from the admin panel."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "The content publishing cycle",
+      "lead": "From drafting to updating, with review in between.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Drafting",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Review",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Publication",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Update",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Knowledge",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "news",
+          "title": "News",
+          "text": "Company news and professional updates.",
+          "cta": "Read more",
+          "href": "news.html"
+        },
+        {
+          "key": "events",
+          "title": "Events",
+          "text": "Events and conferences related to the pharmaceutical industry.",
+          "cta": "Read more",
+          "href": "events.html"
+        },
+        {
+          "key": "glossary",
+          "title": "Pharma Glossary",
+          "text": "Common pharmaceutical terms to support professional understanding.",
+          "cta": "Read more",
+          "href": "glossary.html"
+        },
+        {
+          "key": "faq",
+          "title": "FAQ",
+          "text": "Concise answers to the most frequently asked questions.",
+          "cta": "Read more",
+          "href": "faq.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

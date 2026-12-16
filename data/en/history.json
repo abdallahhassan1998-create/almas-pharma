@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "history",
+  "status": "review",
+  "source": "site/en/history.html",
+  "meta": {
+    "title": "Our Journey | ALMAS PHARMA",
+    "description": "The work began with a simple idea: that a scientific bureau should represent the manufacturer honestly rather than merely relay orders. Activity expanded…",
+    "canonical": "https://almaspharma.com/en/history.html",
+    "og_title": "Our Journey | ALMAS PHARMA",
+    "og_description": "The work began with a simple idea: that a scientific bureau should represent the manufacturer honestly rather than merely relay orders. Activity expanded…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-191-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "About Us",
+    "Our Journey"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Our Journey",
+      "lead": "The work began with a simple idea: that a scientific bureau should represent the manufacturer honestly rather than merely relay orders. Activity expanded gradually into registration, scientific marketing and distribution.",
+      "chips": [
+        "Gradual growth built on completed files",
+        "Long-term relationships with partners"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-191-960.webp",
+        "alt": "Our Journey — corporate environment",
+        "srcset": "/assets/img/pharma-191-480.webp 480w, /assets/img/pharma-191-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this shows up in institutional practice",
+      "lead": "A scientific bureau working from Baghdad, building a direct bridge between pharmaceutical manufacturers and the local market: representation, registration, scientific marketing and disciplined distribution."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "The three axes of the institutional file",
+      "lead": "What we actually handle here, not only what we announce."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "How the file moves institutionally",
+      "lead": "Four stages, each with a named owner.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Assessment of the file",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Building the regulatory path",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Market introduction",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Performance follow-up",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Company",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "home",
+          "title": "Home",
+          "text": "A gateway presenting the company&#x27;s work in pharmaceutical representation and scientific marketing.",
+          "cta": "Read more",
+          "href": "home.html"
+        },
+        {
+          "key": "about",
+          "title": "About Us",
+          "text": "An introduction to ALMAS PHARMA Scientific Bureau, headquartered in Baghdad.",
+          "cta": "Read more",
+          "href": "about.html"
+        },
+        {
+          "key": "vision-mission",
+          "title": "Vision &amp; Mission",
+          "text": "A vision and mission grounded in science, partnership and better health.",
+          "cta": "Read more",
+          "href": "vision-mission.html"
+        },
+        {
+          "key": "values",
+          "title": "Values &amp; Principles",
+          "text": "Institutional values derived from the motto of science, partnership and better health.",
+          "cta": "Read more",
+          "href": "values.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Need more detail on this topic?",
+      "lead": "Send your question and you will hear from the responsible person, or request a partnership directly.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

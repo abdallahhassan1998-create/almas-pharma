@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "partner-portal",
+  "source": "site/ar/partner-portal.html",
+  "meta": {
+    "title": "بوابة الشركاء | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/partner-portal.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "بوابة الشركاء هي المساحة المنظمة لمتابعة الطلبات والوثائق. الوصول يتم عبر طلب رسمي إلى الفريق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "بوابة الشركاء | ALMAS PHARMA",
+      "og:description": "بوابة الشركاء هي المساحة المنظمة لمتابعة الطلبات والوثائق. الوصول يتم عبر طلب رسمي إلى الفريق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "og:url": "https://almaspharma.com/ar/partner-portal.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-191-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "بوابة الشركاء | ALMAS PHARMA",
+      "twitter:description": "بوابة الشركاء هي المساحة المنظمة لمتابعة الطلبات والوثائق. الوصول يتم عبر طلب رسمي إلى الفريق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-191-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الشركاء والمصانع",
+    "بوابة الشركاء"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "بوابة الشركاء هي المساحة المنظمة لمتابعة الطلبات والوثائق. الوصول يتم عبر طلب رسمي إلى الفريق.",
+      "title": "بوابة الشركاء",
+      "chips": [
+        "طلبات ووثائق في مكان واحد",
+        "وصول بطلب رسمي"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-191-960.webp",
+        "alt": "بوابة الشركاء — اجتماع عمل علمي",
+        "srcset": "/assets/img/pharma-191-480.webp 480w, /assets/img/pharma-191-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "بوابة الشركاء",
+      "heading": "مساحة منظمة لمتابعة الطلبات والوثائق",
+      "lead": "البوابة ليست حسابًا مفتوحًا؛ الوصول يُمنح بطلب رسمي إلى الفريق، للحفاظ على سرية الوثائق التجارية.",
+      "items": [
+        {
+          "title": "الوثائق",
+          "text": "ملف المنتج، النشرة، ووثائق التسجيل في مكان واحد.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الطلبات",
+          "text": "متابعة حالة كل طلب بمرجع واضح ومسؤول محدد.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الدعم",
+          "text": "قناة دعم واحدة للاستفسارات التشغيلية.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "class": "section section--alt",
+      "eyebrow": "كيف يعمل الوصول",
+      "heading": "ثلاث خطوات",
+      "items": [
+        {
+          "title": "طلب رسمي",
+          "text": "أرسل طلبًا من بريد الشركة الرسمي موضحًا نوع الوثائق المطلوبة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تحقق",
+          "text": "نتحقق من الصفة والصلاحية قبل منح الوصول.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تفعيل",
+          "text": "يُخصص مرجع واحد للشركة وقناة تواصل معتمدة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "لا توجد حاليًا حسابات دخول آلية على الموقع. الوصول يُرتَّب يدويًا عبر الفريق، وأي رابط دخول يُرسل من بريد رسمي فقط."
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "طلب الوصول",
+      "lead": "أرسل طلبك عبر القناة الرسمية مع اسم الشركة ونوع الوثائق.",
+      "actions": [
+        {
+          "label": "نموذج التواصل",
+          "href": "contact.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "دعم الشركاء",
+          "href": "partner-support.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

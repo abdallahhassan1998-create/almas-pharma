@@ -1,0 +1,454 @@
+{
+  "pages": [
+    {
+      "slug": "about",
+      "title": "من نحن | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "active-ingredients",
+      "title": "المواد الفعالة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "agency-model",
+      "title": "نموذج الوكالة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "announcements",
+      "title": "الإعلانات والتحديثات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "brand-management",
+      "title": "إدارة العلامات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "careers",
+      "title": "الوظائف والتقديم | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "compliance",
+      "title": "الامتثال التنظيمي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "contact",
+      "title": "تواصل معنا | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "continuing-education",
+      "title": "التعليم المستمر | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "customer-support",
+      "title": "دعم العملاء | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "digital-engagement",
+      "title": "التواصل الرقمي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "distribution-network",
+      "title": "شبكة التوزيع | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "distribution",
+      "title": "التوزيع الدوائي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "distributor-selection",
+      "title": "اختيار الموزعين | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "dosage-forms",
+      "title": "الأشكال الصيدلانية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "due-diligence",
+      "title": "تقييم الشركاء | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "events",
+      "title": "الفعاليات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "faq",
+      "title": "الأسئلة الشائعة | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": false
+    },
+    {
+      "slug": "for-hospitals",
+      "title": "للمستشفيات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "for-pharmacists",
+      "title": "للصيادلة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "for-physicians",
+      "title": "للأطباء | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "glossary",
+      "title": "المصطلحات الدوائية | ALMAS PHARMA",
+      "blocks": 2,
+      "curated": false
+    },
+    {
+      "slug": "history",
+      "title": "مسيرتنا | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "home",
+      "title": "شركة الماس فارما | تمثيل وتسجيل وتوزيع الأدوية في العراق والأردن",
+      "blocks": 14,
+      "curated": true
+    },
+    {
+      "slug": "import-supply",
+      "title": "الاستيراد والتوريد | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "international-partnerships",
+      "title": "الشراكات الدولية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "iraq",
+      "title": "السوق العراقي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "jordan",
+      "title": "السوق الأردني | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "labeling-artwork",
+      "title": "النشرة والملفات العلمية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "leadership",
+      "title": "الإدارة والقيادة | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": true
+    },
+    {
+      "slug": "logistics-network",
+      "title": "شبكة اللوجستيات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "market-development",
+      "title": "تطوير الأسواق | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "market-entry",
+      "title": "دخول الأسواق | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "market-research",
+      "title": "أبحاث السوق | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "markets-overview",
+      "title": "الأسواق والتغطية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "medical-affairs",
+      "title": "الشؤون الطبية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "medical-events",
+      "title": "الفعاليات والمؤتمرات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "medical-promotion",
+      "title": "الترويج الطبي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "medical-sector",
+      "title": "القطاع الطبي | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": true
+    },
+    {
+      "slug": "medical-team-contact",
+      "title": "التواصل مع الفريق العلمي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "methodology",
+      "title": "منهجية العمل | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "news",
+      "title": "الأخبار | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": false
+    },
+    {
+      "slug": "partner-onboarding",
+      "title": "انضمام الشركاء | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "partner-portal",
+      "title": "بوابة الشركاء | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": true
+    },
+    {
+      "slug": "partner-support",
+      "title": "دعم الشركاء | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "partners-overview",
+      "title": "الشركاء والمصانع | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "partnership-faq",
+      "title": "أسئلة الشراكة | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": true
+    },
+    {
+      "slug": "partnership-request",
+      "title": "طلب شراكة | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": true
+    },
+    {
+      "slug": "pharmacovigilance",
+      "title": "اليقظة الدوائية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "portfolio-development",
+      "title": "تطوير المحفظة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "pricing-reimbursement",
+      "title": "التسعير والتغطية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "privacy",
+      "title": "سياسة الخصوصية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "product-categories",
+      "title": "التصنيفات العلاجية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "product-info-request",
+      "title": "دليل معلومات المنتجات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "product-information-request",
+      "title": "طلب معلومات عن منتج | ALMAS PHARMA",
+      "blocks": 4,
+      "curated": false
+    },
+    {
+      "slug": "product-management",
+      "title": "إدارة المنتجات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "product-search",
+      "title": "البحث في المنتجات | ALMAS PHARMA",
+      "blocks": 3,
+      "curated": true
+    },
+    {
+      "slug": "products-overview",
+      "title": "دليل المنتجات | ALMAS PHARMA",
+      "blocks": 5,
+      "curated": true
+    },
+    {
+      "slug": "quality-commitment",
+      "title": "الالتزام بالجودة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "quality-docs",
+      "title": "وثائق الجودة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "regional-expansion",
+      "title": "التوسع الإقليمي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "registration-dossier",
+      "title": "ملف التسجيل | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "registration",
+      "title": "تسجيل المنتجات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "regulatory-affairs",
+      "title": "الشؤون التنظيمية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "representation-process",
+      "title": "آلية التمثيل | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "representation-request",
+      "title": "طلب التمثيل | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "representation",
+      "title": "التمثيل الدوائي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "sales-force",
+      "title": "إدارة فريق المبيعات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "scientific-leaflets",
+      "title": "النشرات العلمية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "scientific-marketing",
+      "title": "التسويق العلمي | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "scientific-resources",
+      "title": "الموارد العلمية | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "tender-support",
+      "title": "دعم المناقصات | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "terms",
+      "title": "الشروط والأحكام | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": false
+    },
+    {
+      "slug": "values",
+      "title": "القيم والمبادئ | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    },
+    {
+      "slug": "vision-mission",
+      "title": "الرؤية والرسالة | ALMAS PHARMA",
+      "blocks": 6,
+      "curated": true
+    }
+  ]
+}

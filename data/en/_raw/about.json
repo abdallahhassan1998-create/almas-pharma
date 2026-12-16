@@ -1,0 +1,162 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "about",
+  "source": "site/en/about.html",
+  "meta": {
+    "title": "About Us | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/about.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "About Us | ALMAS PHARMA",
+      "og:description": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in…",
+      "og:url": "https://almaspharma.com/en/about.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "About Us | ALMAS PHARMA",
+      "twitter:description": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "About Us"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "ALMAS PHARMA is a pharmaceutical scientific bureau based in Baghdad, representing pharmaceutical companies and manufacturers and developing their presence in the Iraqi and Jordanian markets.",
+      "title": "About Us",
+      "chips": [
+        "Institutional representation, not transient brokerage",
+        "Practical knowledge of supply and distribution channels"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "About Us — corporate environment",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Who we are",
+      "heading": "A pharmaceutical scientific bureau in Baghdad",
+      "lead": "ALMAS PHARMA is a pharmaceutical scientific bureau specialising in representing pharmaceutical companies and manufacturers and developing their presence in the Iraqi and Jordanian markets, covering the chain from file assessment to the product reaching distribution channels."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "What defines us",
+      "heading": "Four commitments we are answerable for",
+      "items": [
+        {
+          "title": "A written scope",
+          "text": "No implied mandates; every right and responsibility is written before starting.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "A documented source",
+          "text": "Any published pharmaceutical information is tied to a reference document.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Measurement, not impression",
+          "text": "We measure coverage, movement and time instead of descriptive reports.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Realistic timing",
+          "text": "We give an estimate we can meet and announce any change early.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "strip",
+      "class": "section section--tight",
+      "eyebrow": "At a glance",
+      "heading": "Facts about the work",
+      "items": [
+        {
+          "title": "Baghdad",
+          "text": "Head office"
+        },
+        {
+          "title": "2",
+          "text": "Two core markets: Iraq and Jordan"
+        },
+        {
+          "title": "10",
+          "text": "Pharmaceutical activity areas"
+        },
+        {
+          "title": "AR/EN",
+          "text": "Bilingual content"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Leadership",
+      "heading": "Who leads the work",
+      "lead": "Leadership is a responsibility for accuracy before it is a responsibility for growth.",
+      "items": [
+        {
+          "title": "Leadership",
+          "text": "Who leads files and regulatory and commercial decisions.",
+          "cta": "Read more",
+          "href": "leadership.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Methodology",
+          "text": "Four stages, with a written output for each.",
+          "cta": "Read more",
+          "href": "methodology.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Quality commitment",
+          "text": "Independent review before publication, not after.",
+          "cta": "Read more",
+          "href": "quality-commitment.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "class": "section section--tight",
+      "text": "We do not promise what we cannot measure, nor publish what we cannot evidence.",
+      "cite": "Working principle"
+    }
+  ]
+}

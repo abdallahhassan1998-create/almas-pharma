@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "terms",
+  "status": "review",
+  "source": "site/en/terms.html",
+  "meta": {
+    "title": "Terms &amp; Conditions | ALMAS PHARMA",
+    "description": "The site terms define what can be relied upon in the content, the limits of liability, and the official contact method. News, educational material and…",
+    "canonical": "https://almaspharma.com/en/terms.html",
+    "og_title": "Terms & Conditions | ALMAS PHARMA",
+    "og_description": "The site terms define what can be relied upon in the content, the limits of liability, and the official contact method. News, educational material and…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "News",
+    "Terms &amp; Conditions"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Terms &amp; Conditions",
+      "lead": "The site terms define what can be relied upon in the content, the limits of liability, and the official contact method.",
+      "chips": [
+        "Informational content, not medical advice",
+        "One official channel"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "Terms & Conditions — scientific conference",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this content is managed",
+      "lead": "We publish what can be verified: company updates, educational material, and standardised pharmaceutical terminology that eases professional communication."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What you find here",
+      "lead": "Sourced content, updated from the admin panel."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "The content publishing cycle",
+      "lead": "From drafting to updating, with review in between.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Drafting",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Review",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Publication",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Update",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Knowledge",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "news",
+          "title": "News",
+          "text": "Company news and professional updates.",
+          "cta": "Read more",
+          "href": "news.html"
+        },
+        {
+          "key": "events",
+          "title": "Events",
+          "text": "Events and conferences related to the pharmaceutical industry.",
+          "cta": "Read more",
+          "href": "events.html"
+        },
+        {
+          "key": "announcements",
+          "title": "Announcements",
+          "text": "General announcements and company updates.",
+          "cta": "Read more",
+          "href": "announcements.html"
+        },
+        {
+          "key": "glossary",
+          "title": "Pharma Glossary",
+          "text": "Common pharmaceutical terms to support professional understanding.",
+          "cta": "Read more",
+          "href": "glossary.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

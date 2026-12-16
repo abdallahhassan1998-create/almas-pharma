@@ -1,0 +1,162 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "about",
+  "source": "site/ar/about.html",
+  "meta": {
+    "title": "من نحن | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/about.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "من نحن | ALMAS PHARMA",
+      "og:description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
+      "og:url": "https://almaspharma.com/ar/about.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "من نحن | ALMAS PHARMA",
+      "twitter:description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "من نحن"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني.",
+      "title": "من نحن",
+      "chips": [
+        "تمثيل مؤسسي لا وساطة عابرة",
+        "معرفة عملية بقنوات التوريد والتوزيع"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0799-960.webp",
+        "alt": "من نحن — بيئة عمل مؤسسية",
+        "srcset": "/assets/img/pharma-0799-480.webp 480w, /assets/img/pharma-0799-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "723"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "من نحن",
+      "heading": "مكتب علمي دوائي في بغداد",
+      "lead": "ALMAS PHARMA مكتب علمي دوائي متخصص في تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردن، ويغطي سلسلة العمل من تقييم الملف حتى وصول المنتج إلى قنوات التوزيع."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "ما يميزنا",
+      "heading": "أربعة التزامات نُسأل عنها",
+      "items": [
+        {
+          "title": "نطاق مكتوب",
+          "text": "لا توجد صلاحيات ضمنية؛ كل حق ومسؤولية مكتوب قبل البدء.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "مصدر موثّق",
+          "text": "أي معلومة دوائية تُنشر ترتبط بوثيقة مرجعية يمكن الرجوع إليها.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "قياس لا انطباع",
+          "text": "نقيس التغطية والحركة والزمن بدل الاكتفاء بتقارير وصفية.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تقدير زمني واقعي",
+          "text": "نعطي تقديرًا يمكن الالتزام به، ونعلن أي تغيّر مبكرًا.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "strip",
+      "class": "section section--tight",
+      "eyebrow": "بنظرة سريعة",
+      "heading": "حقائق عن العمل",
+      "items": [
+        {
+          "title": "بغداد",
+          "text": "مقر العمل"
+        },
+        {
+          "title": "2",
+          "text": "سوقان أساسيان: العراق والأردن"
+        },
+        {
+          "title": "10",
+          "text": "مجالات عمل دوائية"
+        },
+        {
+          "title": "AR/EN",
+          "text": "محتوى بلغتين"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "القيادة",
+      "heading": "من يقود العمل",
+      "lead": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو.",
+      "items": [
+        {
+          "title": "الإدارة والقيادة",
+          "text": "من يقود الملفات والقرارات التنظيمية والتجارية.",
+          "cta": "اقرأ المزيد",
+          "href": "leadership.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "منهجية العمل",
+          "text": "أربع مراحل ومخرَج مكتوب لكل واحدة.",
+          "cta": "اقرأ المزيد",
+          "href": "methodology.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الالتزام بالجودة",
+          "text": "مراجعة مستقلة قبل النشر وليس بعده.",
+          "cta": "اقرأ المزيد",
+          "href": "quality-commitment.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "class": "section section--tight",
+      "text": "لا نُعِد بما لا نستطيع قياسه، ولا ننشر ما لا نستطيع إثباته.",
+      "cite": "مبدأ العمل"
+    }
+  ]
+}

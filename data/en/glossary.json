@@ -1,0 +1,156 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "glossary",
+  "status": "review",
+  "source": "site/en/glossary.html",
+  "meta": {
+    "title": "Pharma Glossary | ALMAS PHARMA",
+    "description": "A practical glossary of the pharmaceutical terms most used in daily work, with standardised Arabic/English wording. News, educational material and…",
+    "canonical": "https://almaspharma.com/en/glossary.html",
+    "og_title": "Pharma Glossary | ALMAS PHARMA",
+    "og_description": "A practical glossary of the pharmaceutical terms most used in daily work, with standardised Arabic/English wording. News, educational material and…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1143-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "News",
+    "Pharma Glossary"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Pharma Glossary",
+      "lead": "A practical glossary of the pharmaceutical terms most used in daily work, with standardised Arabic/English wording.",
+      "chips": [
+        "One term per concept",
+        "A standard English equivalent"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1143-960.webp",
+        "alt": "Pharma Glossary — scientific conference",
+        "srcset": "/assets/img/pharma-1143-480.webp 480w, /assets/img/pharma-1143-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Glossary",
+      "key": "facts",
+      "title": "Common pharmaceutical terms",
+      "lead": "Concise definitions in standardised wording useful to commercial and scientific teams.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Active pharmaceutical ingredient (API)",
+          "text": "The component of a pharmaceutical product that provides the intended pharmacological effect."
+        },
+        {
+          "key": "item_2",
+          "title": "Dosage form",
+          "text": "The physical form in which a medicine is presented to the patient, such as a tablet, capsule, oral solution or injection."
+        },
+        {
+          "key": "item_3",
+          "title": "Brand name",
+          "text": "The proprietary name under which a product is marketed by its marketing authorisation holder."
+        },
+        {
+          "key": "item_4",
+          "title": "Generic name",
+          "text": "The internationally approved non-proprietary name of the active ingredient, used for comparison between products."
+        },
+        {
+          "key": "item_5",
+          "title": "Indication",
+          "text": "The disease, condition or patient group for which a medicine has been officially approved."
+        },
+        {
+          "key": "item_6",
+          "title": "Contraindication",
+          "text": "A clinical situation in which a medicine must not be used because the risk of harm outweighs the expected benefit."
+        },
+        {
+          "key": "item_7",
+          "title": "Dose",
+          "text": "The quantity of a medicine to be taken at one time."
+        },
+        {
+          "key": "item_8",
+          "title": "Daily dose",
+          "text": "The total quantity of a medicine administered to a patient within 24 hours."
+        },
+        {
+          "key": "item_9",
+          "title": "Drug interaction",
+          "text": "An alteration in the effect of one medicine caused by the concurrent use of another."
+        },
+        {
+          "key": "item_10",
+          "title": "Adverse effect",
+          "text": "An unintended and harmful response to a medicine occurring at doses normally used in humans."
+        },
+        {
+          "key": "item_11",
+          "title": "Pharmacovigilance",
+          "text": "The science and activities relating to the detection, assessment, understanding and prevention of adverse effects or any other medicine-related problem."
+        },
+        {
+          "key": "item_12",
+          "title": "Registration dossier",
+          "text": "The set of scientific and regulatory documents submitted to the competent authority for the registration of a pharmaceutical product."
+        },
+        {
+          "key": "item_13",
+          "title": "Package leaflet",
+          "text": "The written information supplied with a medicine and intended for the patient."
+        },
+        {
+          "key": "item_14",
+          "title": "Summary of product characteristics (SmPC)",
+          "text": "The reference scientific document describing composition, indications, posology, warnings and pharmacological properties of a medicine for healthcare professionals."
+        },
+        {
+          "key": "item_15",
+          "title": "Reference pricing",
+          "text": "A benchmark price used for comparison when setting or reimbursing the price of a medicine."
+        },
+        {
+          "key": "item_16",
+          "title": "Market coverage",
+          "text": "The proportion of pharmacies or hospitals that actually receive a product within a defined period."
+        },
+        {
+          "key": "item_17",
+          "title": "Cold chain",
+          "text": "Temperature-controlled storage and transport conditions maintained for products that require them."
+        },
+        {
+          "key": "item_18",
+          "title": "Shelf life",
+          "text": "The period during which a product retains its specifications under defined storage conditions."
+        },
+        {
+          "key": "item_19",
+          "title": "Pharmaceutical distribution",
+          "text": "The movement of a product from the warehouse to points of sale or use through authorised channels."
+        },
+        {
+          "key": "item_20",
+          "title": "Product recall",
+          "text": "The procedure for withdrawing a batch or a product from the market for a safety or quality reason."
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

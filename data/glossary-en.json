@@ -1,0 +1,196 @@
+{
+  "$schema": "almas/glossary@1",
+  "locale": "en",
+  "register": "Professional pharmaceutical English (WHO / ICH / MOH-IQ usage)",
+  "purpose": "Canonical English terminology for ALMAS PHARMA pages, mirroring the approved Arabic glossary term-for-term.",
+  "terms": [
+    {
+      "id": "pharmaceutical_representation",
+      "en": "Pharmaceutical representation",
+      "avoid": [
+        "pharma agency",
+        "rep house"
+      ]
+    },
+    {
+      "id": "drug_registration",
+      "en": "Drug registration (marketing authorisation)",
+      "avoid": [
+        "product registration",
+        "medicine registry"
+      ]
+    },
+    {
+      "id": "regulatory_dossier",
+      "en": "Regulatory dossier (CTD)",
+      "avoid": [
+        "registration file",
+        "paperwork"
+      ]
+    },
+    {
+      "id": "pharmaceutical_distribution",
+      "en": "Pharmaceutical distribution",
+      "avoid": [
+        "drug shipping",
+        "logistics only"
+      ]
+    },
+    {
+      "id": "scientific_marketing",
+      "en": "Scientific marketing",
+      "avoid": [
+        "medical advertising",
+        "promo"
+      ]
+    },
+    {
+      "id": "medical_promotion",
+      "en": "Medical promotion",
+      "avoid": [
+        "marketing push"
+      ]
+    },
+    {
+      "id": "pharmacovigilance",
+      "en": "Pharmacovigilance (PV)",
+      "avoid": [
+        "side-effect tracking"
+      ]
+    },
+    {
+      "id": "pharmaceutical_product",
+      "en": "Pharmaceutical product",
+      "avoid": [
+        "drug item",
+        "med"
+      ]
+    },
+    {
+      "id": "active_ingredient",
+      "en": "Active pharmaceutical ingredient (API)",
+      "avoid": [
+        "active substance"
+      ]
+    },
+    {
+      "id": "dosage_form",
+      "en": "Dosage form",
+      "avoid": [
+        "drug type"
+      ]
+    },
+    {
+      "id": "gmp",
+      "en": "Good Manufacturing Practice (GMP)",
+      "avoid": [
+        "world-class quality"
+      ]
+    },
+    {
+      "id": "market_authorisation_holder",
+      "en": "Marketing authorisation holder (MAH)",
+      "avoid": [
+        "product owner"
+      ]
+    },
+    {
+      "id": "cold_chain",
+      "en": "Cold chain",
+      "avoid": [
+        "cool transport"
+      ]
+    },
+    {
+      "id": "market_coverage",
+      "en": "Market coverage",
+      "avoid": [
+        "reach"
+      ]
+    },
+    {
+      "id": "regulatory_compliance",
+      "en": "Regulatory compliance",
+      "avoid": [
+        "legal compliance (wider sense)"
+      ]
+    },
+    {
+      "id": "clinical_studies",
+      "en": "Clinical studies",
+      "avoid": [
+        "medical trials"
+      ]
+    },
+    {
+      "id": "research_development",
+      "en": "Research & development (R&D)",
+      "avoid": [
+        "innovation lab"
+      ]
+    },
+    {
+      "id": "scientific_review",
+      "en": "Scientific review",
+      "avoid": [
+        "proofreading"
+      ]
+    },
+    {
+      "id": "drug_information",
+      "en": "Drug information",
+      "avoid": [
+        "drug facts"
+      ]
+    },
+    {
+      "id": "exclusive_agent",
+      "en": "Exclusive agent",
+      "avoid": [
+        "agent (without exclusivity)"
+      ]
+    },
+    {
+      "id": "government_tenders",
+      "en": "Government tenders",
+      "avoid": [
+        "public bids"
+      ]
+    }
+  ],
+  "term_substitutions": [
+    {
+      "from": "Product registration",
+      "to": "Drug registration",
+      "glossary": "drug_registration"
+    },
+    {
+      "from": "Reviewed content",
+      "to": "Scientifically reviewed content",
+      "glossary": "scientific_review"
+    },
+    {
+      "from": "Global accreditation",
+      "to": "Regulatory accreditation",
+      "glossary": "regulatory_compliance"
+    },
+    {
+      "from": "Compliance & vigilance",
+      "to": "Compliance & pharmacovigilance",
+      "glossary": "pharmacovigilance"
+    }
+  ],
+  "banned_claims": [
+    "world-class",
+    "number one",
+    "guaranteed",
+    "no side effects",
+    "unbeatable",
+    "cheapest",
+    "market leader",
+    "leading provider",
+    "leading company",
+    "best in class",
+    "the best"
+  ]
+}

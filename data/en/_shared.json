@@ -1,0 +1,981 @@
+{
+  "$schema": "almas/shared@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "header": {
+    "topbar": {
+      "contacts": [
+        {
+          "text": "+964 771 055 7972",
+          "href": "tel:+9647710557972"
+        },
+        {
+          "text": "info@almaspharma.com",
+          "href": "mailto:info@almaspharma.com"
+        },
+        {
+          "text": "Baghdad, Iraq",
+          "href": ""
+        }
+      ],
+      "badge": "Better health · A brighter tomorrow",
+      "lang": {
+        "label": "العربية",
+        "href": "../ar/about.html",
+        "lang": "ar"
+      }
+    },
+    "nav": [
+      {
+        "label": "Company",
+        "href": "about.html",
+        "columns": [
+          {
+            "title": "Company",
+            "links": [
+              {
+                "label": "Home",
+                "href": "home.html"
+              },
+              {
+                "label": "About Us",
+                "href": "about.html"
+              },
+              {
+                "label": "Vision &amp; Mission",
+                "href": "vision-mission.html"
+              },
+              {
+                "label": "Values &amp; Principles",
+                "href": "values.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Leadership",
+                "href": "leadership.html"
+              },
+              {
+                "label": "Methodology",
+                "href": "methodology.html"
+              },
+              {
+                "label": "Quality Commitment",
+                "href": "quality-commitment.html"
+              },
+              {
+                "label": "Our Journey",
+                "href": "history.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Leadership",
+          "text": "Who leads scientific and regulatory decisions.",
+          "cta": {
+            "label": "Explore",
+            "href": "leadership.html"
+          }
+        }
+      },
+      {
+        "label": "Services",
+        "href": "representation.html",
+        "columns": [
+          {
+            "title": "Services",
+            "links": [
+              {
+                "label": "Pharmaceutical Representation",
+                "href": "representation.html"
+              },
+              {
+                "label": "Product Registration",
+                "href": "registration.html"
+              },
+              {
+                "label": "Scientific Marketing",
+                "href": "scientific-marketing.html"
+              },
+              {
+                "label": "Medical Promotion",
+                "href": "medical-promotion.html"
+              },
+              {
+                "label": "Market Development",
+                "href": "market-development.html"
+              },
+              {
+                "label": "Product Management",
+                "href": "product-management.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Import &amp; Supply",
+                "href": "import-supply.html"
+              },
+              {
+                "label": "Pharmaceutical Distribution",
+                "href": "distribution.html"
+              },
+              {
+                "label": "International Partnerships",
+                "href": "international-partnerships.html"
+              },
+              {
+                "label": "Customer Support",
+                "href": "customer-support.html"
+              },
+              {
+                "label": "Regulatory Affairs",
+                "href": "regulatory-affairs.html"
+              },
+              {
+                "label": "Pharmacovigilance",
+                "href": "pharmacovigilance.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Representation",
+          "text": "A written scope and defined mandate from day one.",
+          "cta": {
+            "label": "Explore",
+            "href": "representation.html"
+          }
+        }
+      },
+      {
+        "label": "Process",
+        "href": "representation-process.html",
+        "columns": [
+          {
+            "title": "Process",
+            "links": [
+              {
+                "label": "Representation Process",
+                "href": "representation-process.html"
+              },
+              {
+                "label": "Registration Dossier",
+                "href": "registration-dossier.html"
+              },
+              {
+                "label": "Leaflets &amp; Scientific Files",
+                "href": "labeling-artwork.html"
+              },
+              {
+                "label": "Pricing &amp; Reimbursement",
+                "href": "pricing-reimbursement.html"
+              },
+              {
+                "label": "Distributor Selection",
+                "href": "distributor-selection.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Medical Affairs",
+                "href": "medical-affairs.html"
+              },
+              {
+                "label": "Sales Force Management",
+                "href": "sales-force.html"
+              },
+              {
+                "label": "Digital Engagement",
+                "href": "digital-engagement.html"
+              },
+              {
+                "label": "Logistics Network",
+                "href": "logistics-network.html"
+              },
+              {
+                "label": "Regulatory Compliance",
+                "href": "compliance.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Process",
+          "text": "Five stages from first contact to first report.",
+          "cta": {
+            "label": "Explore",
+            "href": "representation-process.html"
+          }
+        }
+      },
+      {
+        "label": "Products",
+        "href": "products-overview.html",
+        "columns": [
+          {
+            "title": "Products",
+            "links": [
+              {
+                "label": "Product Directory",
+                "href": "products-overview.html"
+              },
+              {
+                "label": "Therapeutic Categories",
+                "href": "product-categories.html"
+              },
+              {
+                "label": "Dosage Forms",
+                "href": "dosage-forms.html"
+              },
+              {
+                "label": "Active Ingredients",
+                "href": "active-ingredients.html"
+              },
+              {
+                "label": "Scientific Leaflets",
+                "href": "scientific-leaflets.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Product Search",
+                "href": "product-search.html"
+              },
+              {
+                "label": "Product Information Guide",
+                "href": "product-info-request.html"
+              },
+              {
+                "label": "Quality Documents",
+                "href": "quality-docs.html"
+              },
+              {
+                "label": "Brand Management",
+                "href": "brand-management.html"
+              },
+              {
+                "label": "Portfolio Development",
+                "href": "portfolio-development.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Product search",
+          "text": "Search by name, active ingredient or category.",
+          "cta": {
+            "label": "Explore",
+            "href": "product-search.html"
+          }
+        }
+      },
+      {
+        "label": "Partners",
+        "href": "partners-overview.html",
+        "columns": [
+          {
+            "title": "Partners",
+            "links": [
+              {
+                "label": "Partners &amp; Manufacturers",
+                "href": "partners-overview.html"
+              },
+              {
+                "label": "Representation Request",
+                "href": "representation-request.html"
+              },
+              {
+                "label": "Agency Model",
+                "href": "agency-model.html"
+              },
+              {
+                "label": "Partner Due Diligence",
+                "href": "due-diligence.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Partner Onboarding",
+                "href": "partner-onboarding.html"
+              },
+              {
+                "label": "Partner Support",
+                "href": "partner-support.html"
+              },
+              {
+                "label": "Partner Portal",
+                "href": "partner-portal.html"
+              },
+              {
+                "label": "Partnership FAQ",
+                "href": "partnership-faq.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Representation request",
+          "text": "Send company, product and target market details.",
+          "cta": {
+            "label": "Explore",
+            "href": "representation-request.html"
+          }
+        }
+      },
+      {
+        "label": "Markets",
+        "href": "markets-overview.html",
+        "columns": [
+          {
+            "title": "Markets",
+            "links": [
+              {
+                "label": "Markets &amp; Coverage",
+                "href": "markets-overview.html"
+              },
+              {
+                "label": "Iraq Market",
+                "href": "iraq.html"
+              },
+              {
+                "label": "Jordan Market",
+                "href": "jordan.html"
+              },
+              {
+                "label": "Regional Expansion",
+                "href": "regional-expansion.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Distribution Network",
+                "href": "distribution-network.html"
+              },
+              {
+                "label": "Market Entry",
+                "href": "market-entry.html"
+              },
+              {
+                "label": "Market Research",
+                "href": "market-research.html"
+              },
+              {
+                "label": "Tender Support",
+                "href": "tender-support.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Iraq market",
+          "text": "The primary market: multi-channel coverage.",
+          "cta": {
+            "label": "Explore",
+            "href": "iraq.html"
+          }
+        }
+      },
+      {
+        "label": "Medical",
+        "href": "medical-sector.html",
+        "columns": [
+          {
+            "title": "Medical",
+            "links": [
+              {
+                "label": "Medical Sector",
+                "href": "medical-sector.html"
+              },
+              {
+                "label": "For Physicians",
+                "href": "for-physicians.html"
+              },
+              {
+                "label": "For Pharmacists",
+                "href": "for-pharmacists.html"
+              },
+              {
+                "label": "For Hospitals",
+                "href": "for-hospitals.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "Scientific Resources",
+                "href": "scientific-resources.html"
+              },
+              {
+                "label": "Events &amp; Conferences",
+                "href": "medical-events.html"
+              },
+              {
+                "label": "Contact the Scientific Team",
+                "href": "medical-team-contact.html"
+              },
+              {
+                "label": "Continuing Education",
+                "href": "continuing-education.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "For physicians",
+          "text": "Information that serves the clinical decision.",
+          "cta": {
+            "label": "Explore",
+            "href": "for-physicians.html"
+          }
+        }
+      },
+      {
+        "label": "Knowledge",
+        "href": "news.html",
+        "columns": [
+          {
+            "title": "Knowledge",
+            "links": [
+              {
+                "label": "News",
+                "href": "news.html"
+              },
+              {
+                "label": "Events",
+                "href": "events.html"
+              },
+              {
+                "label": "Announcements",
+                "href": "announcements.html"
+              },
+              {
+                "label": "Pharma Glossary",
+                "href": "glossary.html"
+              }
+            ]
+          },
+          {
+            "title": "More",
+            "links": [
+              {
+                "label": "FAQ",
+                "href": "faq.html"
+              },
+              {
+                "label": "Privacy Policy",
+                "href": "privacy.html"
+              },
+              {
+                "label": "Terms &amp; Conditions",
+                "href": "terms.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "FAQ",
+          "text": "Direct answers to recurring questions.",
+          "cta": {
+            "label": "Explore",
+            "href": "faq.html"
+          }
+        }
+      },
+      {
+        "label": "Contact",
+        "href": "contact.html",
+        "columns": [
+          {
+            "title": "Contact",
+            "links": [
+              {
+                "label": "Contact Us",
+                "href": "contact.html"
+              },
+              {
+                "label": "Partnership Request",
+                "href": "partnership-request.html"
+              },
+              {
+                "label": "Product Information Request",
+                "href": "product-information-request.html"
+              },
+              {
+                "label": "Careers",
+                "href": "careers.html"
+              }
+            ]
+          }
+        ],
+        "promo": {
+          "title": "Partnership",
+          "text": "An official partnership or agency request.",
+          "cta": {
+            "label": "Explore",
+            "href": "partnership-request.html"
+          }
+        }
+      }
+    ],
+    "drawer": [
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "Home",
+            "href": "home.html"
+          },
+          {
+            "label": "About Us",
+            "href": "about.html"
+          },
+          {
+            "label": "Vision &amp; Mission",
+            "href": "vision-mission.html"
+          },
+          {
+            "label": "Values &amp; Principles",
+            "href": "values.html"
+          },
+          {
+            "label": "Leadership",
+            "href": "leadership.html"
+          },
+          {
+            "label": "Methodology",
+            "href": "methodology.html"
+          },
+          {
+            "label": "Quality Commitment",
+            "href": "quality-commitment.html"
+          },
+          {
+            "label": "Our Journey",
+            "href": "history.html"
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "links": [
+          {
+            "label": "Pharmaceutical Representation",
+            "href": "representation.html"
+          },
+          {
+            "label": "Product Registration",
+            "href": "registration.html"
+          },
+          {
+            "label": "Scientific Marketing",
+            "href": "scientific-marketing.html"
+          },
+          {
+            "label": "Medical Promotion",
+            "href": "medical-promotion.html"
+          },
+          {
+            "label": "Market Development",
+            "href": "market-development.html"
+          },
+          {
+            "label": "Product Management",
+            "href": "product-management.html"
+          },
+          {
+            "label": "Import &amp; Supply",
+            "href": "import-supply.html"
+          },
+          {
+            "label": "Pharmaceutical Distribution",
+            "href": "distribution.html"
+          },
+          {
+            "label": "International Partnerships",
+            "href": "international-partnerships.html"
+          },
+          {
+            "label": "Customer Support",
+            "href": "customer-support.html"
+          },
+          {
+            "label": "Regulatory Affairs",
+            "href": "regulatory-affairs.html"
+          },
+          {
+            "label": "Pharmacovigilance",
+            "href": "pharmacovigilance.html"
+          }
+        ]
+      },
+      {
+        "title": "Process",
+        "links": [
+          {
+            "label": "Representation Process",
+            "href": "representation-process.html"
+          },
+          {
+            "label": "Registration Dossier",
+            "href": "registration-dossier.html"
+          },
+          {
+            "label": "Leaflets &amp; Scientific Files",
+            "href": "labeling-artwork.html"
+          },
+          {
+            "label": "Pricing &amp; Reimbursement",
+            "href": "pricing-reimbursement.html"
+          },
+          {
+            "label": "Distributor Selection",
+            "href": "distributor-selection.html"
+          },
+          {
+            "label": "Medical Affairs",
+            "href": "medical-affairs.html"
+          },
+          {
+            "label": "Sales Force Management",
+            "href": "sales-force.html"
+          },
+          {
+            "label": "Digital Engagement",
+            "href": "digital-engagement.html"
+          },
+          {
+            "label": "Logistics Network",
+            "href": "logistics-network.html"
+          },
+          {
+            "label": "Regulatory Compliance",
+            "href": "compliance.html"
+          }
+        ]
+      },
+      {
+        "title": "Products",
+        "links": [
+          {
+            "label": "Product Directory",
+            "href": "products-overview.html"
+          },
+          {
+            "label": "Therapeutic Categories",
+            "href": "product-categories.html"
+          },
+          {
+            "label": "Dosage Forms",
+            "href": "dosage-forms.html"
+          },
+          {
+            "label": "Active Ingredients",
+            "href": "active-ingredients.html"
+          },
+          {
+            "label": "Scientific Leaflets",
+            "href": "scientific-leaflets.html"
+          },
+          {
+            "label": "Product Search",
+            "href": "product-search.html"
+          },
+          {
+            "label": "Product Information Guide",
+            "href": "product-info-request.html"
+          },
+          {
+            "label": "Quality Documents",
+            "href": "quality-docs.html"
+          },
+          {
+            "label": "Brand Management",
+            "href": "brand-management.html"
+          },
+          {
+            "label": "Portfolio Development",
+            "href": "portfolio-development.html"
+          }
+        ]
+      },
+      {
+        "title": "Partners",
+        "links": [
+          {
+            "label": "Partners &amp; Manufacturers",
+            "href": "partners-overview.html"
+          },
+          {
+            "label": "Representation Request",
+            "href": "representation-request.html"
+          },
+          {
+            "label": "Agency Model",
+            "href": "agency-model.html"
+          },
+          {
+            "label": "Partner Due Diligence",
+            "href": "due-diligence.html"
+          },
+          {
+            "label": "Partner Onboarding",
+            "href": "partner-onboarding.html"
+          },
+          {
+            "label": "Partner Support",
+            "href": "partner-support.html"
+          },
+          {
+            "label": "Partner Portal",
+            "href": "partner-portal.html"
+          },
+          {
+            "label": "Partnership FAQ",
+            "href": "partnership-faq.html"
+          }
+        ]
+      },
+      {
+        "title": "Markets",
+        "links": [
+          {
+            "label": "Markets &amp; Coverage",
+            "href": "markets-overview.html"
+          },
+          {
+            "label": "Iraq Market",
+            "href": "iraq.html"
+          },
+          {
+            "label": "Jordan Market",
+            "href": "jordan.html"
+          },
+          {
+            "label": "Regional Expansion",
+            "href": "regional-expansion.html"
+          },
+          {
+            "label": "Distribution Network",
+            "href": "distribution-network.html"
+          },
+          {
+            "label": "Market Entry",
+            "href": "market-entry.html"
+          },
+          {
+            "label": "Market Research",
+            "href": "market-research.html"
+          },
+          {
+            "label": "Tender Support",
+            "href": "tender-support.html"
+          }
+        ]
+      },
+      {
+        "title": "Medical",
+        "links": [
+          {
+            "label": "Medical Sector",
+            "href": "medical-sector.html"
+          },
+          {
+            "label": "For Physicians",
+            "href": "for-physicians.html"
+          },
+          {
+            "label": "For Pharmacists",
+            "href": "for-pharmacists.html"
+          },
+          {
+            "label": "For Hospitals",
+            "href": "for-hospitals.html"
+          },
+          {
+            "label": "Scientific Resources",
+            "href": "scientific-resources.html"
+          },
+          {
+            "label": "Events &amp; Conferences",
+            "href": "medical-events.html"
+          },
+          {
+            "label": "Contact the Scientific Team",
+            "href": "medical-team-contact.html"
+          },
+          {
+            "label": "Continuing Education",
+            "href": "continuing-education.html"
+          }
+        ]
+      },
+      {
+        "title": "Knowledge",
+        "links": [
+          {
+            "label": "News",
+            "href": "news.html"
+          },
+          {
+            "label": "Events",
+            "href": "events.html"
+          },
+          {
+            "label": "Announcements",
+            "href": "announcements.html"
+          },
+          {
+            "label": "Pharma Glossary",
+            "href": "glossary.html"
+          },
+          {
+            "label": "FAQ",
+            "href": "faq.html"
+          },
+          {
+            "label": "Privacy Policy",
+            "href": "privacy.html"
+          },
+          {
+            "label": "Terms &amp; Conditions",
+            "href": "terms.html"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "Contact Us",
+            "href": "contact.html"
+          },
+          {
+            "label": "Partnership Request",
+            "href": "partnership-request.html"
+          },
+          {
+            "label": "Product Information Request",
+            "href": "product-information-request.html"
+          },
+          {
+            "label": "Careers",
+            "href": "careers.html"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "brand_text": "A pharmaceutical scientific bureau in Baghdad representing pharmaceutical companies and manufacturers and developing their presence in Iraq and Jordan.",
+    "brand_note": "Better health · A brighter tomorrow",
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About Us",
+            "href": "about.html"
+          },
+          {
+            "label": "Vision &amp; Mission",
+            "href": "vision-mission.html"
+          },
+          {
+            "label": "Values &amp; Principles",
+            "href": "values.html"
+          },
+          {
+            "label": "Leadership",
+            "href": "leadership.html"
+          },
+          {
+            "label": "Methodology",
+            "href": "methodology.html"
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "links": [
+          {
+            "label": "Pharmaceutical Representation",
+            "href": "representation.html"
+          },
+          {
+            "label": "Product Registration",
+            "href": "registration.html"
+          },
+          {
+            "label": "Scientific Marketing",
+            "href": "scientific-marketing.html"
+          },
+          {
+            "label": "Pharmaceutical Distribution",
+            "href": "distribution.html"
+          },
+          {
+            "label": "Market Development",
+            "href": "market-development.html"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "info@almaspharma.com",
+            "href": "mailto:info@almaspharma.com"
+          },
+          {
+            "label": "WhatsApp",
+            "href": "https://wa.me/9647710557972"
+          }
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "label": "Privacy policy",
+        "href": "privacy.html"
+      },
+      {
+        "label": "Terms &amp; conditions",
+        "href": "terms.html"
+      },
+      {
+        "label": "FAQ",
+        "href": "faq.html"
+      },
+      {
+        "label": "Glossary",
+        "href": "glossary.html"
+      },
+      {
+        "label": "Sitemap",
+        "href": "../sitemap.xml"
+      }
+    ],
+    "copyright": "© 2026 ALMAS PHARMA. All rights reserved"
+  }
+}

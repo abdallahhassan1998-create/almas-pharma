@@ -1,0 +1,64 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "product-search",
+  "status": "review",
+  "source": "site/ar/product-search.html",
+  "meta": {
+    "title": "البحث في المنتجات | ALMAS PHARMA",
+    "description": "ابحث بالاسم أو المادة الفعالة أو التصنيف، وستظهر لك النتائج من البيانات المنشورة فقط. بيانات منتجات موثقة وبحث فوري في الدليل.",
+    "canonical": "https://almaspharma.com/ar/product-search.html",
+    "og_title": "البحث في المنتجات | ALMAS PHARMA",
+    "og_description": "ابحث بالاسم أو المادة الفعالة أو التصنيف، وستظهر لك النتائج من البيانات المنشورة فقط. بيانات منتجات موثقة وبحث فوري في الدليل.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1143-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "دليل المنتجات",
+    "البحث في المنتجات"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "البحث في المنتجات",
+      "lead": "ابحث بالاسم أو المادة الفعالة أو التصنيف، وستظهر لك النتائج من البيانات المنشورة فقط.",
+      "chips": [
+        "بحث وتصفية فوريان",
+        "نتائج من البيانات المنشورة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1143-960.webp",
+        "alt": "البحث في المنتجات — منتجات دوائية",
+        "srcset": "/assets/img/pharma-1143-480.webp 480w, /assets/img/pharma-1143-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "البحث في المنتجات",
+      "key": "explore",
+      "title": "ابحث بالاسم أو المادة الفعالة أو التصنيف",
+      "lead": "البحث فوري داخل البيانات المنشورة. النتائج تتحدث أثناء الكتابة دون إعادة تحميل الصفحة.",
+      "paragraphs": [
+        "عدد النتائج: 0"
+      ]
+    },
+    {
+      "type": "section",
+      "key": "facts",
+      "paragraphs": [
+        "مصدر البيانات هو لوحة إدارة الموقع. أي منتج غير موجود في النتائج لم يُنشر بعد أو لم تُستكمل بياناته."
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

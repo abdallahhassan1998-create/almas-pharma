@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "sales-force",
+  "status": "review",
+  "source": "site/ar/sales-force.html",
+  "meta": {
+    "title": "إدارة فريق المبيعات | ALMAS PHARMA",
+    "description": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "canonical": "https://almaspharma.com/ar/sales-force.html",
+    "og_title": "إدارة فريق المبيعات | ALMAS PHARMA",
+    "og_description": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل",
+    "إدارة فريق المبيعات"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "إدارة فريق المبيعات",
+      "lead": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ.",
+      "chips": [
+        "تدريب علمي قبل الرسالة التجارية",
+        "مؤشرات أداء واضحة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "إدارة فريق المبيعات — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "الاستلام",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "الإغلاق",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "representation-process",
+          "title": "آلية التمثيل",
+          "text": "خطوات التمثيل الدوائي من التقييم حتى التنفيذ.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-process.html"
+        },
+        {
+          "key": "registration-dossier",
+          "title": "ملف التسجيل",
+          "text": "تنظيم ملف التسجيل والوثائق المطلوبة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration-dossier.html"
+        },
+        {
+          "key": "labeling-artwork",
+          "title": "النشرة والملفات العلمية",
+          "text": "إعداد النشرة الدوائية والملفات العلمية الخاصة بالمنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "labeling-artwork.html"
+        },
+        {
+          "key": "pricing-reimbursement",
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

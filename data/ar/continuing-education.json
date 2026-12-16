@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "continuing-education",
+  "status": "review",
+  "source": "site/ar/continuing-education.html",
+  "meta": {
+    "title": "التعليم المستمر | ALMAS PHARMA",
+    "description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+    "canonical": "https://almaspharma.com/ar/continuing-education.html",
+    "og_title": "التعليم المستمر | ALMAS PHARMA",
+    "og_description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "القطاع الطبي",
+    "التعليم المستمر"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "التعليم المستمر",
+      "lead": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى.",
+      "chips": [
+        "محتوى موجز وعملي",
+        "تحديث وفق المستجدات"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "التعليم المستمر — فريق طبي",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف يُبنى المحتوى الطبي",
+      "lead": "الطبيب والصيدلي والمستشفى هم نقطة التحقق الأخيرة لكل ما ننشره. لذلك يُراجع أي محتوى علمي قبل أن يصل إليهم."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما يحتويه المحتوى الطبي",
+      "lead": "كل مادة تُراجع قبل النشر، ولكل جمهور نسخة مناسبة."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من السؤال إلى الرد",
+      "lead": "مسار موثق يحمي دقة المعلومة العلمية.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "طلب المعلومة",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة العلمية",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "الرد الموثق",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "المتابعة",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في القطاع الطبي",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "medical-sector",
+          "title": "القطاع الطبي",
+          "text": "قسم موجّه للأطباء والصيادلة والمستشفيات.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-sector.html"
+        },
+        {
+          "key": "for-physicians",
+          "title": "للأطباء",
+          "text": "معلومات علمية وخدمات موجّهة للأطباء.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html"
+        },
+        {
+          "key": "for-pharmacists",
+          "title": "للصيادلة",
+          "text": "معلومات وخدمات موجّهة للصيادلة.",
+          "cta": "اقرأ المزيد",
+          "href": "for-pharmacists.html"
+        },
+        {
+          "key": "for-hospitals",
+          "title": "للمستشفيات",
+          "text": "دعم المستشفيات في التوريد والمعلومات الدوائية.",
+          "cta": "اقرأ المزيد",
+          "href": "for-hospitals.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل تحتاج تفاصيل أكثر عن هذا الموضوع؟",
+      "lead": "أرسل سؤالك وسيصلك رد من المسؤول المختص، أو اطلب شراكة مباشرة.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

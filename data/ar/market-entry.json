@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "market-entry",
+  "status": "review",
+  "source": "site/ar/market-entry.html",
+  "meta": {
+    "title": "دخول الأسواق | ALMAS PHARMA",
+    "description": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+    "canonical": "https://almaspharma.com/ar/market-entry.html",
+    "og_title": "دخول الأسواق | ALMAS PHARMA",
+    "og_description": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1405-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأسواق والتغطية",
+    "دخول الأسواق"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "دخول الأسواق",
+      "lead": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟",
+      "chips": [
+        "تقييم جدوى قبل التكلفة",
+        "قرار مكتوب بالدخول أو التأجيل"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1405-960.webp",
+        "alt": "دخول الأسواق — مستودع أدوية ولوجستيات",
+        "srcset": "/assets/img/pharma-1405-480.webp 480w, /assets/img/pharma-1405-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُقرأ هذه السوق",
+      "lead": "نعمل في سوقين لهما منطق تنظيمي وتجاري مختلف: العراق والأردن. هذا الاختلاف هو أساس أي خطة دخول أو توسع."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما يتضمنه التحليل",
+      "lead": "قرار الدخول أو التأجيل يُبنى على هذه العناصر مجتمعة."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من الدراسة إلى التغطية",
+      "lead": "كل خطوة تُقاس قبل الانتقال إلى التالية.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "دراسة السوق",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "اختيار القناة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التسعير",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "التغطية",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الأسواق",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "markets-overview",
+          "title": "الأسواق والتغطية",
+          "text": "عرض الأسواق التي تعمل فيها الشركة.",
+          "cta": "اقرأ المزيد",
+          "href": "markets-overview.html"
+        },
+        {
+          "key": "iraq",
+          "title": "السوق العراقي",
+          "text": "التوزيع والتمثيل الدوائي داخل العراق.",
+          "cta": "اقرأ المزيد",
+          "href": "iraq.html"
+        },
+        {
+          "key": "jordan",
+          "title": "السوق الأردني",
+          "text": "التعامل مع الشركات الدولية والتوزيع في الأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "jordan.html"
+        },
+        {
+          "key": "regional-expansion",
+          "title": "التوسع الإقليمي",
+          "text": "فرص التوسع في الأسواق الإقليمية المجاورة.",
+          "cta": "اقرأ المزيد",
+          "href": "regional-expansion.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل هذا ما تبحث عنه؟",
+      "lead": "استخدم القناة الرسمية للتواصل مع الفريق المختص، وسيُخصص مرجع واحد لطلبك.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

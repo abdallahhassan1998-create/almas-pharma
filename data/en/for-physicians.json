@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "for-physicians",
+  "status": "review",
+  "source": "site/en/for-physicians.html",
+  "meta": {
+    "title": "For Physicians | ALMAS PHARMA",
+    "description": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source.",
+    "canonical": "https://almaspharma.com/en/for-physicians.html",
+    "og_title": "For Physicians | ALMAS PHARMA",
+    "og_description": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-343-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Medical Sector",
+    "For Physicians"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "For Physicians",
+      "lead": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source.",
+      "chips": [
+        "A focused scientific summary",
+        "Option to request further detail"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-343-960.webp",
+        "alt": "For Physicians — medical team",
+        "srcset": "/assets/img/pharma-343-480.webp 480w, /assets/img/pharma-343-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How the medical content is built",
+      "lead": "The physician, pharmacist and hospital are the final checkpoint for everything we publish. Any scientific content is reviewed before it reaches them."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the medical content contains",
+      "lead": "Every item is reviewed before publication, with a version suited to each audience."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From question to answer",
+      "lead": "A documented path protecting scientific accuracy.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Information request",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Scientific review",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Documented answer",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Follow-up",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Medical",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "medical-sector",
+          "title": "Medical Sector",
+          "text": "A section dedicated to physicians, pharmacists and hospitals.",
+          "cta": "Read more",
+          "href": "medical-sector.html"
+        },
+        {
+          "key": "for-pharmacists",
+          "title": "For Pharmacists",
+          "text": "Information and services directed to pharmacists.",
+          "cta": "Read more",
+          "href": "for-pharmacists.html"
+        },
+        {
+          "key": "for-hospitals",
+          "title": "For Hospitals",
+          "text": "Supporting hospitals with supply and pharmaceutical information.",
+          "cta": "Read more",
+          "href": "for-hospitals.html"
+        },
+        {
+          "key": "scientific-resources",
+          "title": "Scientific Resources",
+          "text": "Scientific information sources that may be consulted.",
+          "cta": "Read more",
+          "href": "scientific-resources.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

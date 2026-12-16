@@ -1,0 +1,142 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "representation-process",
+  "status": "review",
+  "source": "site/ar/representation-process.html",
+  "meta": {
+    "title": "آلية التمثيل | ALMAS PHARMA",
+    "description": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "canonical": "https://almaspharma.com/ar/representation-process.html",
+    "og_title": "آلية التمثيل | ALMAS PHARMA",
+    "og_description": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "آلية التمثيل",
+      "lead": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد.",
+      "chips": [
+        "مخرَج مكتوب لكل مرحلة",
+        "توقف عند كل بوابة قبل المتابعة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-181-960.webp",
+        "alt": "آلية التمثيل — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-181-480.webp 480w, /assets/img/pharma-181-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "الاستلام",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "المراجعة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "الإغلاق",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "registration-dossier",
+          "title": "ملف التسجيل",
+          "text": "تنظيم ملف التسجيل والوثائق المطلوبة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration-dossier.html"
+        },
+        {
+          "key": "labeling-artwork",
+          "title": "النشرة والملفات العلمية",
+          "text": "إعداد النشرة الدوائية والملفات العلمية الخاصة بالمنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "labeling-artwork.html"
+        },
+        {
+          "key": "pricing-reimbursement",
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html"
+        },
+        {
+          "key": "distributor-selection",
+          "title": "اختيار الموزعين",
+          "text": "معايير اختيار شركاء التوزيع والتحقق من تغطيتهم.",
+          "cta": "اقرأ المزيد",
+          "href": "distributor-selection.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

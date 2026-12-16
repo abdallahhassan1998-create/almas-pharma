@@ -1,0 +1,118 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "partnership-faq",
+  "source": "site/ar/partnership-faq.html",
+  "meta": {
+    "title": "أسئلة الشراكة | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/partnership-faq.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "أسئلة الشراكة | ALMAS PHARMA",
+      "og:description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "og:url": "https://almaspharma.com/ar/partnership-faq.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "أسئلة الشراكة | ALMAS PHARMA",
+      "twitter:description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الشركاء والمصانع",
+    "أسئلة الشراكة"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع.",
+      "title": "أسئلة الشراكة",
+      "chips": [
+        "إجابات مباشرة بلا مبالغة",
+        "مرجع مكتوب لكل اتفاق"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "أسئلة الشراكة — اجتماع عمل علمي",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "faq",
+      "class": "section",
+      "eyebrow": "أسئلة الشراكة",
+      "heading": "قبل التوقيع، هذه هي الأسئلة",
+      "lead": "نطاق، التزامات، قياس نتائج، وتعديل العقد — بإجابات مباشرة.",
+      "items": [
+        {
+          "q": "ما نطاق الشراكة؟",
+          "a": "يُحدَّد كتابيًا: المنتجات، الأسواق، الصلاحيات، ومدة العقد. لا توجد صلاحيات ضمنية."
+        },
+        {
+          "q": "ما التزاماتكم؟",
+          "a": "التسجيل ومتابعته، بناء مسار السوق، المحتوى العلمي، التقارير الدورية، والدعم التشغيلي."
+        },
+        {
+          "q": "ما التزاماتنا كشريك؟",
+          "a": "توفير الوثائق والمعلومات الفنية في الوقت المحدد، والالتزام بشروط الاستخدام والتخزين والمسؤولية عن المنتج."
+        },
+        {
+          "q": "كيف تُقاس النتائج؟",
+          "a": "بتغطية قابلة للتحقق وحركة منتج فعلية وتقارير معلنة، لا بعدد الاجتماعات."
+        },
+        {
+          "q": "هل يمكن تعديل النطاق؟",
+          "a": "نعم، بملحق مكتوب يحدد ما أُضيف أو أُلغي وتاريخ النفاذ."
+        },
+        {
+          "q": "كيف أتواصل مع المسؤول؟",
+          "a": "عبر القناة الرسمية المحددة في العقد أو نموذج التواصل، ويُخصص مرجع واحد لكل ملف."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "الخطوة التالية",
+      "heading": "إن كان النموذج مناسبًا",
+      "items": [
+        {
+          "title": "طلب التمثيل",
+          "text": "أرسل بيانات الشركة والمنتج والسوق.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-request.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "نموذج الوكالة",
+          "text": "كيف تُقسَّم الصلاحيات والمسؤوليات.",
+          "cta": "اقرأ المزيد",
+          "href": "agency-model.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "تقييم الشركاء",
+          "text": "ما نراجعه قبل بدء التعاون.",
+          "cta": "اقرأ المزيد",
+          "href": "due-diligence.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

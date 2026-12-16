@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "events",
+  "source": "site/en/events.html",
+  "meta": {
+    "title": "Events | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/events.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Events we attend or follow, updated from the admin panel whenever a new event is added. News, educational material and pharmaceutical terminology.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Events | ALMAS PHARMA",
+      "og:description": "Events we attend or follow, updated from the admin panel whenever a new event is added. News, educational material and pharmaceutical terminology.",
+      "og:url": "https://almaspharma.com/en/events.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Events | ALMAS PHARMA",
+      "twitter:description": "Events we attend or follow, updated from the admin panel whenever a new event is added. News, educational material and pharmaceutical terminology.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-646-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "News",
+    "Events"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Events we attend or follow, updated from the admin panel whenever a new event is added.",
+      "title": "Events",
+      "chips": [
+        "Central updates",
+        "Documented participation"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-646-960.webp",
+        "alt": "Events — scientific conference",
+        "srcset": "/assets/img/pharma-646-480.webp 480w, /assets/img/pharma-646-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this content is managed",
+      "lead": "We publish what can be verified: company updates, educational material, and standardised pharmaceutical terminology that eases professional communication."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What you find here",
+      "lead": "Sourced content, updated from the admin panel."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "The content publishing cycle",
+      "lead": "From drafting to updating, with review in between.",
+      "items": [
+        {
+          "title": "Drafting",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Review",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Publication",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Update",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Knowledge",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "News",
+          "text": "Company news and professional updates.",
+          "cta": "Read more",
+          "href": "news.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Announcements",
+          "text": "General announcements and company updates.",
+          "cta": "Read more",
+          "href": "announcements.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pharma Glossary",
+          "text": "Common pharmaceutical terms to support professional understanding.",
+          "cta": "Read more",
+          "href": "glossary.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "FAQ",
+          "text": "Concise answers to the most frequently asked questions.",
+          "cta": "Read more",
+          "href": "faq.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

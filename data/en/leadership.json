@@ -1,0 +1,99 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "leadership",
+  "status": "review",
+  "source": "site/en/leadership.html",
+  "meta": {
+    "title": "Leadership | ALMAS PHARMA",
+    "description": "Leadership is a responsibility for accuracy before it is a responsibility for growth: every published statement passes a scientific and regulatory review.",
+    "canonical": "https://almaspharma.com/en/leadership.html",
+    "og_title": "Leadership | ALMAS PHARMA",
+    "og_description": "Leadership is a responsibility for accuracy before it is a responsibility for growth: every published statement passes a scientific and regulatory review.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "About Us",
+    "Leadership"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Leadership",
+      "lead": "Leadership is a responsibility for accuracy before it is a responsibility for growth: every published statement passes a scientific and regulatory review.",
+      "chips": [
+        "Experience in pharmaceutical representation and marketing",
+        "Documented, reviewable decisions"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "Leadership — corporate environment",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "Leadership",
+      "key": "leadership",
+      "title": "Leading the scientific and regulatory files",
+      "lead": "Dr. Ridha Alsaedi, founder and CEO, leads ALMAS PHARMA&#x27;s work in pharmaceutical representation, scientific marketing and market development. His role focuses on assessing file feasibility, building the regulatory path, and managing relationships with manufacturing companies."
+    },
+    {
+      "type": "quote",
+      "key": "quote",
+      "text": "A physician does not ask how big the company is, but how accurate the information in front of them is. That is the compass.",
+      "cite": "Dr. Ridha Alsaedi — Founder &amp; CEO"
+    },
+    {
+      "type": "section",
+      "eyebrow": "Management principles",
+      "key": "management_principles",
+      "title": "Three rules never broken",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Accuracy first",
+          "text": "Every published statement passes a scientific and regulatory review before appearing."
+        },
+        {
+          "key": "item_2",
+          "title": "Single ownership",
+          "text": "Every file has one known owner, not distributed responsibility without a decision."
+        },
+        {
+          "key": "item_3",
+          "title": "Everything written",
+          "text": "Decisions, limits and expectations are documented, because verbal agreements get lost."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Contact the management",
+      "lead": "For partnership or regulatory file enquiries, use the official channel.",
+      "actions": [
+        {
+          "label": "Contact form",
+          "href": "contact.html"
+        },
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

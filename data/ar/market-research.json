@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "market-research",
+  "status": "review",
+  "source": "site/ar/market-research.html",
+  "meta": {
+    "title": "أبحاث السوق | ALMAS PHARMA",
+    "description": "البحث السوقي هنا عملي: كم يدفع السوق، من يصف، ومن يغطي — لا تقارير عامة بلا قرار. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+    "canonical": "https://almaspharma.com/ar/market-research.html",
+    "og_title": "أبحاث السوق | ALMAS PHARMA",
+    "og_description": "البحث السوقي هنا عملي: كم يدفع السوق، من يصف، ومن يغطي — لا تقارير عامة بلا قرار. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "الأسواق والتغطية",
+    "أبحاث السوق"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "أبحاث السوق",
+      "lead": "البحث السوقي هنا عملي: كم يدفع السوق، من يصف، ومن يغطي — لا تقارير عامة بلا قرار.",
+      "chips": [
+        "أسئلة محددة مسبقًا",
+        "نتيجة قابلة للتنفيذ"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "أبحاث السوق — مستودع أدوية ولوجستيات",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُقرأ هذه السوق",
+      "lead": "نعمل في سوقين لهما منطق تنظيمي وتجاري مختلف: العراق والأردن. هذا الاختلاف هو أساس أي خطة دخول أو توسع."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما يتضمنه التحليل",
+      "lead": "قرار الدخول أو التأجيل يُبنى على هذه العناصر مجتمعة."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "من الدراسة إلى التغطية",
+      "lead": "كل خطوة تُقاس قبل الانتقال إلى التالية.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "دراسة السوق",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "اختيار القناة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "التسعير",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "التغطية",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الأسواق",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "markets-overview",
+          "title": "الأسواق والتغطية",
+          "text": "عرض الأسواق التي تعمل فيها الشركة.",
+          "cta": "اقرأ المزيد",
+          "href": "markets-overview.html"
+        },
+        {
+          "key": "iraq",
+          "title": "السوق العراقي",
+          "text": "التوزيع والتمثيل الدوائي داخل العراق.",
+          "cta": "اقرأ المزيد",
+          "href": "iraq.html"
+        },
+        {
+          "key": "jordan",
+          "title": "السوق الأردني",
+          "text": "التعامل مع الشركات الدولية والتوزيع في الأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "jordan.html"
+        },
+        {
+          "key": "regional-expansion",
+          "title": "التوسع الإقليمي",
+          "text": "فرص التوسع في الأسواق الإقليمية المجاورة.",
+          "cta": "اقرأ المزيد",
+          "href": "regional-expansion.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "الخطوة التالية واضحة",
+      "lead": "أرسل سؤالك مكتوبًا أو اطلب مقابلة تعريفية قصيرة، دون الحاجة إلى وثائق في البداية.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

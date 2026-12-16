@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "market-research",
+  "status": "review",
+  "source": "site/en/market-research.html",
+  "meta": {
+    "title": "Market Research | ALMAS PHARMA",
+    "description": "Market research here is practical: what the market pays, who prescribes, who covers — not general reports without a decision.",
+    "canonical": "https://almaspharma.com/en/market-research.html",
+    "og_title": "Market Research | ALMAS PHARMA",
+    "og_description": "Market research here is practical: what the market pays, who prescribes, who covers — not general reports without a decision.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage",
+    "Market Research"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Market Research",
+      "lead": "Market research here is practical: what the market pays, who prescribes, who covers — not general reports without a decision.",
+      "chips": [
+        "Pre-defined questions",
+        "An actionable outcome"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "Market Research — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Market study",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Channel selection",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Pricing",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Coverage",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "markets-overview",
+          "title": "Markets &amp; Coverage",
+          "text": "An overview of the markets in which the company operates.",
+          "cta": "Read more",
+          "href": "markets-overview.html"
+        },
+        {
+          "key": "iraq",
+          "title": "Iraq Market",
+          "text": "Pharmaceutical distribution and representation inside Iraq.",
+          "cta": "Read more",
+          "href": "iraq.html"
+        },
+        {
+          "key": "jordan",
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html"
+        },
+        {
+          "key": "regional-expansion",
+          "title": "Regional Expansion",
+          "text": "Opportunities for expansion into neighboring regional markets.",
+          "cta": "Read more",
+          "href": "regional-expansion.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

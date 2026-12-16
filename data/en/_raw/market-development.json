@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "market-development",
+  "source": "site/en/market-development.html",
+  "meta": {
+    "title": "Market Development | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/market-development.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Market Development | ALMAS PHARMA",
+      "og:description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
+      "og:url": "https://almaspharma.com/en/market-development.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Market Development | ALMAS PHARMA",
+      "twitter:description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Pharmaceutical Representation",
+    "Market Development"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
+      "title": "Market Development",
+      "chips": [
+        "Reading the channel before demand",
+        "Measurable coverage"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1405-960.webp",
+        "alt": "Market Development — pharmaceutical workplace",
+        "srcset": "/assets/img/pharma-1405-480.webp 480w, /assets/img/pharma-1405-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this service is delivered",
+      "lead": "End-to-end services covering the pharmaceutical product lifecycle in market: from regulatory feasibility to reaching the pharmacy and the hospital."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What you get from this service",
+      "lead": "Three concrete outputs delivered to the partner at the end of the work."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "How this service is delivered",
+      "lead": "One route from analysis to impact measurement.",
+      "items": [
+        {
+          "title": "Needs analysis",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Service selection",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Execution plan",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Impact measurement",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Services",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Pharmaceutical Representation",
+          "text": "Representing global pharmaceutical companies and manufacturers before local authorities and markets.",
+          "cta": "Read more",
+          "href": "representation.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Product Registration",
+          "text": "Registering pharmaceutical products and following regulatory procedures with competent authorities.",
+          "cta": "Read more",
+          "href": "registration.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific Marketing",
+          "text": "Scientific marketing grounded in documented pharmaceutical information.",
+          "cta": "Read more",
+          "href": "scientific-marketing.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Medical Promotion",
+          "text": "Educational promotion directed to the medical sector under professional standards.",
+          "cta": "Read more",
+          "href": "medical-promotion.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

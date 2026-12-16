@@ -1,0 +1,141 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "product-information-request",
+  "source": "site/en/product-information-request.html",
+  "meta": {
+    "title": "Product Information Request | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/product-information-request.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Product Information Request | ALMAS PHARMA",
+      "og:description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+      "og:url": "https://almaspharma.com/en/product-information-request.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Product Information Request | ALMAS PHARMA",
+      "twitter:description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Contact Us",
+    "Product Information Request"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
+      "title": "Product Information Request",
+      "chips": [
+        "A precise question",
+        "Verification of professional role"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "Product Information Request — hospital pharmacy",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Information request",
+      "heading": "Request scientific information about a product",
+      "lead": "State the product name and your question precisely, plus your professional role (physician, pharmacist, hospital). The answer differs by audience.",
+      "items": [
+        {
+          "title": "Phone / WhatsApp",
+          "text": "+964 771 055 7972",
+          "cta": "",
+          "href": "tel:+9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Email address",
+          "text": "info@almaspharma.com",
+          "cta": "",
+          "href": "mailto:info@almaspharma.com",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "WhatsApp",
+          "text": "+964 771 055 7972",
+          "cta": "",
+          "href": "https://wa.me/9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Office",
+          "text": "Baghdad, Iraq",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Working hours",
+          "text": "Sunday – Thursday · 9:00 – 17:00",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "We do not provide individual medical advice or therapeutic recommendations. Answers are limited to approved scientific information and available references."
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Before requesting",
+      "heading": "Help us answer precisely",
+      "items": [
+        {
+          "title": "Search the directory",
+          "text": "The information may already be published in the product directory.",
+          "cta": "Read more",
+          "href": "product-search.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Scientific leaflet",
+          "text": "The approved reference for product information.",
+          "cta": "Read more",
+          "href": "scientific-leaflets.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pharmacovigilance",
+          "text": "To report an adverse effect, use this channel.",
+          "cta": "Read more",
+          "href": "pharmacovigilance.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

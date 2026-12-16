@@ -1,0 +1,98 @@
+{# components/header.njk — الشريط العلوي + الهيدر + القائمة + درج الموبايل #}
+{% set icon = {
+  chevron: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>',
+  arrow: '<svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  search: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+  globe: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>',
+  close: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  menu: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+  phone: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>',
+  mail: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+  pin: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+  clock: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.5l3.5 2"/></svg>',
+  wa: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9.4c.3 2.3 2.1 4.1 4.4 4.4l1-1.2 1.6.6v1.4c0 .5-.4.9-.9.9-3.6-.2-6.5-3.1-6.7-6.7 0-.5.4-.9.9-.9H11l.6 1.6z"/></svg>'
+} %}
+
+<div class="topbar"><div class="container topbar__in">
+  <ul class="topbar__list">
+    {% for c in shared.header.topbar.contacts %}
+    <li>
+      {% if c.href %}<a href="{{ c.href }}"{% if c.href.slice(0,4) == 'tel:' or c.href.slice(0,7) == 'mailto:' %} dir="ltr"{% endif %}>{{ c.text }}</a>{% else %}<span>{{ c.text }}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <div class="topbar__right">
+    <span class="topbar__badge">{{ shared.header.topbar.badge }}</span>
+    <span class="topbar__sep"></span>
+    <a class="lang-top" href="{{ shared.header.topbar.lang.href }}" hreflang="{{ shared.header.topbar.lang.lang }}" lang="{{ shared.header.topbar.lang.lang }}" aria-label="{% if lang == 'ar' %}تغيير اللغة إلى الإنجليزية{% else %}Switch language to Arabic{% endif %}">{{ shared.header.topbar.lang.label }}{{ icon.globe | safe }}</a>
+  </div>
+</div></div>
+
+<header class="site-header"><div class="container site-header__in">
+  <a href="/{{ lang }}/home.html" aria-label="ALMAS PHARMA — Scientific Bureau"><img src="/assets/img/logo.png" alt="Almas Pharma Logo" width="263" height="240" style="max-height: 75px; width: auto; height: auto; cursor: pointer;"></a>
+
+  <nav class="nav" aria-label="{% if lang == 'ar' %}القائمة الرئيسية{% else %}Main menu{% endif %}"><ul class="nav__list">
+    {% for g in shared.header.nav %}
+    <li class="nav__item{% if g.columns.length %} has-mega{% endif %}">
+      <a class="nav__link" href="{{ g.href }}" aria-expanded="false"{% if g.columns.length %} aria-haspopup="true"{% endif %}>{{ g.label }}{% if g.columns.length %}{{ icon.chevron | safe }}{% endif %}</a>
+      {% if g.columns.length %}
+      <div class="mega mega--{{ g.columns.length + (1 if g.promo else 0) }}" role="group" aria-label="{{ g.label }}">
+        {% for col in g.columns %}
+        <div class="mega__col"><h3>{{ col.title }}</h3><ul class="mega__list">
+          {% for l in col.links %}<li><a href="{{ l.href }}">{{ l.label }}</a></li>{% endfor %}
+        </ul></div>
+        {% endfor %}
+        {% if g.promo %}
+        <div class="mega__promo"><div><strong>{{ g.promo.title }}</strong><p>{{ g.promo.text }}</p></div><a class="link-arrow" href="{{ g.promo.cta.href }}">{{ g.promo.cta.label }} {{ icon.arrow | safe }}</a></div>
+        {% endif %}
+      </div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul></nav>
+
+  <div class="header-actions">
+    <button class="icon-btn" type="button" data-search-open aria-label="{% if lang == 'ar' %}بحث{% else %}Search{% endif %}">{{ icon.search | safe }}</button>
+    <a class="lang-switch" href="{{ shared.header.topbar.lang.href }}" hreflang="{{ shared.header.topbar.lang.lang }}" lang="{{ shared.header.topbar.lang.lang }}">{{ shared.header.topbar.lang.label }}{{ icon.globe | safe }}</a>
+    <a class="btn btn--primary btn--sm" href="partnership-request.html">{% if lang == 'ar' %}طلب شراكة{% else %}Partnership request{% endif %}</a>
+    <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="{% if lang == 'ar' %}فتح القائمة{% else %}Open menu{% endif %}">{{ icon.menu | safe }}</button>
+  </div>
+</div></header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer__scrim" type="button" data-drawer-close aria-label="{% if lang == 'ar' %}إغلاق{% else %}Close{% endif %}"></button>
+  <div class="drawer__panel" role="dialog" aria-modal="true" {% if lang == 'ar' %}aria-label="القائمة"{% else %}aria-label="Menu"{% endif %}>
+    <div class="drawer__head">
+      <a class="brand" href="/{{ lang }}/home.html"><img src="/assets/img/logo.png" alt="Almas Pharma Logo" width="263" height="240" style="max-height: 75px; width: auto; height: auto; cursor: pointer;"></a>
+      <button class="icon-btn" type="button" data-drawer-close aria-label="{% if lang == 'ar' %}إغلاق{% else %}Close{% endif %}">{{ icon.close | safe }}</button>
+    </div>
+    <div class="drawer__body">
+      {% for g in shared.header.drawer %}
+      <details class="drawer__group"><summary>{{ g.title }} {{ icon.chevron | safe }}</summary>
+        <ul class="drawer__links">{% for l in g.links %}<li><a href="{{ l.href }}">{{ l.label }}</a></li>{% endfor %}</ul>
+      </details>
+      {% endfor %}
+      <div class="drawer__cta">
+        <a class="btn btn--primary btn--block" href="partnership-request.html">{% if lang == 'ar' %}طلب شراكة{% else %}Partnership request{% endif %}</a>
+        <a class="btn btn--ghost btn--block" href="contact.html"{% if lang == 'ar' %}>تواصل معنا<{% else %}>Contact us<{% endif %}/a>
+      </div>
+      <div class="drawer__contact">
+        <a href="tel:+9647710557972">{{ icon.phone | safe }}<span dir="ltr">+964 771 055 7972</span></a>
+        <a href="mailto:info@almaspharma.com">{{ icon.mail | safe }}<span>info@almaspharma.com</span></a>
+        <a href="https://wa.me/9647710557972" target="_blank" rel="noopener">{{ icon.wa | safe }}<span{% if lang == 'ar' %}>واتساب<{% else %}>WhatsApp<{% endif %}/span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="search" id="search" aria-hidden="true" role="dialog" aria-modal="true" aria-label="{% if lang == 'ar' %}بحث{% else %}Search{% endif %}">
+  <div class="search__panel">
+    <div class="search__bar">
+      {{ icon.search | safe }}
+      <label class="sr-only" for="search-input"{% if lang == 'ar' %}>بحث<{% else %}>Search<{% endif %}/label>
+      <input class="search__input" id="search-input" type="search" placeholder="{% if lang == 'ar' %}ابحث في الموقع…{% else %}Search the site…{% endif %}" autocomplete="off">
+      <button class="icon-btn" type="button" data-search-close aria-label="{% if lang == 'ar' %}إغلاق{% else %}Close{% endif %}">{{ icon.close | safe }}</button>
+    </div>
+    <ul class="search__results" aria-live="polite"></ul>
+  </div>
+</div>

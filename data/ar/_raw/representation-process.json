@@ -1,0 +1,166 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "representation-process",
+  "source": "site/ar/representation-process.html",
+  "meta": {
+    "title": "آلية التمثيل | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/representation-process.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "آلية التمثيل | ALMAS PHARMA",
+      "og:description": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "og:url": "https://almaspharma.com/ar/representation-process.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "آلية التمثيل | ALMAS PHARMA",
+      "twitter:description": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-181-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "خمس مراحل من أول اتصال إلى أول تقرير أداء، لكل مرحلة مخرَج مكتوب ومسؤول محدد.",
+      "title": "آلية التمثيل",
+      "chips": [
+        "مخرَج مكتوب لكل مرحلة",
+        "توقف عند كل بوابة قبل المتابعة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-181-960.webp",
+        "alt": "آلية التمثيل — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-181-480.webp 480w, /assets/img/pharma-181-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "title": "الاستلام",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التنفيذ",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الإغلاق",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "ملف التسجيل",
+          "text": "تنظيم ملف التسجيل والوثائق المطلوبة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration-dossier.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشرة والملفات العلمية",
+          "text": "إعداد النشرة الدوائية والملفات العلمية الخاصة بالمنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "labeling-artwork.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "اختيار الموزعين",
+          "text": "معايير اختيار شركاء التوزيع والتحقق من تغطيتهم.",
+          "cta": "اقرأ المزيد",
+          "href": "distributor-selection.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

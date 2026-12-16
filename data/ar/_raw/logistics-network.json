@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "logistics-network",
+  "source": "site/ar/logistics-network.html",
+  "meta": {
+    "title": "شبكة اللوجستيات | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/logistics-network.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "اللوجستيات الدوائية تعني ظروف تخزين ونقل مضبوطة، وتوثيقًا يثبت أن الظروف لم تنكسر. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "شبكة اللوجستيات | ALMAS PHARMA",
+      "og:description": "اللوجستيات الدوائية تعني ظروف تخزين ونقل مضبوطة، وتوثيقًا يثبت أن الظروف لم تنكسر. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "og:url": "https://almaspharma.com/ar/logistics-network.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-029-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "شبكة اللوجستيات | ALMAS PHARMA",
+      "twitter:description": "اللوجستيات الدوائية تعني ظروف تخزين ونقل مضبوطة، وتوثيقًا يثبت أن الظروف لم تنكسر. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-029-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "آلية التمثيل",
+    "شبكة اللوجستيات"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "اللوجستيات الدوائية تعني ظروف تخزين ونقل مضبوطة، وتوثيقًا يثبت أن الظروف لم تنكسر.",
+      "title": "شبكة اللوجستيات",
+      "chips": [
+        "ظروف نقل موثقة",
+        "مسؤولية واضحة عند كل نقطة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-029-960.webp",
+        "alt": "شبكة اللوجستيات — مختبر تحليلات دوائية",
+        "srcset": "/assets/img/pharma-029-480.webp 480w, /assets/img/pharma-029-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "639"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف تسير هذه المرحلة",
+      "lead": "نعمل بخطوات محددة ومسؤوليات موزعة، لأن الانتظام في الإجراءات هو ما يحمي الملف الدوائي ويقصّر زمن الوصول إلى السوق."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "مخرجات هذه المرحلة",
+      "lead": "لا ننتقل إلى المرحلة التالية قبل إغلاق هذه المخرجات."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "ترتيب المراحل",
+      "lead": "لا تُختصر مرحلة على حساب أخرى.",
+      "items": [
+        {
+          "title": "الاستلام",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التنفيذ",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الإغلاق",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في آليات العمل",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "آلية التمثيل",
+          "text": "خطوات التمثيل الدوائي من التقييم حتى التنفيذ.",
+          "cta": "اقرأ المزيد",
+          "href": "representation-process.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "ملف التسجيل",
+          "text": "تنظيم ملف التسجيل والوثائق المطلوبة.",
+          "cta": "اقرأ المزيد",
+          "href": "registration-dossier.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشرة والملفات العلمية",
+          "text": "إعداد النشرة الدوائية والملفات العلمية الخاصة بالمنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "labeling-artwork.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "التسعير والتغطية",
+          "text": "مسارات التسعير والتغطية في الأسواق المستهدفة.",
+          "cta": "اقرأ المزيد",
+          "href": "pricing-reimbursement.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "لنناقش ملفك القادم",
+      "lead": "أخبرنا عن المنتج والسوق المستهدف، وسنعود إليك بنطاق عمل أولي قبل أي التزام.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

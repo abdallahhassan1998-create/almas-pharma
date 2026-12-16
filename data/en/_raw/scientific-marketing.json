@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "scientific-marketing",
+  "source": "site/en/scientific-marketing.html",
+  "meta": {
+    "title": "Scientific Marketing | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/scientific-marketing.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Scientific Marketing | ALMAS PHARMA",
+      "og:description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…",
+      "og:url": "https://almaspharma.com/en/scientific-marketing.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Scientific Marketing | ALMAS PHARMA",
+      "twitter:description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Pharmaceutical Representation",
+    "Scientific Marketing"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly.",
+      "title": "Scientific Marketing",
+      "chips": [
+        "One message per audience",
+        "No claim without a source"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "Scientific Marketing — pharmaceutical workplace",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this service is delivered",
+      "lead": "End-to-end services covering the pharmaceutical product lifecycle in market: from regulatory feasibility to reaching the pharmacy and the hospital."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What you get from this service",
+      "lead": "Three concrete outputs delivered to the partner at the end of the work."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "How this service is delivered",
+      "lead": "One route from analysis to impact measurement.",
+      "items": [
+        {
+          "title": "Needs analysis",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Service selection",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Execution plan",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Impact measurement",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Services",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Pharmaceutical Representation",
+          "text": "Representing global pharmaceutical companies and manufacturers before local authorities and markets.",
+          "cta": "Read more",
+          "href": "representation.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Product Registration",
+          "text": "Registering pharmaceutical products and following regulatory procedures with competent authorities.",
+          "cta": "Read more",
+          "href": "registration.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Medical Promotion",
+          "text": "Educational promotion directed to the medical sector under professional standards.",
+          "cta": "Read more",
+          "href": "medical-promotion.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Market Development",
+          "text": "Developing markets and sales and distribution channels in Iraq and Jordan.",
+          "cta": "Read more",
+          "href": "market-development.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

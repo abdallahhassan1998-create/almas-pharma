@@ -1,0 +1,98 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "news",
+  "source": "site/en/news.html",
+  "meta": {
+    "title": "News | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/news.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "News | ALMAS PHARMA",
+      "og:description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+      "og:url": "https://almaspharma.com/en/news.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "News | ALMAS PHARMA",
+      "twitter:description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "News"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
+      "title": "News",
+      "chips": [
+        "Published through the admin panel",
+        "Review before publication"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "News — scientific conference",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "News",
+      "heading": "Latest published"
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Related sections",
+      "heading": "Where to find the rest",
+      "items": [
+        {
+          "title": "Events",
+          "text": "Related events and conferences.",
+          "cta": "Read more",
+          "href": "events.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Announcements",
+          "text": "Short updates about service and schedules.",
+          "cta": "Read more",
+          "href": "announcements.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pharma glossary",
+          "text": "A standard glossary of professional terms.",
+          "cta": "Read more",
+          "href": "glossary.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "FAQ",
+          "text": "Answers to frequently asked questions.",
+          "cta": "Read more",
+          "href": "faq.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "distribution-network",
+  "source": "site/en/distribution-network.html",
+  "meta": {
+    "title": "Distribution Network | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/distribution-network.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Distribution Network | ALMAS PHARMA",
+      "og:description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
+      "og:url": "https://almaspharma.com/en/distribution-network.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-620-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Distribution Network | ALMAS PHARMA",
+      "twitter:description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-620-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage",
+    "Distribution Network"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
+      "title": "Distribution Network",
+      "chips": [
+        "An updated coverage map",
+        "Measurable delivery time"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-620-960.webp",
+        "alt": "Distribution Network — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-620-480.webp 480w, /assets/img/pharma-620-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "633"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "title": "Market study",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Channel selection",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pricing",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Coverage",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Markets &amp; Coverage",
+          "text": "An overview of the markets in which the company operates.",
+          "cta": "Read more",
+          "href": "markets-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Iraq Market",
+          "text": "Pharmaceutical distribution and representation inside Iraq.",
+          "cta": "Read more",
+          "href": "iraq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Regional Expansion",
+          "text": "Opportunities for expansion into neighboring regional markets.",
+          "cta": "Read more",
+          "href": "regional-expansion.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Let us discuss your next file",
+      "lead": "Tell us about the product and target market, and we will come back with an initial scope before any commitment.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

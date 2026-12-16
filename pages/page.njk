@@ -1,0 +1,154 @@
+{# pages/page.njk — القالب العام لكل صفحات الموقع (عدا الرئيسية) #}
+{% extends "layouts/base.njk" %}
+
+{% set ico = {
+  check: '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 12 5 5L20 6"/></svg>',
+  arrow: '<svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+} %}
+
+{% macro card(it) %}
+  {% if it.href %}
+  <article class="card card--link{% if it.image %} card--media{% endif %} reveal"><a href="{{ it.href }}">
+    {% if it.image %}<div class="card__media"><img src="{{ it.image.src }}" width="{{ it.image.width }}" height="{{ it.image.height }}" alt="{{ it.image.alt }}" loading="lazy" decoding="async"></div>{% endif %}
+    <div class="{{ 'card__body' if it.image else '' }}">
+      <h3>{{ it.title }}</h3>
+      {% if it.text %}<p>{{ it.text }}</p>{% endif %}
+      {% if it.cta %}<span class="card__more link-arrow">{{ it.cta }} {{ ico.arrow | safe }}</span>{% endif %}
+    </div>
+  </a></article>
+  {% else %}
+  <article class="card reveal">
+    <h3>{{ it.title }}</h3>
+    {% if it.text %}<p>{{ it.text }}</p>{% endif %}
+  </article>
+  {% endif %}
+{% endmacro %}
+
+{% block content %}
+{% for sec in page.sections %}
+  {% set cls = sectionClasses[loop.index0] or ('section' if sec.type !== 'page-hero' else 'page-hero') %}
+  {% set snip = snippets[loop.index0] %}
+
+  {% if sec.type === 'hero' %}
+<section class="hero hero--home" style="background-image:linear-gradient(rgba(10,34,57,.85),rgba(10,34,57,.6)),url('/assets/img/hero-bg.webp')">
+  <div class="hero__fx" id="hero-fx" aria-hidden="true"></div>
+  <div class="hero__in"><div class="hero__grid"><div>
+    {% if sec.kicker %}<span class="hero__kicker">{{ sec.kicker }}</span>{% endif %}
+    <h1>{{ sec.title }}</h1>
+    {% if sec.lead %}<p class="hero__lead">{{ sec.lead }}</p>{% endif %}
+    {% if sec.actions and sec.actions.length %}
+    <div class="hero__actions">
+      {% for a in sec.actions %}<a class="btn {{ 'btn--light' if loop.first else 'btn--outline-light' }}" href="{{ a.href }}">{{ a.label }}{% if loop.first %} {{ ico.arrow | safe }}{% endif %}</a>{% endfor %}
+    </div>
+    {% endif %}
+    {% if sec.points and sec.points.length %}
+    <ul class="hero__points">{% for p in sec.points %}<li>{{ ico.check | safe }}{{ p }}</li>{% endfor %}</ul>
+    {% endif %}
+  </div></div></div>
+</section>
+
+  {% elif sec.type === 'page-hero' %}
+<section class="page-hero">
+  <div class="page-hero__in">
+    <div>
+      <h1>{{ sec.title }}</h1>
+      {% if sec.lead %}<p class="page-hero__lead">{{ sec.lead }}</p>{% endif %}
+      {% if sec.chips and sec.chips.length %}
+      <div class="page-hero__meta">{% for c in sec.chips %}<span class="chip">{{ ico.check | safe }}{{ c }}</span>{% endfor %}</div>
+      {% endif %}
+    </div>
+    {% if sec.image %}
+    <div class="page-hero__media"><img src="{{ sec.image.src }}" width="{{ sec.image.width }}" height="{{ sec.image.height }}" alt="{{ sec.image.alt }}" decoding="async" fetchpriority="high" loading="eager"></div>
+    {% endif %}
+  </div>
+</section>
+
+  {% elif sec.type === 'faq' %}
+<section class="{{ cls }}">
+  <div class="container container--narrow">
+    <div class="section__head">
+      {% if sec.eyebrow %}<span class="eyebrow">{{ sec.eyebrow }}</span>{% endif %}
+      <h2>{{ sec.title }}</h2>
+      {% if sec.lead %}<p>{{ sec.lead }}</p>{% endif %}
+    </div>
+    <div class="accordion">
+      {% for f in sec.items %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+  {% elif sec.type === 'steps' %}
+<section class="{{ cls }}">
+  <div class="container">
+    <div class="section__head">
+      {% if sec.eyebrow %}<span class="eyebrow">{{ sec.eyebrow }}</span>{% endif %}
+      <h2>{{ sec.title }}</h2>
+      {% if sec.lead %}<p>{{ sec.lead }}</p>{% endif %}
+    </div>
+    <ol class="steps">
+      {% for s in sec.items %}
+      <li class="step"><span class="step__num" aria-hidden="true">{{ ('0' + loop.index) if loop.index < 10 else loop.index }}</span><div><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+  {% elif sec.type === 'quote' %}
+<section class="{{ cls }}">
+  <div class="container container--narrow">
+    <blockquote class="quote"><p>{{ sec.text }}</p>{% if sec.cite %}<cite>{{ sec.cite }}</cite>{% endif %}</blockquote>
+  </div>
+</section>
+
+  {% elif sec.type === 'cta' %}
+<section class="{{ cls }}">
+  <div class="container">
+    <div class="cta-band">
+      <div><h2>{{ sec.title }}</h2>{% if sec.lead %}<p>{{ sec.lead }}</p>{% endif %}</div>
+      {% if sec.actions %}
+      <div class="cta-band__actions">
+        {% for a in sec.actions %}<a class="btn {{ 'btn--light' if loop.first else 'btn--outline-light' }}" href="{{ a.href }}">{{ a.label }}{% if loop.first %} {{ ico.arrow | safe }}{% endif %}</a>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% if snip %}<div class="container">{{ snip.html | safe }}</div>{% endif %}
+  </div>
+</section>
+
+  {% elif sec.type === 'strip' %}
+<section class="{{ cls }}">
+  <div class="container">
+    {% if sec.title or sec.eyebrow %}
+    <div class="section__head">{% if sec.eyebrow %}<span class="eyebrow">{{ sec.eyebrow }}</span>{% endif %}{% if sec.title %}<h2>{{ sec.title }}</h2>{% endif %}</div>
+    {% endif %}
+    <div class="stats">
+      {% for s in sec.items %}<div class="stat"><b>{{ s.value }}</b><span>{{ s.label }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+  {% else %}
+<section class="{{ cls }}">
+  {% if snip and snip.kind === 'directory' %}
+  {{ snip.html | safe }}
+  {% else %}
+  <div class="container">
+    {% if sec.eyebrow or sec.title or sec.lead %}
+    <div class="section__head">
+      {% if sec.eyebrow %}<span class="eyebrow">{{ sec.eyebrow }}</span>{% endif %}
+      {% if sec.title %}<h2>{{ sec.title }}</h2>{% endif %}
+      {% if sec.lead %}<p>{{ sec.lead }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {% if sec.paragraphs %}{% for p in sec.paragraphs %}<p>{{ p }}</p>{% endfor %}{% endif %}
+    {% if sec.points %}<ul class="hero__points">{% for p in sec.points %}<li>{{ ico.check | safe }}{{ p }}</li>{% endfor %}</ul>{% endif %}
+    {% if sec.items %}
+    <div class="grid grid-3">{% for it in sec.items %}{{ card(it) }}{% endfor %}</div>
+    {% endif %}
+    {% if snip %}{{ snip.html | safe }}{% endif %}
+  </div>
+  {% endif %}
+</section>
+  {% endif %}
+{% endfor %}
+{% endblock %}

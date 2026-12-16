@@ -1,0 +1,115 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partnership-faq",
+  "status": "review",
+  "source": "site/en/partnership-faq.html",
+  "meta": {
+    "title": "Partnership FAQ | ALMAS PHARMA",
+    "description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
+    "canonical": "https://almaspharma.com/en/partnership-faq.html",
+    "og_title": "Partnership FAQ | ALMAS PHARMA",
+    "og_description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
+    "og_image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers",
+    "Partnership FAQ"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Partnership FAQ",
+      "lead": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing.",
+      "chips": [
+        "Direct answers without exaggeration",
+        "A written reference for every agreement"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "Partnership FAQ — scientific business meeting",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "faq",
+      "eyebrow": "Partnership FAQ",
+      "key": "faq",
+      "title": "Before signing, these are the questions",
+      "lead": "Scope, obligations, measurement and contract amendments — answered directly.",
+      "items": [
+        {
+          "key": "item_1",
+          "q": "What is the scope of the partnership?",
+          "a": "Defined in writing: products, markets, mandate and contract duration. There are no implied mandates."
+        },
+        {
+          "key": "item_2",
+          "q": "What are your obligations?",
+          "a": "Registration and follow-up, building the market route, scientific content, periodic reporting and operational support."
+        },
+        {
+          "key": "item_3",
+          "q": "What are our obligations as a partner?",
+          "a": "Providing documents and technical information on time, and complying with use, storage and product-liability requirements."
+        },
+        {
+          "key": "item_4",
+          "q": "How are results measured?",
+          "a": "By verifiable coverage, actual product movement and published reports — not by the number of meetings."
+        },
+        {
+          "key": "item_5",
+          "q": "Can the scope be amended?",
+          "a": "Yes, through a written annex stating what was added or removed and the effective date."
+        },
+        {
+          "key": "item_6",
+          "q": "How do I reach the responsible person?",
+          "a": "Through the official channel defined in the contract or the contact form; one reference is assigned to each file."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Next step",
+      "key": "next_step",
+      "title": "If the model fits",
+      "items": [
+        {
+          "key": "representation-request",
+          "title": "Representation request",
+          "text": "Send company, product and market details.",
+          "cta": "Read more",
+          "href": "representation-request.html"
+        },
+        {
+          "key": "agency-model",
+          "title": "Agency model",
+          "text": "How mandates and responsibilities are split.",
+          "cta": "Read more",
+          "href": "agency-model.html"
+        },
+        {
+          "key": "due-diligence",
+          "title": "Due diligence",
+          "text": "What we review before starting.",
+          "cta": "Read more",
+          "href": "due-diligence.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

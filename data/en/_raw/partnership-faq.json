@@ -1,0 +1,118 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "partnership-faq",
+  "source": "site/en/partnership-faq.html",
+  "meta": {
+    "title": "Partnership FAQ | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/partnership-faq.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Partnership FAQ | ALMAS PHARMA",
+      "og:description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
+      "og:url": "https://almaspharma.com/en/partnership-faq.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Partnership FAQ | ALMAS PHARMA",
+      "twitter:description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Partners &amp; Manufacturers",
+    "Partnership FAQ"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing.",
+      "title": "Partnership FAQ",
+      "chips": [
+        "Direct answers without exaggeration",
+        "A written reference for every agreement"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-634-960.webp",
+        "alt": "Partnership FAQ — scientific business meeting",
+        "srcset": "/assets/img/pharma-634-480.webp 480w, /assets/img/pharma-634-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "540"
+      }
+    },
+    {
+      "type": "faq",
+      "class": "section",
+      "eyebrow": "Partnership FAQ",
+      "heading": "Before signing, these are the questions",
+      "lead": "Scope, obligations, measurement and contract amendments — answered directly.",
+      "items": [
+        {
+          "q": "What is the scope of the partnership?",
+          "a": "Defined in writing: products, markets, mandate and contract duration. There are no implied mandates."
+        },
+        {
+          "q": "What are your obligations?",
+          "a": "Registration and follow-up, building the market route, scientific content, periodic reporting and operational support."
+        },
+        {
+          "q": "What are our obligations as a partner?",
+          "a": "Providing documents and technical information on time, and complying with use, storage and product-liability requirements."
+        },
+        {
+          "q": "How are results measured?",
+          "a": "By verifiable coverage, actual product movement and published reports — not by the number of meetings."
+        },
+        {
+          "q": "Can the scope be amended?",
+          "a": "Yes, through a written annex stating what was added or removed and the effective date."
+        },
+        {
+          "q": "How do I reach the responsible person?",
+          "a": "Through the official channel defined in the contract or the contact form; one reference is assigned to each file."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Next step",
+      "heading": "If the model fits",
+      "items": [
+        {
+          "title": "Representation request",
+          "text": "Send company, product and market details.",
+          "cta": "Read more",
+          "href": "representation-request.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Agency model",
+          "text": "How mandates and responsibilities are split.",
+          "cta": "Read more",
+          "href": "agency-model.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Due diligence",
+          "text": "What we review before starting.",
+          "cta": "Read more",
+          "href": "due-diligence.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

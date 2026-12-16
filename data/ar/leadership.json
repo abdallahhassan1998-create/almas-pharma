@@ -1,0 +1,99 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "leadership",
+  "status": "review",
+  "source": "site/ar/leadership.html",
+  "meta": {
+    "title": "الإدارة والقيادة | ALMAS PHARMA",
+    "description": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية. ALMAS PHARMA — بغداد، العراق.",
+    "canonical": "https://almaspharma.com/ar/leadership.html",
+    "og_title": "الإدارة والقيادة | ALMAS PHARMA",
+    "og_description": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية. ALMAS PHARMA — بغداد، العراق.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "من نحن",
+    "الإدارة والقيادة"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "الإدارة والقيادة",
+      "lead": "القيادة مسؤولية عن الدقة قبل أن تكون مسؤولية عن النمو: كل معلومة تُنشر تمر عبر مراجعة علمية وتنظيمية.",
+      "chips": [
+        "خبرة في التمثيل والتسويق الدوائي",
+        "قرارات موثقة وقابلة للمراجعة"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "الإدارة والقيادة — بيئة عمل مؤسسية",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "الإدارة والقيادة",
+      "key": "leadership",
+      "title": "قيادة الملفات العلمية والتنظيمية",
+      "lead": "الدكتور رضا الساعدي، الرئيس التنفيذي والمؤسس، يقود عمل ALMAS PHARMA في التمثيل الدوائي والتسويق العلمي وتطوير الأسواق. يتركّز دوره على تقييم جدوى الملف، وبناء المسار التنظيمي، وإدارة العلاقة مع الشركات المصنّعة."
+    },
+    {
+      "type": "quote",
+      "key": "quote",
+      "text": "الطبيب لا يسأل عن حجم الشركة، بل عن دقة المعلومة التي أمامه. هذه هي البوصلة.",
+      "cite": "د. رضا الساعدي — الرئيس التنفيذي والمؤسس"
+    },
+    {
+      "type": "section",
+      "eyebrow": "مبادئ الإدارة",
+      "key": "management_principles",
+      "title": "ثلاث قواعد لا تُخالف",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "الدقة أولًا",
+          "text": "أي معلومة تُنشر تمر على مراجعة علمية وتنظيمية قبل الظهور."
+        },
+        {
+          "key": "item_2",
+          "title": "مسؤولية واحدة",
+          "text": "لكل ملف مسؤول واحد معروف، لا مسؤولية موزعة بلا قرار."
+        },
+        {
+          "key": "item_3",
+          "title": "كل شيء مكتوب",
+          "text": "القرارات والحدود والتوقعات تُوثّق، لأن الشفهي يضيع."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "تواصل مع الإدارة",
+      "lead": "للاستفسارات المتعلقة بالشراكة أو الملفات التنظيمية، استخدم القناة الرسمية.",
+      "actions": [
+        {
+          "label": "نموذج التواصل",
+          "href": "contact.html"
+        },
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

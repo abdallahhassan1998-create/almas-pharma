@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "for-hospitals",
+  "source": "site/ar/for-hospitals.html",
+  "meta": {
+    "title": "للمستشفيات | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/for-hospitals.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها. محتوى موجّه للطبيب والصيدلي والمستشفى — مكتب علمي دوائي في بغداد.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "للمستشفيات | ALMAS PHARMA",
+      "og:description": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها. محتوى موجّه للطبيب والصيدلي والمستشفى — مكتب علمي دوائي في بغداد.",
+      "og:url": "https://almaspharma.com/ar/for-hospitals.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "للمستشفيات | ALMAS PHARMA",
+      "twitter:description": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها. محتوى موجّه للطبيب والصيدلي والمستشفى — مكتب علمي دوائي في بغداد.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-188-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "القطاع الطبي",
+    "للمستشفيات"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها.",
+      "title": "للمستشفيات",
+      "chips": [
+        "وثائق توريد كاملة",
+        "مواصفات قابلة للتحقق"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-188-960.webp",
+        "alt": "للمستشفيات — فريق طبي",
+        "srcset": "/assets/img/pharma-188-480.webp 480w, /assets/img/pharma-188-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "نظرة عملية",
+      "heading": "كيف يُبنى المحتوى الطبي",
+      "lead": "الطبيب والصيدلي والمستشفى هم نقطة التحقق الأخيرة لكل ما ننشره. لذلك يُراجع أي محتوى علمي قبل أن يصل إليهم."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "المخرجات",
+      "heading": "ما يحتويه المحتوى الطبي",
+      "lead": "كل مادة تُراجع قبل النشر، ولكل جمهور نسخة مناسبة."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "مسار العمل",
+      "heading": "من السؤال إلى الرد",
+      "lead": "مسار موثق يحمي دقة المعلومة العلمية.",
+      "items": [
+        {
+          "title": "طلب المعلومة",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المراجعة العلمية",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الرد الموثق",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المتابعة",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "استكشف",
+      "heading": "المزيد في القطاع الطبي",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "title": "القطاع الطبي",
+          "text": "قسم موجّه للأطباء والصيادلة والمستشفيات.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-sector.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للأطباء",
+          "text": "معلومات علمية وخدمات موجّهة للأطباء.",
+          "cta": "اقرأ المزيد",
+          "href": "for-physicians.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "للصيادلة",
+          "text": "معلومات وخدمات موجّهة للصيادلة.",
+          "cta": "اقرأ المزيد",
+          "href": "for-pharmacists.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "الموارد العلمية",
+          "text": "مصادر المعلومات العلمية التي يمكن الرجوع إليها.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-resources.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "هل تحتاج تفاصيل أكثر عن هذا الموضوع؟",
+      "lead": "أرسل سؤالك وسيصلك رد من المسؤول المختص، أو اطلب شراكة مباشرة.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

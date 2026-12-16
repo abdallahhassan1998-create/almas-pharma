@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "tender-support",
+  "source": "site/en/tender-support.html",
+  "meta": {
+    "title": "Tender Support | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/tender-support.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "Tenders are won on documents and deadlines: a missing paper or a late submission can void the entire bid. Iraq and Jordan: requirements and comparison before…",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Tender Support | ALMAS PHARMA",
+      "og:description": "Tenders are won on documents and deadlines: a missing paper or a late submission can void the entire bid. Iraq and Jordan: requirements and comparison before…",
+      "og:url": "https://almaspharma.com/en/tender-support.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-0952-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Tender Support | ALMAS PHARMA",
+      "twitter:description": "Tenders are won on documents and deadlines: a missing paper or a late submission can void the entire bid. Iraq and Jordan: requirements and comparison before…",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-0952-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Markets &amp; Coverage",
+    "Tender Support"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "Tenders are won on documents and deadlines: a missing paper or a late submission can void the entire bid.",
+      "title": "Tender Support",
+      "chips": [
+        "A tender document checklist",
+        "Review before closing"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-0952-960.webp",
+        "alt": "Tender Support — pharmaceutical warehouse and logistics",
+        "srcset": "/assets/img/pharma-0952-480.webp 480w, /assets/img/pharma-0952-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "717"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How this market is read",
+      "lead": "We operate in two markets with distinct regulatory and commercial logic: Iraq and Jordan. That difference is the basis of any entry or expansion plan."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What the analysis includes",
+      "lead": "The decision to enter or defer is built on these elements together."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From study to coverage",
+      "lead": "Each step is measured before moving on.",
+      "items": [
+        {
+          "title": "Market study",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Channel selection",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Pricing",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Coverage",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Markets",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Markets &amp; Coverage",
+          "text": "An overview of the markets in which the company operates.",
+          "cta": "Read more",
+          "href": "markets-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Iraq Market",
+          "text": "Pharmaceutical distribution and representation inside Iraq.",
+          "cta": "Read more",
+          "href": "iraq.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Jordan Market",
+          "text": "Working with international companies and distribution in Jordan.",
+          "cta": "Read more",
+          "href": "jordan.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Regional Expansion",
+          "text": "Opportunities for expansion into neighboring regional markets.",
+          "cta": "Read more",
+          "href": "regional-expansion.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "Need more detail on this topic?",
+      "lead": "Send your question and you will hear from the responsible person, or request a partnership directly.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

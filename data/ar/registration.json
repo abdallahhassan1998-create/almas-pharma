@@ -1,0 +1,162 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "registration",
+  "status": "review",
+  "source": "site/ar/registration.html",
+  "meta": {
+    "title": "التسجيل الدوائي | ALMAS PHARMA",
+    "description": "التسجيل هو بوابة المنتج إلى السوق. ننظّم الملف، نتابع الملاحظات، ونغلق كل نقطة قبل الانتقال إلى ما بعدها. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+    "canonical": "https://almaspharma.com/ar/registration.html",
+    "og_title": "التسجيل الدوائي | ALMAS PHARMA",
+    "og_description": "التسجيل هو بوابة المنتج إلى السوق. ننظّم الملف، نتابع الملاحظات، ونغلق كل نقطة قبل الانتقال إلى ما بعدها. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-1244-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "الرئيسية",
+    "التمثيل الدوائي",
+    "تسجيل المنتجات"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "التسجيل الدوائي",
+      "lead": "التسجيل هو بوابة المنتج إلى السوق. ننظّم الملف، نتابع الملاحظات، ونغلق كل نقطة قبل الانتقال إلى ما بعدها.",
+      "chips": [
+        "ملف مكتمل قبل الإرسال",
+        "متابعة موثقة للملاحظات"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-1244-960.webp",
+        "alt": "تسجيل المنتجات — بيئة عمل صيدلانية",
+        "srcset": "/assets/img/pharma-1244-480.webp 480w, /assets/img/pharma-1244-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "636"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "نظرة عملية",
+      "key": "overview",
+      "title": "كيف تُنفَّذ هذه الخدمة",
+      "lead": "خدمات متكاملة تغطي دورة حياة المنتج الدوائي في السوق: من دراسة الجدوى التنظيمية إلى وصول المنتج إلى الصيدلية والمستشفى."
+    },
+    {
+      "type": "section",
+      "eyebrow": "المخرجات",
+      "key": "outputs",
+      "title": "ما تحصل عليه من هذه الخدمة",
+      "lead": "ثلاثة مخرجات ملموسة تُسلَّم للشريك في نهاية العمل."
+    },
+    {
+      "type": "section",
+      "eyebrow": "مسار العمل",
+      "key": "workflow",
+      "title": "كيف تُسلَّم هذه الخدمة",
+      "lead": "مسار واحد من التحليل إلى قياس الأثر.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "تحليل الاحتياج",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "اختيار الخدمة",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "خطة تنفيذ",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "قياس الأثر",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "استكشف",
+      "key": "explore",
+      "title": "المزيد في الخدمات",
+      "lead": "عرض القسم كاملًا",
+      "items": [
+        {
+          "key": "representation",
+          "title": "التمثيل الدوائي",
+          "text": "تمثيل شركات ومصانع الأدوية العالمية لدى الجهات والأسواق المحلية.",
+          "cta": "اقرأ المزيد",
+          "href": "representation.html"
+        },
+        {
+          "key": "scientific-marketing",
+          "title": "التسويق العلمي",
+          "text": "تسويق علمي مستند إلى المعلومات الدوائية الموثقة.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-marketing.html"
+        },
+        {
+          "key": "medical-promotion",
+          "title": "الترويج الطبي",
+          "text": "ترويج معرفي موجّه للقطاع الطبي وفق المعايير المهنية.",
+          "cta": "اقرأ المزيد",
+          "href": "medical-promotion.html"
+        },
+        {
+          "key": "market-development",
+          "title": "تطوير الأسواق",
+          "text": "تطوير الأسواق وقنوات البيع والتوزيع في العراق والأردن.",
+          "cta": "اقرأ المزيد",
+          "href": "market-development.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "هل هذا ما تبحث عنه؟",
+      "lead": "استخدم القناة الرسمية للتواصل مع الفريق المختص، وسيُخصص مرجع واحد لطلبك.",
+      "actions": [
+        {
+          "label": "طلب شراكة",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": [
+    {
+      "path": "meta.title",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    },
+    {
+      "path": "meta.og_title",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    },
+    {
+      "path": "sections[0].title",
+      "from": "تسجيل المنتجات",
+      "to": "التسجيل الدوائي",
+      "glossary": "drug_registration"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "$schema": "almas/page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "product-management",
+  "status": "review",
+  "source": "site/en/product-management.html",
+  "meta": {
+    "title": "Product Management | ALMAS PHARMA",
+    "description": "Product management covers the full lifecycle: introduction, leaflet, training, follow-up, then updating data on any change.",
+    "canonical": "https://almaspharma.com/en/product-management.html",
+    "og_title": "Product Management | ALMAS PHARMA",
+    "og_description": "Product management covers the full lifecycle: introduction, leaflet, training, follow-up, then updating data on any change.",
+    "og_image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+    "robots": "index,follow,max-image-preview:large"
+  },
+  "crumbs": [
+    "Home",
+    "Pharmaceutical Representation",
+    "Product Management"
+  ],
+  "sections": [
+    {
+      "type": "page-hero",
+      "key": "hero",
+      "title": "Product Management",
+      "lead": "Product management covers the full lifecycle: introduction, leaflet, training, follow-up, then updating data on any change.",
+      "chips": [
+        "One product file, one reference",
+        "Immediate update on any change"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-669-960.webp",
+        "alt": "Product Management — pharmaceutical workplace",
+        "srcset": "/assets/img/pharma-669-480.webp 480w, /assets/img/pharma-669-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "703"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "In practice",
+      "key": "overview",
+      "title": "How this service is delivered",
+      "lead": "End-to-end services covering the pharmaceutical product lifecycle in market: from regulatory feasibility to reaching the pharmacy and the hospital."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Outputs",
+      "key": "outputs",
+      "title": "What you get from this service",
+      "lead": "Three concrete outputs delivered to the partner at the end of the work."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Working path",
+      "key": "process",
+      "title": "How this service is delivered",
+      "lead": "One route from analysis to impact measurement.",
+      "items": [
+        {
+          "key": "item_1",
+          "title": "Needs analysis",
+          "text": "01"
+        },
+        {
+          "key": "item_2",
+          "title": "Service selection",
+          "text": "02"
+        },
+        {
+          "key": "item_3",
+          "title": "Execution plan",
+          "text": "03"
+        },
+        {
+          "key": "item_4",
+          "title": "Impact measurement",
+          "text": "04"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Explore",
+      "key": "explore",
+      "title": "More in Services",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "key": "representation",
+          "title": "Pharmaceutical Representation",
+          "text": "Representing global pharmaceutical companies and manufacturers before local authorities and markets.",
+          "cta": "Read more",
+          "href": "representation.html"
+        },
+        {
+          "key": "registration",
+          "title": "Product Registration",
+          "text": "Registering pharmaceutical products and following regulatory procedures with competent authorities.",
+          "cta": "Read more",
+          "href": "registration.html"
+        },
+        {
+          "key": "scientific-marketing",
+          "title": "Scientific Marketing",
+          "text": "Scientific marketing grounded in documented pharmaceutical information.",
+          "cta": "Read more",
+          "href": "scientific-marketing.html"
+        },
+        {
+          "key": "medical-promotion",
+          "title": "Medical Promotion",
+          "text": "Educational promotion directed to the medical sector under professional standards.",
+          "cta": "Read more",
+          "href": "medical-promotion.html"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "key": "cta",
+      "title": "Is this what you are looking for?",
+      "lead": "Use the official channel to reach the right team; one reference will be assigned to your request.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html"
+        }
+      ]
+    }
+  ],
+  "flags": {
+    "dialect": [],
+    "banned_claims": []
+  },
+  "normalizations": []
+}

@@ -1,0 +1,119 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "careers",
+  "source": "site/ar/careers.html",
+  "meta": {
+    "title": "الوظائف والتقديم | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/careers.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه. هاتف +964 771 055 7972 وبريد رسمي.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "الوظائف والتقديم | ALMAS PHARMA",
+      "og:description": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه. هاتف +964 771 055 7972 وبريد رسمي.",
+      "og:url": "https://almaspharma.com/ar/careers.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الوظائف والتقديم | ALMAS PHARMA",
+      "twitter:description": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه. هاتف +964 771 055 7972 وبريد رسمي.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-086-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "تواصل معنا",
+    "الوظائف والتقديم"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه.",
+      "title": "الوظائف والتقديم",
+      "chips": [
+        "دقة قبل سرعة",
+        "تقديم عبر البريد الرسمي"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-086-960.webp",
+        "alt": "الوظائف والتقديم — صيدلية مستشفى",
+        "srcset": "/assets/img/pharma-086-480.webp 480w, /assets/img/pharma-086-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "720"
+      }
+    },
+    {
+      "type": "steps",
+      "class": "section",
+      "eyebrow": "الوظائف",
+      "heading": "كيف تنضم إلى الفريق",
+      "lead": "نبحث عن أشخاص دقيقين لا متسرعين. العمل الدوائي لا يحتمل التخمين.",
+      "items": [
+        {
+          "title": "اختر المجال",
+          "text": "تنظيمي، علمي، تجاري، أو تشغيلي — حدد أين تستطيع الإضافة فعلًا.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "أرسل سيرة مختصرة",
+          "text": "سيرة من صفحتين ورسالة توضح ما أنجزته، لا ما تتمناه.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "مراجعة أولية",
+          "text": "نراجع الملاءمة للمجال، ونرد على كل طلب بشكل واضح.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "مقابلة عمل",
+          "text": "مقابلة فنية قصيرة تقيس الدقة في التعامل مع المعلومة.",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "لا توجد حاليًا وظائف معلنة بأسماء أو أعداد. التقديم استباقي ويُحفظ في سجل المرشحين، ويُرسل إلى ridha@almaspharma.com."
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "أرسل سيرتك",
+      "lead": "اكتب في العنوان: التقديم — المجال الذي تستهدفه.",
+      "actions": [
+        {
+          "label": "البريد الرسمي",
+          "href": "mailto:ridha@almaspharma.com",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "تواصل معنا",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

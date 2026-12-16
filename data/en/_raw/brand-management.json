@@ -1,0 +1,167 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "en",
+  "dir": "ltr",
+  "slug": "brand-management",
+  "source": "site/en/brand-management.html",
+  "meta": {
+    "title": "Brand Management | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/en/brand-management.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "en_US",
+      "og:title": "Brand Management | ALMAS PHARMA",
+      "og:description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
+      "og:url": "https://almaspharma.com/en/brand-management.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Brand Management | ALMAS PHARMA",
+      "twitter:description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-669-960.webp"
+    }
+  },
+  "crumbs": [
+    "Home",
+    "Product Directory",
+    "Brand Management"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
+      "title": "Brand Management",
+      "chips": [
+        "A unified visual identity",
+        "A message that never exceeds approved information"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-669-960.webp",
+        "alt": "Brand Management — pharmaceutical products",
+        "srcset": "/assets/img/pharma-669-480.webp 480w, /assets/img/pharma-669-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "703"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "In practice",
+      "heading": "How product data is presented",
+      "lead": "We treat pharmaceutical product data as a trust: name, active ingredient, dosage form and source are all documented before publication."
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Outputs",
+      "heading": "What you find in this section",
+      "lead": "Structured data read quickly by physicians, pharmacists and buyers."
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "Working path",
+      "heading": "From data to publication",
+      "lead": "Four steps that protect data accuracy.",
+      "items": [
+        {
+          "title": "Data intake",
+          "text": "01",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Verification",
+          "text": "02",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Classification",
+          "text": "03",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Publish and update",
+          "text": "04",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "Explore",
+      "heading": "More in Products",
+      "lead": "View the whole section",
+      "items": [
+        {
+          "title": "Product Directory",
+          "text": "An organized directory of pharmaceutical product files that can be managed in the portfolio.",
+          "cta": "Read more",
+          "href": "products-overview.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Therapeutic Categories",
+          "text": "Classifying products by therapeutic category and medical specialty.",
+          "cta": "Read more",
+          "href": "product-categories.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Dosage Forms",
+          "text": "Presenting dosage forms within the product directory.",
+          "cta": "Read more",
+          "href": "dosage-forms.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "Active Ingredients",
+          "text": "Linking products to their active ingredient and scientific data.",
+          "cta": "Read more",
+          "href": "active-ingredients.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "class": "section",
+      "heading": "The next step is clear",
+      "lead": "Send your question in writing or request a short introductory call — no documents needed at first.",
+      "actions": [
+        {
+          "label": "Partnership request",
+          "href": "partnership-request.html",
+          "variant": "btn btn--light"
+        },
+        {
+          "label": "Contact us",
+          "href": "contact.html",
+          "variant": "btn btn--outline-light"
+        }
+      ]
+    }
+  ]
+}

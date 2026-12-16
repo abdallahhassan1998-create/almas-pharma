@@ -1,0 +1,141 @@
+{
+  "$schema": "almas/content-page@1",
+  "lang": "ar",
+  "dir": "rtl",
+  "slug": "product-information-request",
+  "source": "site/ar/product-information-request.html",
+  "meta": {
+    "title": "طلب معلومات عن منتج | ALMAS PHARMA",
+    "canonical": "https://almaspharma.com/ar/product-information-request.html",
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": "لطلب معلومات علمية عن منتج: اسم المنتج، سؤالك، وصفتك المهنية — لضمان وصول الرد المناسب. هاتف +964 771 055 7972 وبريد رسمي.",
+      "robots": "index,follow,max-image-preview:large",
+      "theme-color": "#0A2239",
+      "og:type": "website",
+      "og:site_name": "ALMAS PHARMA",
+      "og:locale": "ar_AR",
+      "og:title": "طلب معلومات عن منتج | ALMAS PHARMA",
+      "og:description": "لطلب معلومات علمية عن منتج: اسم المنتج، سؤالك، وصفتك المهنية — لضمان وصول الرد المناسب. هاتف +964 771 055 7972 وبريد رسمي.",
+      "og:url": "https://almaspharma.com/ar/product-information-request.html",
+      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "طلب معلومات عن منتج | ALMAS PHARMA",
+      "twitter:description": "لطلب معلومات علمية عن منتج: اسم المنتج، سؤالك، وصفتك المهنية — لضمان وصول الرد المناسب. هاتف +964 771 055 7972 وبريد رسمي.",
+      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+    }
+  },
+  "crumbs": [
+    "الرئيسية",
+    "تواصل معنا",
+    "طلب معلومات عن منتج"
+  ],
+  "blocks": [
+    {
+      "type": "page-hero",
+      "class": "page-hero",
+      "lead": "لطلب معلومات علمية عن منتج: اسم المنتج، سؤالك، وصفتك المهنية — لضمان وصول الرد المناسب.",
+      "title": "طلب معلومات عن منتج",
+      "chips": [
+        "سؤال محدد",
+        "تحقق من الصفة المهنية"
+      ],
+      "image": {
+        "src": "/assets/img/pharma-410-960.webp",
+        "alt": "طلب معلومات عن منتج — صيدلية مستشفى",
+        "srcset": "/assets/img/pharma-410-480.webp 480w, /assets/img/pharma-410-960.webp 960w",
+        "sizes": "(max-width:960px) 100vw, 30vw",
+        "width": "960",
+        "height": "640"
+      }
+    },
+    {
+      "type": "section",
+      "class": "section",
+      "eyebrow": "طلب معلومات",
+      "heading": "اطلب معلومات علمية عن منتج",
+      "lead": "اذكر اسم المنتج وسؤالك بدقة، وصفتك المهنية (طبيب، صيدلي، مستشفى). الرد يختلف بحسب الجمهور.",
+      "items": [
+        {
+          "title": "الهاتف / واتساب",
+          "text": "+964 771 055 7972",
+          "cta": "",
+          "href": "tel:+9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "البريد الإلكتروني",
+          "text": "info@almaspharma.com",
+          "cta": "",
+          "href": "mailto:info@almaspharma.com",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "WhatsApp",
+          "text": "+964 771 055 7972",
+          "cta": "",
+          "href": "https://wa.me/9647710557972",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "المقر",
+          "text": "بغداد، العراق",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "ساعات العمل",
+          "text": "الأحد – الخميس · 9:00 – 17:00",
+          "cta": "",
+          "href": "",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--tight",
+      "paragraphs": [
+        "لا نقدّم استشارة طبية فردية أو توصية علاجية. الرد يقتصر على المعلومة العلمية المعتمدة والمراجع المتاحة."
+      ]
+    },
+    {
+      "type": "section",
+      "class": "section section--alt",
+      "eyebrow": "قبل الطلب",
+      "heading": "ساعدنا على الرد بدقة",
+      "items": [
+        {
+          "title": "ابحث في الدليل",
+          "text": "قد تكون المعلومة منشورة أصلًا في دليل المنتجات.",
+          "cta": "اقرأ المزيد",
+          "href": "product-search.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "النشرة العلمية",
+          "text": "المرجع المعتمد لكل معلومة عن المنتج.",
+          "cta": "اقرأ المزيد",
+          "href": "scientific-leaflets.html",
+          "image": null,
+          "tag": ""
+        },
+        {
+          "title": "اليقظة الدوائية",
+          "text": "للإبلاغ عن أثر غير مرغوب، استخدم هذه القناة.",
+          "cta": "اقرأ المزيد",
+          "href": "pharmacovigilance.html",
+          "image": null,
+          "tag": ""
+        }
+      ]
+    }
+  ]
+}

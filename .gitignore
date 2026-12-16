@@ -5,3 +5,6 @@ node_modules/
 backups/
 data/sessions.json
 data/audit.log
+node_modules/
+preview/
+
