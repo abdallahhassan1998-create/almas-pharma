@@ -48,6 +48,30 @@
 </section>
 
   {% elif sec.type === 'page-hero' %}
+{% if page.images and page.images.length %}
+<section class="page-hero page-hero--bleed" style="background-image:linear-gradient(rgba(10,34,57,.82),rgba(10,34,57,.62)),url('{{ page.images[0] }}')">
+  <div class="page-hero__in">
+    <div>
+      <h1>{{ sec.title }}</h1>
+      {% if sec.lead %}<p class="page-hero__lead">{{ sec.lead }}</p>{% endif %}
+      {% if sec.chips and sec.chips.length %}
+      <div class="page-hero__meta">{% for c in sec.chips %}<span class="chip">{{ ico.check | safe }}{{ c }}</span>{% endfor %}</div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% if page.images.length > 1 %}
+<section class="gallery-zigzag" aria-label="{{ 'معرض الصور' if lang == 'ar' else 'Image gallery' }}"><div class="container">
+  {% for src in page.images %}
+  {% if not loop.first %}
+  <figure class="zz {{ 'zz--start' if loop.index % 2 == 1 else 'zz--end' }}" aria-hidden="true">
+    <img src="{{ src }}" alt="" loading="lazy" decoding="async" width="1200" height="800">
+  </figure>
+  {% endif %}
+  {% endfor %}
+</div></section>
+{% endif %}
+{% else %}
 <section class="page-hero">
   <div class="page-hero__in">
     <div>
@@ -62,6 +86,7 @@
     {% endif %}
   </div>
 </section>
+{% endif %}
 
   {% elif sec.type === 'faq' %}
 <section class="{{ cls }}">

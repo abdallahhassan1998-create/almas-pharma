@@ -139,5 +139,11 @@
     "dialect": [],
     "banned_claims": []
   },
-  "normalizations": []
+  "normalizations": [],
+  "images": [
+    "/assets/img/hero-bg.webp",
+    "/assets/img/service-reg.webp",
+    "/assets/img/service-rep.webp",
+    "/assets/img/service-mkt.webp"
+  ]
 }

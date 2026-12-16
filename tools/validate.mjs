@@ -94,7 +94,8 @@ const pageSchema = Joi.object({
   crumbs: Joi.array().items(Joi.string()).required(),
   sections: Joi.array().items(sectionSchema).min(2).required(),
   flags: Joi.object({ dialect: Joi.array().items(Joi.string()), banned_claims: Joi.array().items(Joi.string()) }).required(),
-  normalizations: Joi.array().items(Joi.object({ path: Joi.string(), from: Joi.string(), to: Joi.string(), glossary: Joi.string() })).required()
+  normalizations: Joi.array().items(Joi.object({ path: Joi.string(), from: Joi.string(), to: Joi.string(), glossary: Joi.string() })).required(),
+  images: Joi.array().items(Joi.string().pattern(/^(https:\/\/|\/assets\/)/)).optional()
 }).unknown(true);
 
 const homeSchema = Joi.object({
@@ -236,6 +237,9 @@ export function validateFile(slug, all = { errors: [], warnings: [] }) {
     const u = new URL(og);
     if (!exists(path.join(SITE, decodeURIComponent(u.pathname).replace(/^\//, '')))) errors.push(`${slug}: og_image not found on disk (${u.pathname})`);
   }
+  (data.images || []).forEach((src, i) => {
+    if (src.startsWith('/assets/') && !exists(assetToDisk(src))) errors.push(`${slug}: images[${i}] missing ${src}`);
+  });
   const bg = data.hero?.background;
   if (bg && !exists(assetToDisk(bg))) errors.push(`${slug}: hero.background missing ${bg}`);
 

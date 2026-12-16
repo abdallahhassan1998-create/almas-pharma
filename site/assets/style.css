@@ -703,3 +703,38 @@ tbody tr:hover{background:var(--surface-2)}
 /* dark sections: body copy was --ink-600 on navy (2.21:1) — WCAG AA fix */
 .section--dark .section__head p{color:#B9CBDD}
 @media (min-width:1100px){ .header-actions .lang-switch{display:inline-flex} }
+
+/* ============================================================
+   2026-12-17 — full-bleed hero + zig-zag gallery (pages with images[])
+   ============================================================ */
+.page-hero--bleed{
+  min-height:70vh;
+  display:flex;
+  align-items:center;
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+.page-hero--bleed .page-hero__in{grid-template-columns:minmax(0,1fr);max-width:var(--container)}
+.page-hero--bleed .page-hero__lead{max-width:62ch}
+@media (max-width:900px){ .page-hero--bleed{min-height:58vh} }
+
+.gallery-zigzag{padding-block:clamp(28px,4vw,56px);background:var(--surface)}
+.gallery-zigzag .container{display:grid;gap:clamp(18px,2.4vw,32px)}
+.zz{
+  margin:0;width:100%;max-width:62%;overflow:hidden;border-radius:16px;
+  background:var(--navy-900);
+  box-shadow:0 18px 40px rgba(10,34,57,.12);
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease);
+}
+.zz img{display:block;width:100%;height:clamp(240px,32vw,420px);object-fit:cover;transition:transform .8s var(--ease)}
+.zz:hover{transform:translateY(-6px);box-shadow:0 28px 60px rgba(10,34,57,.22)}
+.zz:hover img{transform:scale(1.04)}
+.zz--start{justify-self:start}
+.zz--end{justify-self:end}
+@media (max-width:700px){ .zz{max-width:100%} }
+
+@media (prefers-reduced-motion:reduce){
+  .zz,.zz img{transition:none}
+  .zz:hover,.zz:hover img{transform:none}
+}
