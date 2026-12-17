@@ -5,37 +5,30 @@
   "buildCommand": "",
   "outputDirectory": "site",
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/", "destination": "/ar/home.html", "permanent": false },
+    { "source": "/home", "destination": "/ar/home.html", "permanent": false },
+    { "source": "/ar", "destination": "/ar/home.html", "permanent": false },
+    { "source": "/ar/", "destination": "/ar/home.html", "permanent": false },
+    { "source": "/en", "destination": "/en/home.html", "permanent": false },
+    { "source": "/en/", "destination": "/en/home.html", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/", "destination": "/ar/home.html" },
-    { "source": "/ar", "destination": "/ar/home.html" },
-    { "source": "/ar/", "destination": "/ar/home.html" },
-    { "source": "/en", "destination": "/en/home.html" },
-    { "source": "/en/", "destination": "/en/home.html" },
-    { "source": "/home", "destination": "/ar/home.html" },
     { "source": "/admin", "destination": "/admin/index.html" },
     { "source": "/admin/", "destination": "/admin/index.html" },
     { "source": "/admin/config", "destination": "/admin/config.yml" }
   ],
   "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-      ]
-    },
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800" }
-      ]
-    },
-    {
-      "source": "/data/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }
-      ]
-    }
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+    ]},
+    { "source": "/assets/(.*)", "headers": [
+      { "key": "Cache-Control", "value": "public, max-age=604800" }
+    ]},
+    { "source": "/data/(.*)", "headers": [
+      { "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }
+    ]}
   ]
 }
