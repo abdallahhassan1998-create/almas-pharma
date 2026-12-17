@@ -8,10 +8,10 @@
   "meta": {
     "title": "Active Ingredients | ALMAS PHARMA",
     "description": "The active ingredient is the basis for comparing products; any listing without it remains incomplete. Documented product data with instant directory search.",
-    "canonical": "https://almaspharma.com/en/active-ingredients.html",
+    "canonical": "https://almas-pharma.vercel.app/en/active-ingredients.html",
     "og_title": "Active Ingredients | ALMAS PHARMA",
     "og_description": "The active ingredient is the basis for comparing products; any listing without it remains incomplete. Documented product data with instant directory search.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1142-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1142-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

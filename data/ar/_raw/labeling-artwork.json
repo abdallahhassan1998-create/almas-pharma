@@ -6,7 +6,7 @@
   "source": "site/ar/labeling-artwork.html",
   "meta": {
     "title": "النشرة والملفات العلمية | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/labeling-artwork.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/labeling-artwork.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "النشرة والملفات العلمية | ALMAS PHARMA",
       "og:description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-      "og:url": "https://almaspharma.com/ar/labeling-artwork.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-328-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/labeling-artwork.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-328-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "النشرة والملفات العلمية | ALMAS PHARMA",
       "twitter:description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-328-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-328-960.webp"
     }
   },
   "crumbs": [

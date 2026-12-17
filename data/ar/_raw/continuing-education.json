@@ -6,7 +6,7 @@
   "source": "site/ar/continuing-education.html",
   "meta": {
     "title": "التعليم المستمر | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/continuing-education.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/continuing-education.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "التعليم المستمر | ALMAS PHARMA",
       "og:description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "og:url": "https://almaspharma.com/ar/continuing-education.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/continuing-education.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "التعليم المستمر | ALMAS PHARMA",
       "twitter:description": "التعليم المستمر مسؤولية مهنية: نشر مواد موجزة، عملية، وقابلة للتطبيق في الصيدلية والمستشفى. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp"
     }
   },
   "crumbs": [

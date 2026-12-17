@@ -8,10 +8,10 @@
   "meta": {
     "title": "النشرة والملفات العلمية | ALMAS PHARMA",
     "description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "canonical": "https://almaspharma.com/ar/labeling-artwork.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/labeling-artwork.html",
     "og_title": "النشرة والملفات العلمية | ALMAS PHARMA",
     "og_description": "النشرة والملف العلمي هما ما يقرأه الطبيب والمريض، لذا تُراجع اللغة والدقة والتوافق مع النص المعتمد. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-328-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-328-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

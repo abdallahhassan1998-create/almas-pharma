@@ -8,10 +8,10 @@
   "meta": {
     "title": "الامتثال التنظيمي | ALMAS PHARMA",
     "description": "الامتثال ليس إجراءً واحدًا بل سلوك يومي: ما يُسمح به، وما يُمنع، ومن يراجع، وكيف يُوثّق. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "canonical": "https://almaspharma.com/ar/compliance.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/compliance.html",
     "og_title": "الامتثال التنظيمي | ALMAS PHARMA",
     "og_description": "الامتثال ليس إجراءً واحدًا بل سلوك يومي: ما يُسمح به، وما يُمنع، ومن يراجع، وكيف يُوثّق. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-443-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-443-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

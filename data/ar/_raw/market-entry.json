@@ -6,7 +6,7 @@
   "source": "site/ar/market-entry.html",
   "meta": {
     "title": "دخول الأسواق | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/market-entry.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/market-entry.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "دخول الأسواق | ALMAS PHARMA",
       "og:description": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-      "og:url": "https://almaspharma.com/ar/market-entry.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/market-entry.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-1405-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "دخول الأسواق | ALMAS PHARMA",
       "twitter:description": "دخول السوق يبدأ بالسؤال الصحيح: هل المنتج مناسب لهذا السوق الآن، أم يحتاج تعديل تسعير أو شريك أولًا؟. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-1405-960.webp"
     }
   },
   "crumbs": [

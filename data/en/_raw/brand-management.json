@@ -6,7 +6,7 @@
   "source": "site/en/brand-management.html",
   "meta": {
     "title": "Brand Management | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/brand-management.html",
+    "canonical": "https://almas-pharma.vercel.app/en/brand-management.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Brand Management | ALMAS PHARMA",
       "og:description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
-      "og:url": "https://almaspharma.com/en/brand-management.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/brand-management.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-669-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Brand Management | ALMAS PHARMA",
       "twitter:description": "A pharmaceutical brand is built on consistency: the same name, the same message, and the same level of accuracy in every item.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-669-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-669-960.webp"
     }
   },
   "crumbs": [

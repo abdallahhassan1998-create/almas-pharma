@@ -8,10 +8,10 @@
   "meta": {
     "title": "شركة الماس فارما | تمثيل وتسجيل وتوزيع الأدوية في العراق والأردن",
     "description": "مكتب علمي متخصص يربط المصانع العالمية بالأسواق المحلية عبر خدمات تسجيل وتوزيع وتسويق طبي متكامل.",
-    "canonical": "https://almaspharma.com/ar/home.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/home.html",
     "og_title": "شركة الماس فارما | تمثيل وتسجيل وتوزيع الأدوية في العراق والأردن",
     "og_description": "مكتب علمي متخصص يربط المصانع العالمية بالأسواق المحلية عبر خدمات تسجيل وتوزيع وتسويق طبي متكامل.",
-    "og_image": "https://almaspharma.com/assets/img/hero-bg.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/hero-bg.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "hero": {

@@ -8,10 +8,10 @@
   "meta": {
     "title": "الشروط والأحكام | ALMAS PHARMA",
     "description": "شروط استخدام الموقع تحدد ما يمكن الاعتماد عليه في المحتوى، وحدود المسؤولية، وطريقة التواصل الرسمية. أخبار ومواد تعليمية ومصطلحات دوائية.",
-    "canonical": "https://almaspharma.com/ar/terms.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/terms.html",
     "og_title": "الشروط والأحكام | ALMAS PHARMA",
     "og_description": "شروط استخدام الموقع تحدد ما يمكن الاعتماد عليه في المحتوى، وحدود المسؤولية، وطريقة التواصل الرسمية. أخبار ومواد تعليمية ومصطلحات دوائية.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

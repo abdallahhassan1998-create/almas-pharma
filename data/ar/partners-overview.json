@@ -8,10 +8,10 @@
   "meta": {
     "title": "الشركاء والمصانع | ALMAS PHARMA",
     "description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-    "canonical": "https://almaspharma.com/ar/partners-overview.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/partners-overview.html",
     "og_title": "الشركاء والمصانع | ALMAS PHARMA",
     "og_description": "نعمل مع شركاء التمثيل والتوزيع في العراق والأردن، ونحدد لكل شريك دورًا ونطاقًا ومسؤولية. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

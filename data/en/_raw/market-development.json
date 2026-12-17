@@ -6,7 +6,7 @@
   "source": "site/en/market-development.html",
   "meta": {
     "title": "Market Development | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/market-development.html",
+    "canonical": "https://almas-pharma.vercel.app/en/market-development.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Market Development | ALMAS PHARMA",
       "og:description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
-      "og:url": "https://almaspharma.com/en/market-development.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/market-development.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-1405-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Market Development | ALMAS PHARMA",
       "twitter:description": "Market development starts with knowing who buys, at what price, and who covers which area — before talking about a target size.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-1405-960.webp"
     }
   },
   "crumbs": [

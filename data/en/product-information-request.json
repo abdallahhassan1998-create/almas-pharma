@@ -8,10 +8,10 @@
   "meta": {
     "title": "Product Information Request | ALMAS PHARMA",
     "description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
-    "canonical": "https://almaspharma.com/en/product-information-request.html",
+    "canonical": "https://almas-pharma.vercel.app/en/product-information-request.html",
     "og_title": "Product Information Request | ALMAS PHARMA",
     "og_description": "To request scientific information about a product: product name, your question, and your professional role — to ensure the right answer.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

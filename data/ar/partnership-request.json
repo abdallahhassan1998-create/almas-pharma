@@ -8,10 +8,10 @@
   "meta": {
     "title": "طلب شراكة | ALMAS PHARMA",
     "description": "نموذج رسمي لطلب شراكة أو وكالة: بيانات الشركة، المنتج، والسوق المستهدف — ثم تقييم متبادل. هاتف +964 771 055 7972 وبريد رسمي.",
-    "canonical": "https://almaspharma.com/ar/partnership-request.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/partnership-request.html",
     "og_title": "طلب شراكة | ALMAS PHARMA",
     "og_description": "نموذج رسمي لطلب شراكة أو وكالة: بيانات الشركة، المنتج، والسوق المستهدف — ثم تقييم متبادل. هاتف +964 771 055 7972 وبريد رسمي.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-181-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

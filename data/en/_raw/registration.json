@@ -6,7 +6,7 @@
   "source": "site/en/registration.html",
   "meta": {
     "title": "Product Registration | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/registration.html",
+    "canonical": "https://almas-pharma.vercel.app/en/registration.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Registration is the product's gateway to the market. We structure the file, follow up on queries, and close each point before moving on.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Product Registration | ALMAS PHARMA",
       "og:description": "Registration is the product's gateway to the market. We structure the file, follow up on queries, and close each point before moving on.",
-      "og:url": "https://almaspharma.com/en/registration.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-1244-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/registration.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-1244-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Product Registration | ALMAS PHARMA",
       "twitter:description": "Registration is the product's gateway to the market. We structure the file, follow up on queries, and close each point before moving on.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-1244-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-1244-960.webp"
     }
   },
   "crumbs": [

@@ -8,10 +8,10 @@
   "meta": {
     "title": "Distributor Selection | ALMAS PHARMA",
     "description": "Choosing a distributor is based on actual coverage, compliance with the cold chain where needed, and reporting quality — not on declared size.",
-    "canonical": "https://almaspharma.com/en/distributor-selection.html",
+    "canonical": "https://almas-pharma.vercel.app/en/distributor-selection.html",
     "og_title": "Distributor Selection | ALMAS PHARMA",
     "og_description": "Choosing a distributor is based on actual coverage, compliance with the cold chain where needed, and reporting quality — not on declared size.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-619-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-619-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

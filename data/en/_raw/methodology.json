@@ -6,7 +6,7 @@
   "source": "site/en/methodology.html",
   "meta": {
     "title": "Methodology | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/methodology.html",
+    "canonical": "https://almas-pharma.vercel.app/en/methodology.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Methodology | ALMAS PHARMA",
       "og:description": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward…",
-      "og:url": "https://almaspharma.com/en/methodology.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-343-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/methodology.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-343-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Methodology | ALMAS PHARMA",
       "twitter:description": "Our method has four stages: understanding the file, building the regulatory path, introducing the market, then measuring impact. We do not move forward…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-343-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-343-960.webp"
     }
   },
   "crumbs": [

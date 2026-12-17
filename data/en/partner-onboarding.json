@@ -8,10 +8,10 @@
   "meta": {
     "title": "Partner Onboarding | ALMAS PHARMA",
     "description": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan. Written scope, periodic reporting and long-term…",
-    "canonical": "https://almaspharma.com/en/partner-onboarding.html",
+    "canonical": "https://almas-pharma.vercel.app/en/partner-onboarding.html",
     "og_title": "Partner Onboarding | ALMAS PHARMA",
     "og_description": "Onboarding is a structured path: signing, introduction, training, then a first joint execution plan. Written scope, periodic reporting and long-term…",
-    "og_image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-086-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

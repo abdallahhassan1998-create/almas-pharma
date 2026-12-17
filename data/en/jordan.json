@@ -8,10 +8,10 @@
   "meta": {
     "title": "Jordan Market | ALMAS PHARMA",
     "description": "Jordan is a relatively well-regulated market often used as a gateway for regional expansion, with clear registration and pricing requirements.",
-    "canonical": "https://almaspharma.com/en/jordan.html",
+    "canonical": "https://almas-pharma.vercel.app/en/jordan.html",
     "og_title": "Jordan Market | ALMAS PHARMA",
     "og_description": "Jordan is a relatively well-regulated market often used as a gateway for regional expansion, with clear registration and pricing requirements.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

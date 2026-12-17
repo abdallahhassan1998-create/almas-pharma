@@ -8,10 +8,10 @@
   "meta": {
     "title": "Quality Documents | ALMAS PHARMA",
     "description": "Quality documents prove the product was manufactured and transported under controlled conditions, with a record available for review.",
-    "canonical": "https://almaspharma.com/en/quality-docs.html",
+    "canonical": "https://almas-pharma.vercel.app/en/quality-docs.html",
     "og_title": "Quality Documents | ALMAS PHARMA",
     "og_description": "Quality documents prove the product was manufactured and transported under controlled conditions, with a record available for review.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-422-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-422-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

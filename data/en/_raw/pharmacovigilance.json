@@ -6,7 +6,7 @@
   "source": "site/en/pharmacovigilance.html",
   "meta": {
     "title": "Pharmacovigilance | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/pharmacovigilance.html",
+    "canonical": "https://almas-pharma.vercel.app/en/pharmacovigilance.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Pharmacovigilance is an ethical responsibility: any information about an adverse effect is documented and routed to the competent authority without delay.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Pharmacovigilance | ALMAS PHARMA",
       "og:description": "Pharmacovigilance is an ethical responsibility: any information about an adverse effect is documented and routed to the competent authority without delay.",
-      "og:url": "https://almaspharma.com/en/pharmacovigilance.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-684-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/pharmacovigilance.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-684-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Pharmacovigilance | ALMAS PHARMA",
       "twitter:description": "Pharmacovigilance is an ethical responsibility: any information about an adverse effect is documented and routed to the competent authority without delay.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-684-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-684-960.webp"
     }
   },
   "crumbs": [

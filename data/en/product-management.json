@@ -8,10 +8,10 @@
   "meta": {
     "title": "Product Management | ALMAS PHARMA",
     "description": "Product management covers the full lifecycle: introduction, leaflet, training, follow-up, then updating data on any change.",
-    "canonical": "https://almaspharma.com/en/product-management.html",
+    "canonical": "https://almas-pharma.vercel.app/en/product-management.html",
     "og_title": "Product Management | ALMAS PHARMA",
     "og_description": "Product management covers the full lifecycle: introduction, leaflet, training, follow-up, then updating data on any change.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-669-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

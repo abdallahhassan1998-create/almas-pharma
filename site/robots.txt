@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /api/
-Sitemap: https://almaspharma.com/sitemap.xml
+Sitemap: https://almas-pharma.vercel.app/sitemap.xml

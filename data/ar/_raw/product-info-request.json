@@ -6,7 +6,7 @@
   "source": "site/ar/product-info-request.html",
   "meta": {
     "title": "دليل معلومات المنتجات | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/product-info-request.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/product-info-request.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "دليل المعلومات يشرح ما يمكن طلبه، وكيف، وما هي حدود المعلومة التي يجوز تقديمها. بيانات منتجات موثقة وبحث فوري في الدليل.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "دليل معلومات المنتجات | ALMAS PHARMA",
       "og:description": "دليل المعلومات يشرح ما يمكن طلبه، وكيف، وما هي حدود المعلومة التي يجوز تقديمها. بيانات منتجات موثقة وبحث فوري في الدليل.",
-      "og:url": "https://almaspharma.com/ar/product-info-request.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/product-info-request.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "دليل معلومات المنتجات | ALMAS PHARMA",
       "twitter:description": "دليل المعلومات يشرح ما يمكن طلبه، وكيف، وما هي حدود المعلومة التي يجوز تقديمها. بيانات منتجات موثقة وبحث فوري في الدليل.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp"
     }
   },
   "crumbs": [

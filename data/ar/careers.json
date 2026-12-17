@@ -8,10 +8,10 @@
   "meta": {
     "title": "الوظائف والتقديم | ALMAS PHARMA",
     "description": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه. هاتف +964 771 055 7972 وبريد رسمي.",
-    "canonical": "https://almaspharma.com/ar/careers.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/careers.html",
     "og_title": "الوظائف والتقديم | ALMAS PHARMA",
     "og_description": "نبحث عن أشخاص دقيقين لا متسرعين. التقديم يبدأ بسيرة مختصرة ورسالة توضح ما تستطيع إنجازه. هاتف +964 771 055 7972 وبريد رسمي.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-086-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

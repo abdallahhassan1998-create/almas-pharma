@@ -6,7 +6,7 @@
   "source": "site/en/for-physicians.html",
   "meta": {
     "title": "For Physicians | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/for-physicians.html",
+    "canonical": "https://almas-pharma.vercel.app/en/for-physicians.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "For Physicians | ALMAS PHARMA",
       "og:description": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source.",
-      "og:url": "https://almaspharma.com/en/for-physicians.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-343-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/for-physicians.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-343-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "For Physicians | ALMAS PHARMA",
       "twitter:description": "For physicians we provide information that serves the decision: indication, dose, warnings and interactions — with a clear source.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-343-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-343-960.webp"
     }
   },
   "crumbs": [

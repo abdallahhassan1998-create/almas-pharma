@@ -8,10 +8,10 @@
   "meta": {
     "title": "Logistics Network | ALMAS PHARMA",
     "description": "Pharmaceutical logistics means controlled storage and transport conditions, and documentation proving those conditions held.",
-    "canonical": "https://almaspharma.com/en/logistics-network.html",
+    "canonical": "https://almas-pharma.vercel.app/en/logistics-network.html",
     "og_title": "Logistics Network | ALMAS PHARMA",
     "og_description": "Pharmaceutical logistics means controlled storage and transport conditions, and documentation proving those conditions held.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-029-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-029-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

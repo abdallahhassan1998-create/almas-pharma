@@ -8,10 +8,10 @@
   "meta": {
     "title": "التسويق العلمي | ALMAS PHARMA",
     "description": "التسويق العلمي يعني أن يكون كل ادعاء قابلًا للتحقق: المصدر، الجرعة، الاستطباب، والتحذير — بأمانة. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "canonical": "https://almaspharma.com/ar/scientific-marketing.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/scientific-marketing.html",
     "og_title": "التسويق العلمي | ALMAS PHARMA",
     "og_description": "التسويق العلمي يعني أن يكون كل ادعاء قابلًا للتحقق: المصدر، الجرعة، الاستطباب، والتحذير — بأمانة. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

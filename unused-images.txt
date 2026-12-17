@@ -1,0 +1,4 @@
+﻿assets/images/dr-ridha-portrait.jpg
+assets/img/dr-ridha-portrait-480.webp
+assets/img/dr-ridha-portrait-810.webp
+assets/img/logo.png.jpeg

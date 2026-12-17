@@ -8,10 +8,10 @@
   "meta": {
     "title": "الإعلانات والتحديثات | ALMAS PHARMA",
     "description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
-    "canonical": "https://almaspharma.com/ar/announcements.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/announcements.html",
     "og_title": "الإعلانات والتحديثات | ALMAS PHARMA",
     "og_description": "إعلانات قصيرة عن تحديثات الموقع أو الخدمة أو المواعيد، تُنشر من لوحة الإدارة. أخبار ومواد تعليمية ومصطلحات دوائية — مكتب علمي دوائي في بغداد.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

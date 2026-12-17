@@ -6,7 +6,7 @@
   "source": "site/en/partnership-faq.html",
   "meta": {
     "title": "Partnership FAQ | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/partnership-faq.html",
+    "canonical": "https://almas-pharma.vercel.app/en/partnership-faq.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Partnership FAQ | ALMAS PHARMA",
       "og:description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
-      "og:url": "https://almaspharma.com/en/partnership-faq.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/partnership-faq.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Partnership FAQ | ALMAS PHARMA",
       "twitter:description": "The most frequent questions: scope, duration, responsibilities, and the documents required before signing. Written scope, periodic reporting and long-term…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp"
     }
   },
   "crumbs": [

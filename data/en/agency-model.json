@@ -8,10 +8,10 @@
   "meta": {
     "title": "Agency Model | ALMAS PHARMA",
     "description": "The agency model defines who owns pricing decisions, who carries registration responsibility, and how results are measured.",
-    "canonical": "https://almaspharma.com/en/agency-model.html",
+    "canonical": "https://almas-pharma.vercel.app/en/agency-model.html",
     "og_title": "Agency Model | ALMAS PHARMA",
     "og_description": "The agency model defines who owns pricing decisions, who carries registration responsibility, and how results are measured.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

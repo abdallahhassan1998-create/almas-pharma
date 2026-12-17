@@ -8,10 +8,10 @@
   "meta": {
     "title": "Continuing Education | ALMAS PHARMA",
     "description": "Continuing education is a professional duty: publishing concise, practical material applicable in pharmacy and hospital settings.",
-    "canonical": "https://almaspharma.com/en/continuing-education.html",
+    "canonical": "https://almas-pharma.vercel.app/en/continuing-education.html",
     "og_title": "Continuing Education | ALMAS PHARMA",
     "og_description": "Continuing education is a professional duty: publishing concise, practical material applicable in pharmacy and hospital settings.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

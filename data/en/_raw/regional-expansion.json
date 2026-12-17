@@ -6,7 +6,7 @@
   "source": "site/en/regional-expansion.html",
   "meta": {
     "title": "Regional Expansion | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/regional-expansion.html",
+    "canonical": "https://almas-pharma.vercel.app/en/regional-expansion.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Regional Expansion | ALMAS PHARMA",
       "og:description": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered.",
-      "og:url": "https://almaspharma.com/en/regional-expansion.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-1430-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/regional-expansion.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-1430-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Regional Expansion | ALMAS PHARMA",
       "twitter:description": "Regional expansion is a staged decision: no new market is opened before the current one is stabilised and its costs are covered.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-1430-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-1430-960.webp"
     }
   },
   "crumbs": [

@@ -6,7 +6,7 @@
   "source": "site/ar/representation.html",
   "meta": {
     "title": "التمثيل الدوائي | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/representation.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/representation.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "التمثيل الدوائي | ALMAS PHARMA",
       "og:description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
-      "og:url": "https://almaspharma.com/ar/representation.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/representation.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-171-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "التمثيل الدوائي | ALMAS PHARMA",
       "twitter:description": "نمثّل الشركات والمصانع الدوائية أمام الجهات التنظيمية والقطاع الطبي وقنوات التوزيع، بصلاحيات مكتوبة ونطاق محدد. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-171-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-171-960.webp"
     }
   },
   "crumbs": [

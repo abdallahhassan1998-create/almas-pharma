@@ -8,10 +8,10 @@
   "meta": {
     "title": "تقييم الشركاء | ALMAS PHARMA",
     "description": "التقييم المتبادل يحمي الطرفين: نراجع ملف الشريك، ويراجع الشريك قدرتنا على التنفيذ في السوق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-    "canonical": "https://almaspharma.com/ar/due-diligence.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/due-diligence.html",
     "og_title": "تقييم الشركاء | ALMAS PHARMA",
     "og_description": "التقييم المتبادل يحمي الطرفين: نراجع ملف الشريك، ويراجع الشريك قدرتنا على التنفيذ في السوق. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1244-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1244-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

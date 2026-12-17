@@ -6,7 +6,7 @@
   "source": "site/en/representation-process.html",
   "meta": {
     "title": "Representation Process | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/representation-process.html",
+    "canonical": "https://almas-pharma.vercel.app/en/representation-process.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Five stages from first contact to the first performance report, each with a written output and a named owner. Documented steps from file assessment to…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Representation Process | ALMAS PHARMA",
       "og:description": "Five stages from first contact to the first performance report, each with a written output and a named owner. Documented steps from file assessment to…",
-      "og:url": "https://almaspharma.com/en/representation-process.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/representation-process.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-181-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Representation Process | ALMAS PHARMA",
       "twitter:description": "Five stages from first contact to the first performance report, each with a written output and a named owner. Documented steps from file assessment to…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-181-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-181-960.webp"
     }
   },
   "crumbs": [

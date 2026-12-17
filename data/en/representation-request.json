@@ -8,10 +8,10 @@
   "meta": {
     "title": "Representation Request | ALMAS PHARMA",
     "description": "A representation request starts with accurate information about the company, the product and the target market; the clearer it is, the faster the answer.",
-    "canonical": "https://almaspharma.com/en/representation-request.html",
+    "canonical": "https://almas-pharma.vercel.app/en/representation-request.html",
     "og_title": "Representation Request | ALMAS PHARMA",
     "og_description": "A representation request starts with accurate information about the company, the product and the target market; the clearer it is, the faster the answer.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-181-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

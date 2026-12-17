@@ -6,7 +6,7 @@
   "source": "site/en/iraq.html",
   "meta": {
     "title": "Iraq Market | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/iraq.html",
+    "canonical": "https://almas-pharma.vercel.app/en/iraq.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Iraq Market | ALMAS PHARMA",
       "og:description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
-      "og:url": "https://almaspharma.com/en/iraq.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/iraq.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Iraq Market | ALMAS PHARMA",
       "twitter:description": "Iraq is a large, multi-channel market; success depends more on real coverage and regulatory compliance than on anything else.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp"
     }
   },
   "crumbs": [

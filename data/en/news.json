@@ -8,10 +8,10 @@
   "meta": {
     "title": "News | ALMAS PHARMA",
     "description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
-    "canonical": "https://almaspharma.com/en/news.html",
+    "canonical": "https://almas-pharma.vercel.app/en/news.html",
     "og_title": "News | ALMAS PHARMA",
     "og_description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

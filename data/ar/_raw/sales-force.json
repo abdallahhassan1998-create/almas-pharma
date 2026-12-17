@@ -6,7 +6,7 @@
   "source": "site/ar/sales-force.html",
   "meta": {
     "title": "إدارة فريق المبيعات | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/sales-force.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/sales-force.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "إدارة فريق المبيعات | ALMAS PHARMA",
       "og:description": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-      "og:url": "https://almaspharma.com/ar/sales-force.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/sales-force.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "إدارة فريق المبيعات | ALMAS PHARMA",
       "twitter:description": "فريق المبيعات الدوائي يحتاج تدريبًا علميًا قبل تدريب بيعي، لأنه يتحدث مع طبيب لا مع مشترٍ. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp"
     }
   },
   "crumbs": [

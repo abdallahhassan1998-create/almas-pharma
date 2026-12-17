@@ -6,7 +6,7 @@
   "source": "site/en/announcements.html",
   "meta": {
     "title": "Announcements | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/announcements.html",
+    "canonical": "https://almas-pharma.vercel.app/en/announcements.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Short announcements about site, service or schedule updates, published from the admin panel. News, educational material and pharmaceutical terminology.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Announcements | ALMAS PHARMA",
       "og:description": "Short announcements about site, service or schedule updates, published from the admin panel. News, educational material and pharmaceutical terminology.",
-      "og:url": "https://almaspharma.com/en/announcements.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/announcements.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Announcements | ALMAS PHARMA",
       "twitter:description": "Short announcements about site, service or schedule updates, published from the admin panel. News, educational material and pharmaceutical terminology.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp"
     }
   },
   "crumbs": [

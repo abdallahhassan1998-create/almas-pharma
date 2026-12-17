@@ -6,7 +6,7 @@
   "source": "site/en/partner-support.html",
   "meta": {
     "title": "Partner Support | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/partner-support.html",
+    "canonical": "https://almas-pharma.vercel.app/en/partner-support.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Partner Support | ALMAS PHARMA",
       "og:description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…",
-      "og:url": "https://almaspharma.com/en/partner-support.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/partner-support.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Partner Support | ALMAS PHARMA",
       "twitter:description": "Post-signature support is what sustains a partnership: fast response, accurate information and workable solutions. Written scope, periodic reporting and…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-188-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp"
     }
   },
   "crumbs": [

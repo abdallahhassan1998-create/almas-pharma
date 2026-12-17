@@ -8,10 +8,10 @@
   "meta": {
     "title": "القطاع الطبي | ALMAS PHARMA",
     "description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-    "canonical": "https://almaspharma.com/ar/medical-sector.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/medical-sector.html",
     "og_title": "القطاع الطبي | ALMAS PHARMA",
     "og_description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

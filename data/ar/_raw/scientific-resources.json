@@ -6,7 +6,7 @@
   "source": "site/ar/scientific-resources.html",
   "meta": {
     "title": "الموارد العلمية | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/scientific-resources.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/scientific-resources.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "الموارد العلمية هنا محدودة ومعلنة: نشرة معتمدة، مراجع دوائية، ومواد تعليمية — بلا مصادر مجهولة. محتوى موجّه للطبيب والصيدلي والمستشفى.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "الموارد العلمية | ALMAS PHARMA",
       "og:description": "الموارد العلمية هنا محدودة ومعلنة: نشرة معتمدة، مراجع دوائية، ومواد تعليمية — بلا مصادر مجهولة. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "og:url": "https://almaspharma.com/ar/scientific-resources.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-407-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/scientific-resources.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-407-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "الموارد العلمية | ALMAS PHARMA",
       "twitter:description": "الموارد العلمية هنا محدودة ومعلنة: نشرة معتمدة، مراجع دوائية، ومواد تعليمية — بلا مصادر مجهولة. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-407-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-407-960.webp"
     }
   },
   "crumbs": [

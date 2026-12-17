@@ -8,10 +8,10 @@
   "meta": {
     "title": "المصطلحات الدوائية | ALMAS PHARMA",
     "description": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي. أخبار ومواد تعليمية ومصطلحات دوائية.",
-    "canonical": "https://almaspharma.com/ar/glossary.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/glossary.html",
     "og_title": "المصطلحات الدوائية | ALMAS PHARMA",
     "og_description": "مسرد عملي للمصطلحات الدوائية الأكثر استخدامًا في العمل اليومي، بصياغة موحدة عربي/إنجليزي. أخبار ومواد تعليمية ومصطلحات دوائية.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1143-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1143-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

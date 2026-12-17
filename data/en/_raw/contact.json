@@ -6,7 +6,7 @@
   "source": "site/en/contact.html",
   "meta": {
     "title": "Contact Us | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/contact.html",
+    "canonical": "https://almas-pharma.vercel.app/en/contact.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Contact Us | ALMAS PHARMA",
       "og:description": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person.",
-      "og:url": "https://almaspharma.com/en/contact.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/contact.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Contact Us | ALMAS PHARMA",
       "twitter:description": "Phone, WhatsApp, email and a structured form. Choose the channel that fits your request and you will hear from the right person.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-188-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp"
     }
   },
   "crumbs": [

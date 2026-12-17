@@ -6,7 +6,7 @@
   "source": "site/ar/partnership-faq.html",
   "meta": {
     "title": "أسئلة الشراكة | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/partnership-faq.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/partnership-faq.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "أسئلة الشراكة | ALMAS PHARMA",
       "og:description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-      "og:url": "https://almaspharma.com/ar/partnership-faq.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/partnership-faq.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "أسئلة الشراكة | ALMAS PHARMA",
       "twitter:description": "أكثر ما يُسأل عنه: النطاق، المدة، المسؤوليات، والوثائق المطلوبة قبل التوقيع. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp"
     }
   },
   "crumbs": [

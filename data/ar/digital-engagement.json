@@ -8,10 +8,10 @@
   "meta": {
     "title": "التواصل الرقمي | ALMAS PHARMA",
     "description": "القنوات الرقمية توسّع الوصول لكنها لا تستبدل الدقة: كل محتوى منشور يخضع لنفس معايير المراجعة. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "canonical": "https://almaspharma.com/ar/digital-engagement.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/digital-engagement.html",
     "og_title": "التواصل الرقمي | ALMAS PHARMA",
     "og_description": "القنوات الرقمية توسّع الوصول لكنها لا تستبدل الدقة: كل محتوى منشور يخضع لنفس معايير المراجعة. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

@@ -6,7 +6,7 @@
   "source": "site/en/partnership-request.html",
   "meta": {
     "title": "Partnership Request | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/partnership-request.html",
+    "canonical": "https://almas-pharma.vercel.app/en/partnership-request.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Partnership Request | ALMAS PHARMA",
       "og:description": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment.",
-      "og:url": "https://almaspharma.com/en/partnership-request.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-181-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/partnership-request.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-181-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Partnership Request | ALMAS PHARMA",
       "twitter:description": "An official request form for a partnership or agency: company data, product and target market — followed by mutual assessment.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-181-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-181-960.webp"
     }
   },
   "crumbs": [

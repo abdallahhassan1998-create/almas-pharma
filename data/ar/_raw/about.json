@@ -6,7 +6,7 @@
   "source": "site/ar/about.html",
   "meta": {
     "title": "من نحن | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/about.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/about.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "من نحن | ALMAS PHARMA",
       "og:description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
-      "og:url": "https://almaspharma.com/ar/about.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/about.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "من نحن | ALMAS PHARMA",
       "twitter:description": "ALMAS PHARMA مكتب علمي دوائي مقره بغداد، يعمل على تمثيل شركات ومصانع الأدوية وتطوير حضورها في السوق العراقي والأردني. ALMAS PHARMA — بغداد، العراق.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp"
     }
   },
   "crumbs": [

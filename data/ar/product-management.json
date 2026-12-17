@@ -8,10 +8,10 @@
   "meta": {
     "title": "إدارة المنتجات | ALMAS PHARMA",
     "description": "إدارة المنتج تشمل دورة حياته كاملة: التعريف، النشرة، التدريب، المتابعة، ثم تحديث البيانات عند أي تغيير. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "canonical": "https://almaspharma.com/ar/product-management.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/product-management.html",
     "og_title": "إدارة المنتجات | ALMAS PHARMA",
     "og_description": "إدارة المنتج تشمل دورة حياته كاملة: التعريف، النشرة، التدريب، المتابعة، ثم تحديث البيانات عند أي تغيير. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-669-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

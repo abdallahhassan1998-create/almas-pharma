@@ -8,10 +8,10 @@
   "meta": {
     "title": "اختيار الموزعين | ALMAS PHARMA",
     "description": "اختيار الموزع لا يقوم على الحجم المعلن بل على التغطية الفعلية، الالتزام بالسلسلة الباردة عند الحاجة، وجودة التقارير. خطوات موثقة من تقييم الملف إلى تقرير…",
-    "canonical": "https://almaspharma.com/ar/distributor-selection.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/distributor-selection.html",
     "og_title": "اختيار الموزعين | ALMAS PHARMA",
     "og_description": "اختيار الموزع لا يقوم على الحجم المعلن بل على التغطية الفعلية، الالتزام بالسلسلة الباردة عند الحاجة، وجودة التقارير. خطوات موثقة من تقييم الملف إلى تقرير…",
-    "og_image": "https://almaspharma.com/assets/img/pharma-619-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-619-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

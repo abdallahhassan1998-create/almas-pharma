@@ -6,7 +6,7 @@
   "source": "site/en/news.html",
   "meta": {
     "title": "News | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/news.html",
+    "canonical": "https://almas-pharma.vercel.app/en/news.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "News | ALMAS PHARMA",
       "og:description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
-      "og:url": "https://almaspharma.com/en/news.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/news.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "News | ALMAS PHARMA",
       "twitter:description": "Every item here is published from the admin panel, meaning it is reviewed before appearing. No automated news, no unverified content.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-634-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp"
     }
   },
   "crumbs": [

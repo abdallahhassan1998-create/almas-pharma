@@ -8,10 +8,10 @@
   "meta": {
     "title": "الفعاليات | ALMAS PHARMA",
     "description": "الفعاليات التي نشارك فيها أو نتابعها، وتُحدَّث من لوحة الإدارة عند إضافة أي فعالية جديدة. أخبار ومواد تعليمية ومصطلحات دوائية.",
-    "canonical": "https://almaspharma.com/ar/events.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/events.html",
     "og_title": "الفعاليات | ALMAS PHARMA",
     "og_description": "الفعاليات التي نشارك فيها أو نتابعها، وتُحدَّث من لوحة الإدارة عند إضافة أي فعالية جديدة. أخبار ومواد تعليمية ومصطلحات دوائية.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

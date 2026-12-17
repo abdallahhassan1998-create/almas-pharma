@@ -8,10 +8,10 @@
   "meta": {
     "title": "الرؤية والرسالة | ALMAS PHARMA",
     "description": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه.",
-    "canonical": "https://almaspharma.com/ar/vision-mission.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/vision-mission.html",
     "og_title": "الرؤية والرسالة | ALMAS PHARMA",
     "og_description": "رؤيتنا أن يكون التمثيل الدوائي عملًا علميًا منضبطًا، ورسالتنا أن نختصر المسافة بين منتج دوائي موثّق والمريض الذي يحتاجه.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0846-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0846-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

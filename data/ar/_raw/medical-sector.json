@@ -6,7 +6,7 @@
   "source": "site/ar/medical-sector.html",
   "meta": {
     "title": "القطاع الطبي | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/medical-sector.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/medical-sector.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "القطاع الطبي | ALMAS PHARMA",
       "og:description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "og:url": "https://almaspharma.com/ar/medical-sector.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/medical-sector.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "القطاع الطبي | ALMAS PHARMA",
       "twitter:description": "القطاع الطبي هو الجهة التي يصل إليها أثر المنتج فعلًا. لذلك نبني لكل جمهور مادة تناسبه. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-646-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp"
     }
   },
   "crumbs": [

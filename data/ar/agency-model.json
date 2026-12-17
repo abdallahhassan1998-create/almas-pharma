@@ -8,10 +8,10 @@
   "meta": {
     "title": "نموذج الوكالة | ALMAS PHARMA",
     "description": "نموذج الوكالة يحدد من يملك قرار السعر، ومن يتحمل مسؤولية التسجيل، وكيف تُقاس النتائج. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-    "canonical": "https://almaspharma.com/ar/agency-model.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/agency-model.html",
     "og_title": "نموذج الوكالة | ALMAS PHARMA",
     "og_description": "نموذج الوكالة يحدد من يملك قرار السعر، ومن يتحمل مسؤولية التسجيل، وكيف تُقاس النتائج. نطاق مكتوب وتقارير دورية وعلاقة طويلة الأمد.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

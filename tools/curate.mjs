@@ -24,7 +24,7 @@ if (!BATCH.length) {
   BATCH.push(...fs.readdirSync(RAW).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '')).sort());
 }
 
-const BASE = 'https://almaspharma.com/' + LANG + '/';
+const BASE = 'https://almas-pharma.vercel.app/' + LANG + '/';
 const sectionKeyByEyebrow = {
   'ما نفعله': 'services', 'الخدمات': 'services',
   'كيف نعمل': 'process', 'آليات العمل': 'process',

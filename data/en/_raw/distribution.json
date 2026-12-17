@@ -6,7 +6,7 @@
   "source": "site/en/distribution.html",
   "meta": {
     "title": "Pharmaceutical Distribution | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/distribution.html",
+    "canonical": "https://almas-pharma.vercel.app/en/distribution.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Pharmaceutical distribution in Iraq runs through multiple channels; success depends on choosing the right partner and measuring actual coverage.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Pharmaceutical Distribution | ALMAS PHARMA",
       "og:description": "Pharmaceutical distribution in Iraq runs through multiple channels; success depends on choosing the right partner and measuring actual coverage.",
-      "og:url": "https://almaspharma.com/en/distribution.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-620-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/distribution.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-620-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Pharmaceutical Distribution | ALMAS PHARMA",
       "twitter:description": "Pharmaceutical distribution in Iraq runs through multiple channels; success depends on choosing the right partner and measuring actual coverage.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-620-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-620-960.webp"
     }
   },
   "crumbs": [

@@ -8,10 +8,10 @@
   "meta": {
     "title": "الشؤون الطبية | ALMAS PHARMA",
     "description": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "canonical": "https://almaspharma.com/ar/medical-affairs.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/medical-affairs.html",
     "og_title": "الشؤون الطبية | ALMAS PHARMA",
     "og_description": "الشؤون الطبية تجيب عن السؤال العلمي بدقة، وتفصل بين المعلومة المعتمدة والرأي الشخصي. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

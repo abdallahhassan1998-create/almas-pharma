@@ -8,10 +8,10 @@
   "meta": {
     "title": "التوزيع الدوائي | ALMAS PHARMA",
     "description": "التوزيع الدوائي في العراق يمر بقنوات متعددة؛ نجاحه يعتمد على اختيار الشريك المناسب وقياس التغطية الفعلية. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "canonical": "https://almaspharma.com/ar/distribution.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/distribution.html",
     "og_title": "التوزيع الدوائي | ALMAS PHARMA",
     "og_description": "التوزيع الدوائي في العراق يمر بقنوات متعددة؛ نجاحه يعتمد على اختيار الشريك المناسب وقياس التغطية الفعلية. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-620-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-620-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

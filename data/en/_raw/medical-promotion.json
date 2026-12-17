@@ -6,7 +6,7 @@
   "source": "site/en/medical-promotion.html",
   "meta": {
     "title": "Medical Promotion | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/medical-promotion.html",
+    "canonical": "https://almas-pharma.vercel.app/en/medical-promotion.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Medical promotion directed to physicians and pharmacists must serve the clinical decision, not compete with it. We therefore separate information from…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Medical Promotion | ALMAS PHARMA",
       "og:description": "Medical promotion directed to physicians and pharmacists must serve the clinical decision, not compete with it. We therefore separate information from…",
-      "og:url": "https://almaspharma.com/en/medical-promotion.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-343-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/medical-promotion.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-343-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Medical Promotion | ALMAS PHARMA",
       "twitter:description": "Medical promotion directed to physicians and pharmacists must serve the clinical decision, not compete with it. We therefore separate information from…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-343-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-343-960.webp"
     }
   },
   "crumbs": [

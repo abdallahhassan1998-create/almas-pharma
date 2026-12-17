@@ -8,10 +8,10 @@
   "meta": {
     "title": "Contact the Scientific Team | ALMAS PHARMA",
     "description": "To reach the scientific team, use the official channel and state your question precisely; you will receive a documented answer.",
-    "canonical": "https://almaspharma.com/en/medical-team-contact.html",
+    "canonical": "https://almas-pharma.vercel.app/en/medical-team-contact.html",
     "og_title": "Contact the Scientific Team | ALMAS PHARMA",
     "og_description": "To reach the scientific team, use the official channel and state your question precisely; you will receive a documented answer.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1244-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1244-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

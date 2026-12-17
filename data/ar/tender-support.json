@@ -8,10 +8,10 @@
   "meta": {
     "title": "دعم المناقصات | ALMAS PHARMA",
     "description": "المناقصات تُكسب بالوثائق والمواعيد: أي نقص في مستند أو تأخير في تسليم قد يُسقط العرض كاملًا. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-    "canonical": "https://almaspharma.com/ar/tender-support.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/tender-support.html",
     "og_title": "دعم المناقصات | ALMAS PHARMA",
     "og_description": "المناقصات تُكسب بالوثائق والمواعيد: أي نقص في مستند أو تأخير في تسليم قد يُسقط العرض كاملًا. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0952-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0952-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

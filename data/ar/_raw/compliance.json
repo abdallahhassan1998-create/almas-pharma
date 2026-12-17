@@ -6,7 +6,7 @@
   "source": "site/ar/compliance.html",
   "meta": {
     "title": "الامتثال التنظيمي | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/compliance.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/compliance.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "الامتثال ليس إجراءً واحدًا بل سلوك يومي: ما يُسمح به، وما يُمنع، ومن يراجع، وكيف يُوثّق. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "الامتثال التنظيمي | ALMAS PHARMA",
       "og:description": "الامتثال ليس إجراءً واحدًا بل سلوك يومي: ما يُسمح به، وما يُمنع، ومن يراجع، وكيف يُوثّق. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-      "og:url": "https://almaspharma.com/ar/compliance.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-443-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/compliance.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-443-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "الامتثال التنظيمي | ALMAS PHARMA",
       "twitter:description": "الامتثال ليس إجراءً واحدًا بل سلوك يومي: ما يُسمح به، وما يُمنع، ومن يراجع، وكيف يُوثّق. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-443-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-443-960.webp"
     }
   },
   "crumbs": [

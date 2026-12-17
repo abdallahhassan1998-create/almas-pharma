@@ -8,10 +8,10 @@
   "meta": {
     "title": "تطوير المحفظة | ALMAS PHARMA",
     "description": "تطوير المحفظة قرار توزيع موارد: أي منتج يُضاف، وأي منتج يُوقف، وبأي أولوية. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد.",
-    "canonical": "https://almaspharma.com/ar/portfolio-development.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/portfolio-development.html",
     "og_title": "تطوير المحفظة | ALMAS PHARMA",
     "og_description": "تطوير المحفظة قرار توزيع موارد: أي منتج يُضاف، وأي منتج يُوقف، وبأي أولوية. بيانات منتجات موثقة وبحث فوري في الدليل — مكتب علمي دوائي في بغداد.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1132-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

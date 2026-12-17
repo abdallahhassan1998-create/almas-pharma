@@ -8,10 +8,10 @@
   "meta": {
     "title": "الأسواق والتغطية | ALMAS PHARMA",
     "description": "سوقان أساسيان: العراق مقر العمل، والأردن بوابة إقليمية. لكل منهما متطلبات تسعير وتوزيع مختلفة. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-    "canonical": "https://almaspharma.com/ar/markets-overview.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/markets-overview.html",
     "og_title": "الأسواق والتغطية | ALMAS PHARMA",
     "og_description": "سوقان أساسيان: العراق مقر العمل، والأردن بوابة إقليمية. لكل منهما متطلبات تسعير وتوزيع مختلفة. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0846-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0846-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

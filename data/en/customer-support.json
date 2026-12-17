@@ -8,10 +8,10 @@
   "meta": {
     "title": "Customer Support | ALMAS PHARMA",
     "description": "Support is the invisible part of the relationship: a shipment enquiry, a missing document, a correction — each closed with a reference.",
-    "canonical": "https://almaspharma.com/en/customer-support.html",
+    "canonical": "https://almas-pharma.vercel.app/en/customer-support.html",
     "og_title": "Customer Support | ALMAS PHARMA",
     "og_description": "Support is the invisible part of the relationship: a shipment enquiry, a missing document, a correction — each closed with a reference.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-086-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-086-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

@@ -8,10 +8,10 @@
   "meta": {
     "title": "دليل المنتجات | ALMAS PHARMA",
     "description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
-    "canonical": "https://almaspharma.com/ar/products-overview.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/products-overview.html",
     "og_title": "دليل المنتجات | ALMAS PHARMA",
     "og_description": "دليل المنتجات يعرض فقط ما لدينا عنه بيانات موثقة. يمكن إضافة المنتجات من لوحة الإدارة فتظهر هنا مباشرة. بيانات منتجات موثقة وبحث فوري في الدليل.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1132-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

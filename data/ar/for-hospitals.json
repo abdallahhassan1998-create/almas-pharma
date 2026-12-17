@@ -8,10 +8,10 @@
   "meta": {
     "title": "للمستشفيات | ALMAS PHARMA",
     "description": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها. محتوى موجّه للطبيب والصيدلي والمستشفى — مكتب علمي دوائي في بغداد.",
-    "canonical": "https://almaspharma.com/ar/for-hospitals.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/for-hospitals.html",
     "og_title": "للمستشفيات | ALMAS PHARMA",
     "og_description": "للمستشفى نحتاج دقة أعلى: مواصفات، وثائق توريد، وظروف نقل يمكن إثباتها. محتوى موجّه للطبيب والصيدلي والمستشفى — مكتب علمي دوائي في بغداد.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

@@ -8,10 +8,10 @@
   "meta": {
     "title": "الموارد العلمية | ALMAS PHARMA",
     "description": "الموارد العلمية هنا محدودة ومعلنة: نشرة معتمدة، مراجع دوائية، ومواد تعليمية — بلا مصادر مجهولة. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-    "canonical": "https://almaspharma.com/ar/scientific-resources.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/scientific-resources.html",
     "og_title": "الموارد العلمية | ALMAS PHARMA",
     "og_description": "الموارد العلمية هنا محدودة ومعلنة: نشرة معتمدة، مراجع دوائية، ومواد تعليمية — بلا مصادر مجهولة. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-407-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-407-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

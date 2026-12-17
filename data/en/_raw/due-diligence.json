@@ -6,7 +6,7 @@
   "source": "site/en/due-diligence.html",
   "meta": {
     "title": "Partner Due Diligence | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/due-diligence.html",
+    "canonical": "https://almas-pharma.vercel.app/en/due-diligence.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Mutual assessment protects both sides: we review the partner's file, and the partner reviews our ability to execute in market.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Partner Due Diligence | ALMAS PHARMA",
       "og:description": "Mutual assessment protects both sides: we review the partner's file, and the partner reviews our ability to execute in market.",
-      "og:url": "https://almaspharma.com/en/due-diligence.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-1244-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/due-diligence.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-1244-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Partner Due Diligence | ALMAS PHARMA",
       "twitter:description": "Mutual assessment protects both sides: we review the partner's file, and the partner reviews our ability to execute in market.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-1244-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-1244-960.webp"
     }
   },
   "crumbs": [

@@ -6,7 +6,7 @@
   "source": "site/en/scientific-marketing.html",
   "meta": {
     "title": "Scientific Marketing | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/scientific-marketing.html",
+    "canonical": "https://almas-pharma.vercel.app/en/scientific-marketing.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Scientific Marketing | ALMAS PHARMA",
       "og:description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…",
-      "og:url": "https://almaspharma.com/en/scientific-marketing.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-410-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/scientific-marketing.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Scientific Marketing | ALMAS PHARMA",
       "twitter:description": "Scientific marketing means every claim is verifiable: source, dose, indication and warning — stated honestly. Representation, registration, scientific…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-410-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-410-960.webp"
     }
   },
   "crumbs": [

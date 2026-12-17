@@ -6,7 +6,7 @@
   "source": "site/ar/market-development.html",
   "meta": {
     "title": "تطوير الأسواق | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/market-development.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/market-development.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "تطوير السوق يبدأ بمعرفة من يشتري، وبأي سعر، ومن يغطي أي منطقة — قبل الحديث عن حجم مستهدف. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "تطوير الأسواق | ALMAS PHARMA",
       "og:description": "تطوير السوق يبدأ بمعرفة من يشتري، وبأي سعر، ومن يغطي أي منطقة — قبل الحديث عن حجم مستهدف. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-      "og:url": "https://almaspharma.com/ar/market-development.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/market-development.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-1405-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "تطوير الأسواق | ALMAS PHARMA",
       "twitter:description": "تطوير السوق يبدأ بمعرفة من يشتري، وبأي سعر، ومن يغطي أي منطقة — قبل الحديث عن حجم مستهدف. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-1405-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-1405-960.webp"
     }
   },
   "crumbs": [

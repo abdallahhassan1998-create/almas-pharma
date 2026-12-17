@@ -6,7 +6,7 @@
   "source": "site/ar/for-pharmacists.html",
   "meta": {
     "title": "للصيادلة | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/for-pharmacists.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/for-pharmacists.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "للصيادلة | ALMAS PHARMA",
       "og:description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "og:url": "https://almaspharma.com/ar/for-pharmacists.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-171-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/for-pharmacists.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-171-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "للصيادلة | ALMAS PHARMA",
       "twitter:description": "للصيدلي نقدم تفاصيل الشكل الصيدلاني والتخزين والبدائل وطريقة التعامل مع الاستفسارات. محتوى موجّه للطبيب والصيدلي والمستشفى.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-171-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-171-960.webp"
     }
   },
   "crumbs": [

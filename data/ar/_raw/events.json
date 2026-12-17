@@ -6,7 +6,7 @@
   "source": "site/ar/events.html",
   "meta": {
     "title": "الفعاليات | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/ar/events.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/events.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "الفعاليات التي نشارك فيها أو نتابعها، وتُحدَّث من لوحة الإدارة عند إضافة أي فعالية جديدة. أخبار ومواد تعليمية ومصطلحات دوائية.",
@@ -17,12 +17,12 @@
       "og:locale": "ar_AR",
       "og:title": "الفعاليات | ALMAS PHARMA",
       "og:description": "الفعاليات التي نشارك فيها أو نتابعها، وتُحدَّث من لوحة الإدارة عند إضافة أي فعالية جديدة. أخبار ومواد تعليمية ومصطلحات دوائية.",
-      "og:url": "https://almaspharma.com/ar/events.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-646-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/ar/events.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "الفعاليات | ALMAS PHARMA",
       "twitter:description": "الفعاليات التي نشارك فيها أو نتابعها، وتُحدَّث من لوحة الإدارة عند إضافة أي فعالية جديدة. أخبار ومواد تعليمية ومصطلحات دوائية.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-646-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-646-960.webp"
     }
   },
   "crumbs": [

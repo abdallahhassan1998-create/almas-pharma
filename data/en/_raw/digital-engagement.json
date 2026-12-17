@@ -6,7 +6,7 @@
   "source": "site/en/digital-engagement.html",
   "meta": {
     "title": "Digital Engagement | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/digital-engagement.html",
+    "canonical": "https://almas-pharma.vercel.app/en/digital-engagement.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Digital channels widen reach but do not replace accuracy: every published item follows the same review standards. Documented steps from file assessment to…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Digital Engagement | ALMAS PHARMA",
       "og:description": "Digital channels widen reach but do not replace accuracy: every published item follows the same review standards. Documented steps from file assessment to…",
-      "og:url": "https://almaspharma.com/en/digital-engagement.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/digital-engagement.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Digital Engagement | ALMAS PHARMA",
       "twitter:description": "Digital channels widen reach but do not replace accuracy: every published item follows the same review standards. Documented steps from file assessment to…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp"
     }
   },
   "crumbs": [

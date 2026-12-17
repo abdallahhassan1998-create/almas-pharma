@@ -8,10 +8,10 @@
   "meta": {
     "title": "Portfolio Development | ALMAS PHARMA",
     "description": "Portfolio development is a resource-allocation decision: which product to add, which to stop, and at what priority. Documented product data with instant…",
-    "canonical": "https://almaspharma.com/en/portfolio-development.html",
+    "canonical": "https://almas-pharma.vercel.app/en/portfolio-development.html",
     "og_title": "Portfolio Development | ALMAS PHARMA",
     "og_description": "Portfolio development is a resource-allocation decision: which product to add, which to stop, and at what priority. Documented product data with instant…",
-    "og_image": "https://almaspharma.com/assets/img/pharma-1132-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-1132-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

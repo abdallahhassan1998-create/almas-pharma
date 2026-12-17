@@ -8,10 +8,10 @@
   "meta": {
     "title": "ملف التسجيل | ALMAS PHARMA",
     "description": "ملف التسجيل الجيد هو الذي يجيب عن أسئلة المراجع قبل أن يسألها: المصدر، الثبات، الطريقة، والمواصفات. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "canonical": "https://almaspharma.com/ar/registration-dossier.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/registration-dossier.html",
     "og_title": "ملف التسجيل | ALMAS PHARMA",
     "og_description": "ملف التسجيل الجيد هو الذي يجيب عن أسئلة المراجع قبل أن يسألها: المصدر، الثبات، الطريقة، والمواصفات. خطوات موثقة من تقييم الملف إلى تقرير الأداء.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0952-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0952-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

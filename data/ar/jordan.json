@@ -8,10 +8,10 @@
   "meta": {
     "title": "السوق الأردني | ALMAS PHARMA",
     "description": "الأردن سوق منظم نسبيًا ويُستخدم كثيرًا كبوابة للتوسع الإقليمي، مع متطلبات تسعير وتسجيل واضحة. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-    "canonical": "https://almaspharma.com/ar/jordan.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/jordan.html",
     "og_title": "السوق الأردني | ALMAS PHARMA",
     "og_description": "الأردن سوق منظم نسبيًا ويُستخدم كثيرًا كبوابة للتوسع الإقليمي، مع متطلبات تسعير وتسجيل واضحة. العراق والأردن: متطلبات ومقارنة قبل الدخول.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-188-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-188-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

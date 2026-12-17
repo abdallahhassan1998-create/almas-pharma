@@ -8,10 +8,10 @@
   "meta": {
     "title": "Sales Force Management | ALMAS PHARMA",
     "description": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper.",
-    "canonical": "https://almaspharma.com/en/sales-force.html",
+    "canonical": "https://almas-pharma.vercel.app/en/sales-force.html",
     "og_title": "Sales Force Management | ALMAS PHARMA",
     "og_description": "A pharmaceutical sales team needs scientific training before sales training, because it speaks to a physician, not a shopper.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-634-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-634-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

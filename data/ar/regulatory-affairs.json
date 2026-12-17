@@ -8,10 +8,10 @@
   "meta": {
     "title": "الشؤون التنظيمية | ALMAS PHARMA",
     "description": "الشؤون التنظيمية هي الذاكرة المؤسسية للملف: ما أُرسل، وما عاد، وما بقي، وما تغيّر في المتطلبات. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "canonical": "https://almaspharma.com/ar/regulatory-affairs.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/regulatory-affairs.html",
     "og_title": "الشؤون التنظيمية | ALMAS PHARMA",
     "og_description": "الشؤون التنظيمية هي الذاكرة المؤسسية للملف: ما أُرسل، وما عاد، وما بقي، وما تغيّر في المتطلبات. تمثيل وتسجيل وتسويق علمي وتوزيع في العراق والأردن.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-407-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-407-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

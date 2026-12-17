@@ -6,7 +6,7 @@
   "source": "site/en/privacy.html",
   "meta": {
     "title": "Privacy Policy | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/privacy.html",
+    "canonical": "https://almas-pharma.vercel.app/en/privacy.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "We collect the minimum data needed to answer your request and retain it only as long as the work requires. News, educational material and pharmaceutical…",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Privacy Policy | ALMAS PHARMA",
       "og:description": "We collect the minimum data needed to answer your request and retain it only as long as the work requires. News, educational material and pharmaceutical…",
-      "og:url": "https://almaspharma.com/en/privacy.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/privacy.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Privacy Policy | ALMAS PHARMA",
       "twitter:description": "We collect the minimum data needed to answer your request and retain it only as long as the work requires. News, educational material and pharmaceutical…",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-0799-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp"
     }
   },
   "crumbs": [

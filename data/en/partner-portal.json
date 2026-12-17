@@ -8,10 +8,10 @@
   "meta": {
     "title": "Partner Portal | ALMAS PHARMA",
     "description": "The partner portal is the structured space for tracking requests and documents. Access is granted through an official request to the team.",
-    "canonical": "https://almaspharma.com/en/partner-portal.html",
+    "canonical": "https://almas-pharma.vercel.app/en/partner-portal.html",
     "og_title": "Partner Portal | ALMAS PHARMA",
     "og_description": "The partner portal is the structured space for tracking requests and documents. Access is granted through an official request to the team.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-191-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-191-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

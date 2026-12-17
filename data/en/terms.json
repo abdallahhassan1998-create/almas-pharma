@@ -8,10 +8,10 @@
   "meta": {
     "title": "Terms &amp; Conditions | ALMAS PHARMA",
     "description": "The site terms define what can be relied upon in the content, the limits of liability, and the official contact method. News, educational material and…",
-    "canonical": "https://almaspharma.com/en/terms.html",
+    "canonical": "https://almas-pharma.vercel.app/en/terms.html",
     "og_title": "Terms & Conditions | ALMAS PHARMA",
     "og_description": "The site terms define what can be relied upon in the content, the limits of liability, and the official contact method. News, educational material and…",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0799-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0799-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

@@ -8,10 +8,10 @@
   "meta": {
     "title": "Markets &amp; Coverage | ALMAS PHARMA",
     "description": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements.",
-    "canonical": "https://almaspharma.com/en/markets-overview.html",
+    "canonical": "https://almas-pharma.vercel.app/en/markets-overview.html",
     "og_title": "Markets & Coverage | ALMAS PHARMA",
     "og_description": "Two core markets: Iraq as the base, and Jordan as a regional gateway. Each has different pricing and distribution requirements.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-0846-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-0846-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

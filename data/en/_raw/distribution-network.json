@@ -6,7 +6,7 @@
   "source": "site/en/distribution-network.html",
   "meta": {
     "title": "Distribution Network | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/distribution-network.html",
+    "canonical": "https://almas-pharma.vercel.app/en/distribution-network.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Distribution Network | ALMAS PHARMA",
       "og:description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
-      "og:url": "https://almaspharma.com/en/distribution-network.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-620-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/distribution-network.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-620-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Distribution Network | ALMAS PHARMA",
       "twitter:description": "A distribution network is not a list of names but a coverage map: who covers which governorate, at what delivery time, under what storage conditions.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-620-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-620-960.webp"
     }
   },
   "crumbs": [

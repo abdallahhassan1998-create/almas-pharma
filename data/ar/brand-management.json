@@ -8,10 +8,10 @@
   "meta": {
     "title": "إدارة العلامات | ALMAS PHARMA",
     "description": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة. بيانات منتجات موثقة وبحث فوري في الدليل.",
-    "canonical": "https://almaspharma.com/ar/brand-management.html",
+    "canonical": "https://almas-pharma.vercel.app/ar/brand-management.html",
     "og_title": "إدارة العلامات | ALMAS PHARMA",
     "og_description": "العلامة الدوائية تُبنى على الاتساق: نفس الاسم، نفس الرسالة، ونفس مستوى الدقة في كل مادة. بيانات منتجات موثقة وبحث فوري في الدليل.",
-    "og_image": "https://almaspharma.com/assets/img/pharma-669-960.webp",
+    "og_image": "https://almas-pharma.vercel.app/assets/img/pharma-669-960.webp",
     "robots": "index,follow,max-image-preview:large"
   },
   "crumbs": [

@@ -6,7 +6,7 @@
   "source": "site/en/regulatory-affairs.html",
   "meta": {
     "title": "Regulatory Affairs | ALMAS PHARMA",
-    "canonical": "https://almaspharma.com/en/regulatory-affairs.html",
+    "canonical": "https://almas-pharma.vercel.app/en/regulatory-affairs.html",
     "meta": {
       "viewport": "width=device-width,initial-scale=1",
       "description": "Regulatory affairs is the institutional memory of the file: what was sent, what came back, what remains, and what changed in the requirements.",
@@ -17,12 +17,12 @@
       "og:locale": "en_US",
       "og:title": "Regulatory Affairs | ALMAS PHARMA",
       "og:description": "Regulatory affairs is the institutional memory of the file: what was sent, what came back, what remains, and what changed in the requirements.",
-      "og:url": "https://almaspharma.com/en/regulatory-affairs.html",
-      "og:image": "https://almaspharma.com/assets/img/pharma-407-960.webp",
+      "og:url": "https://almas-pharma.vercel.app/en/regulatory-affairs.html",
+      "og:image": "https://almas-pharma.vercel.app/assets/img/pharma-407-960.webp",
       "twitter:card": "summary_large_image",
       "twitter:title": "Regulatory Affairs | ALMAS PHARMA",
       "twitter:description": "Regulatory affairs is the institutional memory of the file: what was sent, what came back, what remains, and what changed in the requirements.",
-      "twitter:image": "https://almaspharma.com/assets/img/pharma-407-960.webp"
+      "twitter:image": "https://almas-pharma.vercel.app/assets/img/pharma-407-960.webp"
     }
   },
   "crumbs": [
