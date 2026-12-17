@@ -1,4 +1,4 @@
-/* ALMAS PHARMA — site behaviour (no dependencies) */
+﻿/* ALMAS PHARMA — site behaviour (no dependencies) */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -386,7 +386,7 @@
         var items = (d && d.news) || [];
         if (!items.length) { hideFeed(); return; }
         if (feedSection) feedSection.hidden = false;
-        feed.innerHTML = items.slice().reverse().map(function (n) {
+        feed.innerHTML = items.slice().map(function (n) {
           var title = pickField(n, 'title', feedLang), body = pickField(n, 'body', feedLang);
           return '<article class="card"><span class="badge badge--teal">' + esc(n.date || '') + '</span>' +
             '<h3 class="mt-3">' + esc(title) + '</h3>' +
