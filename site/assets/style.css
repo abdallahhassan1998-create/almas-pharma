@@ -788,3 +788,31 @@ tbody tr:hover{background:var(--surface-2)}
 @media (max-width:700px){
   .ph-products{min-height:46vh;padding:3rem 0}
 }
+/* === Directory grid: responsive (RTL-safe) === */
+[data-directory-list],
+[data-news-feed] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  align-items: start;
+  margin-inline: 0;
+  padding-inline: 0;
+  list-style: none;
+}
+[data-directory-list] > .card,
+[data-news-feed] > .card {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+@media (max-width: 640px) {
+  [data-directory-list],
+  [data-news-feed] {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+}
+/* === END === */
