@@ -219,17 +219,12 @@
   };
   var L = document.documentElement.lang === 'en' ? MESSAGES.en : MESSAGES.ar;
 
-  /* static build: the old /api/inquiry endpoint lived in the Python server,
-     so every ajax form is re-pointed to a Formspree endpoint here. */
-  var FORMSPREE_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID';
+  /* static build: no server endpoint exists, so a valid submit is turned into
+     a WhatsApp message instead of an HTTP POST. */
+  var WHATSAPP_NUMBER = '9647710557972';
   $$('form[data-ajax]').forEach(function (form) {
     var alertBox = form.parentNode.querySelector('[data-form-alert]') || form.querySelector('[data-form-alert]');
     var submitBtn = form.querySelector('[type=submit]');
-    var act = form.getAttribute('action') || '';
-    if (act.indexOf('/api/') > -1) {
-      form.setAttribute('action', FORMSPREE_ENDPOINT);
-      form.setAttribute('method', 'post');
-    }
     function setError(field, msg) {
       var wrap = field.closest('.field');
       if (!wrap) return;
@@ -252,6 +247,25 @@
     form.addEventListener('input', function (e) {
       if (e.target.matches('input,textarea,select')) clearError(e.target);
     });
+    function fieldLabel(f) {
+      var lab = f.id ? form.querySelector('label[for="' + f.id + '"]') : null;
+      if (!lab && f.closest) lab = f.closest('.field') ? f.closest('.field').querySelector('label') : null;
+      var txt = (lab && lab.textContent) || f.getAttribute('aria-label') || f.name || '';
+      return String(txt).replace(/\s*\*+\s*$/, '').trim();
+    }
+    function buildMessage() {
+      var lines = [];
+      $$('input,textarea,select', form).forEach(function (f) {
+        if (f.type === 'hidden' || f.type === 'submit' || f.type === 'button') return;
+        if (f.type === 'checkbox' && !f.checked) return;
+        if (f.name === 'website') return;
+        var v = (f.value || '').trim();
+        if (!v) return;
+        var label = fieldLabel(f);
+        lines.push((label ? label + ': ' : '') + v);
+      });
+      return lines.join('\n');
+    }
     form.addEventListener('submit', function (e) {
       var valid = true;
       $$('input,textarea,select', form).forEach(function (f) {
@@ -269,24 +283,16 @@
       e.preventDefault();
       var oldLabel = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = L.sending; }
-      fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { 'X-Requested-With': 'fetch', 'Accept': 'application/json' }
-      }).then(function (r) {
-        return r.json().catch(function () { return { ok: r.ok }; });
-      }).then(function (data) {
-        if (data && data.ok) {
-          show('success', L.ok);
-          form.reset();
-          if (alertBox) alertBox.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
-        } else {
-          show('error', (data && data.error) || L.err);
-        }
-      }).catch(function () { show('error', L.err); })
-        .then(function () {
-          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = oldLabel; }
-        });
+      var waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(buildMessage());
+      var waWin = window.open(waUrl, '_blank', 'noopener');
+      if (waWin) {
+        show('success', L.ok);
+        form.reset();
+        if (alertBox) alertBox.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      } else {
+        show('error', L.err);
+      }
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = oldLabel; }
     });
   });
 
@@ -320,10 +326,12 @@
       if (!listEl) return;
       var q = (qEl && qEl.value || '').trim().toLowerCase();
       var cat = catEl && catEl.value || '';
+      var sfx = lang === 'en' ? '_en' : '';
+      function pick(p, key) { return p[key + sfx] || p[key] || ''; }
       var rows = products.filter(function (p) {
-        var hay = [p.name, p.ingredient, p.category, p.form, p.notes].join(' ').toLowerCase();
+        var hay = [pick(p, 'name'), pick(p, 'ingredient'), pick(p, 'category'), pick(p, 'form'), pick(p, 'notes')].join(' ').toLowerCase();
         if (q && hay.indexOf(q) === -1) return false;
-        if (cat && (p.category || '') !== cat) return false;
+        if (cat && pick(p, 'category') !== cat) return false;
         return true;
       });
       if (countEl) countEl.textContent = rows.length;
@@ -332,10 +340,15 @@
         return;
       }
       listEl.innerHTML = rows.map(function (p) {
-        var meta = [p.category, p.ingredient, p.form].filter(Boolean).map(esc).join(' · ');
-        return '<article class="card"><h3>' + esc(p.name) + '</h3>' +
+        var name = pick(p, 'name');
+        var category = pick(p, 'category');
+        var ingredient = pick(p, 'ingredient');
+        var form = pick(p, 'form');
+        var notes = pick(p, 'notes');
+        var meta = [category, ingredient, form].filter(Boolean).map(esc).join(' · ');
+        return '<article class="card"><h3>' + esc(name) + '</h3>' +
           (meta ? '<p class="badge badge--gold mb-2">' + meta + '</p>' : '') +
-          (p.notes ? '<p>' + esc(p.notes) + '</p>' : '') + '</article>';
+          (notes ? '<p>' + esc(notes) + '</p>' : '') + '</article>';
       }).join('');
     }
     fetch('../data/products.json')
@@ -353,22 +366,28 @@
       ar: 'لا توجد أخبار منشورة حاليًا. تُنشر الأخبار من لوحة الإدارة وتظهر هنا تلقائيًا.',
       en: 'No news published yet. Items added from the admin panel appear here automatically.'
     };
+    var feedSection = feed.closest('section') || feed.parentNode;
+    function hideFeed() {
+      feed.innerHTML = '';
+      if (feedSection) feedSection.hidden = true;
+    }
     fetch('../data/news.json')
       .then(function (r) { return r.ok ? r.json() : { news: [] }; })
       .then(function (d) {
         var items = (d && d.news) || [];
-        if (!items.length) {
-          feed.innerHTML = '<div class="empty empty--full"><p class="m-0">' + feedEmpty[feedLang] + '</p></div>';
-          return;
-        }
+        if (!items.length) { hideFeed(); return; }
+        if (feedSection) feedSection.hidden = false;
+        var nsfx = feedLang === 'en' ? '_en' : '';
         feed.innerHTML = items.slice().reverse().map(function (n) {
+          var title = n['title' + nsfx] || n.title || '';
+          var body = n['body' + nsfx] || n.body || '';
           return '<article class="card"><span class="badge badge--teal">' + esc(n.date || '') + '</span>' +
-            '<h3 class="mt-3">' + esc(n.title || '') + '</h3>' +
-            '<p>' + esc(n.body || '') + '</p></article>';
+            '<h3 class="mt-3">' + esc(title) + '</h3>' +
+            '<p>' + esc(body) + '</p></article>';
         }).join('');
       })
       .catch(function () {
-        feed.innerHTML = '<div class="empty empty--full"><p class="m-0">' + feedEmpty[feedLang] + '</p></div>';
+        hideFeed();
       });
   }
 

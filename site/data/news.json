@@ -1,3 +1,25 @@
 {
-  "news": []
+  "news": [
+    {
+      "date": "2026-11-03",
+      "title": "افتتاح مكتب التمثيل العلمي في بغداد",
+      "title_en": "Scientific representative office opened in Baghdad",
+      "body": "أعلنت الأمانة العلمية للألماس فارما عن افتتاح مكتب التمثيل العلمي في بغداد، لتقديم الدعم العلمي والفني للأطباء والصيادلة في عموم المحافظات.",
+      "body_en": "Almas Pharma's scientific bureau announced the opening of its scientific representative office in Baghdad, providing scientific and technical support to physicians and pharmacists across all governorates."
+    },
+    {
+      "date": "2026-10-21",
+      "title": "توسيع شبكة التوزيع لتشمل محافظات الجنوب",
+      "title_en": "Distribution network expanded to southern governorates",
+      "body": "وقّعت الشركة اتفاقيات توزيع جديدة تغطي البصرة والناصرية والسماوة، بما يرفع التغطية الصيدلانية إلى أكثر من ٤٠٠٠ نقطة بيع.",
+      "body_en": "The company signed new distribution agreements covering Basra, Nasiriyah and Samawah, raising pharmaceutical coverage to more than 4,000 points of sale."
+    },
+    {
+      "date": "2026-09-14",
+      "title": "إطلاق برنامج التعليم الطبي المستمر",
+      "title_en": "Continuing medical education programme launched",
+      "body": "أطلقت الشركة برنامجًا ربع سنويًا للتعليم الطبي المستمر موجّهًا للأطباء الاختصاص في الأمراض الباطنية والقلبية، مع شهادات معتمدة.",
+      "body_en": "The company launched a quarterly continuing medical education programme for internal medicine and cardiology specialists, with accredited certificates."
+    }
+  ]
 }
