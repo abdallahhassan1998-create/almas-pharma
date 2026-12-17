@@ -2,99 +2,115 @@
   "products": [
     {
       "name": "أموكسيسيلين ٥٠٠ ملغ",
-      "name_en": "Amoxicillin 500 mg",
       "category": "مضادات حيوية",
-      "category_en": "Antibiotics",
-      "ingredient": "أموكسيسيلين",
-      "ingredient_en": "Amoxicillin",
-      "form": "كبسولات",
-      "form_en": "Capsules",
-      "notes": "مضاد حيوي واسع الطيف من عائلة البنسلين، يُصرف بوصفة طبية.",
-      "notes_en": "Broad-spectrum penicillin antibiotic, dispensed by prescription."
+      "more": {
+        "name_en": "Amoxicillin 500 mg",
+        "category_en": "Antibiotics",
+        "ingredient": "أموكسيسيلين",
+        "ingredient_en": "Amoxicillin",
+        "form": "كبسولات",
+        "form_en": "Capsules",
+        "notes": "مضاد حيوي واسع الطيف من عائلة البنسلين، يُصرف بوصفة طبية.",
+        "notes_en": "Broad-spectrum penicillin antibiotic, dispensed by prescription."
+      }
     },
     {
       "name": "أموكسيكلاف ٦٢٥ ملغ",
-      "name_en": "Amoxiclav 625 mg",
       "category": "مضادات حيوية",
-      "category_en": "Antibiotics",
-      "ingredient": "أموكسيسيلين + حمض الكلافولانيك",
-      "ingredient_en": "Amoxicillin + Clavulanic acid",
-      "form": "أقراص مغلفة",
-      "form_en": "Film-coated tablets",
-      "notes": "تركيبة موسّعة تغطي البكتيريا المنتجة لإنزيم البيتالاكتاماز.",
-      "notes_en": "Extended combination covering beta-lactamase producing bacteria."
+      "more": {
+        "name_en": "Amoxiclav 625 mg",
+        "category_en": "Antibiotics",
+        "ingredient": "أموكسيسيلين + حمض الكلافولانيك",
+        "ingredient_en": "Amoxicillin + Clavulanic acid",
+        "form": "أقراص مغلفة",
+        "form_en": "Film-coated tablets",
+        "notes": "تركيبة موسّعة تغطي البكتيريا المنتجة لإنزيم البيتالاكتاماز.",
+        "notes_en": "Extended combination covering beta-lactamase producing bacteria."
+      }
     },
     {
       "name": "باراسيتامول ٥٠٠ ملغ",
-      "name_en": "Paracetamol 500 mg",
       "category": "مسكنات وخوافض حرارة",
-      "category_en": "Analgesics & antipyretics",
-      "ingredient": "باراسيتامول",
-      "ingredient_en": "Paracetamol",
-      "form": "أقراص",
-      "form_en": "Tablets",
-      "notes": "خافض حرارة ومسكن للألم الخفيف إلى المتوسط.",
-      "notes_en": "Antipyretic and analgesic for mild to moderate pain."
+      "more": {
+        "name_en": "Paracetamol 500 mg",
+        "category_en": "Analgesics & antipyretics",
+        "ingredient": "باراسيتامول",
+        "ingredient_en": "Paracetamol",
+        "form": "أقراص",
+        "form_en": "Tablets",
+        "notes": "خافض حرارة ومسكن للألم الخفيف إلى المتوسط.",
+        "notes_en": "Antipyretic and analgesic for mild to moderate pain."
+      }
     },
     {
       "name": "أوميبرازول ٢٠ ملغ",
-      "name_en": "Omeprazole 20 mg",
       "category": "الجهاز الهضمي",
-      "category_en": "Gastrointestinal",
-      "ingredient": "أوميبرازول",
-      "ingredient_en": "Omeprazole",
-      "form": "كبسولات معوية التغليف",
-      "form_en": "Enteric-coated capsules",
-      "notes": "مثبط لمضخة البروتون يُستخدم في القرحة وارتجاع المريء.",
-      "notes_en": "Proton pump inhibitor used for ulcers and acid reflux."
+      "more": {
+        "name_en": "Omeprazole 20 mg",
+        "category_en": "Gastrointestinal",
+        "ingredient": "أوميبرازول",
+        "ingredient_en": "Omeprazole",
+        "form": "كبسولات معوية التغليف",
+        "form_en": "Enteric-coated capsules",
+        "notes": "مثبط لمضخة البروتون يُستخدم في القرحة وارتجاع المريء.",
+        "notes_en": "Proton pump inhibitor used for ulcers and acid reflux."
+      }
     },
     {
       "name": "أتورفاستاتين ٢٠ ملغ",
-      "name_en": "Atorvastatin 20 mg",
       "category": "القلب والأوعية الدموية",
-      "category_en": "Cardiovascular",
-      "ingredient": "أتورفاستاتين كالسيوم",
-      "ingredient_en": "Atorvastatin calcium",
-      "form": "أقراص مغلفة",
-      "form_en": "Film-coated tablets",
-      "notes": "خافض لشحوم الدم من عائلة الستاتين، مع متابعة وظائف الكبد.",
-      "notes_en": "Statin lipid-lowering agent, with liver function monitoring."
+      "more": {
+        "name_en": "Atorvastatin 20 mg",
+        "category_en": "Cardiovascular",
+        "ingredient": "أتورفاستاتين كالسيوم",
+        "ingredient_en": "Atorvastatin calcium",
+        "form": "أقراص مغلفة",
+        "form_en": "Film-coated tablets",
+        "notes": "خافض لشحوم الدم من عائلة الستاتين، مع متابعة وظائف الكبد.",
+        "notes_en": "Statin lipid-lowering agent, with liver function monitoring."
+      }
     },
     {
       "name": "ميتفورمين ٨٥٠ ملغ",
-      "name_en": "Metformin 850 mg",
       "category": "داء السكري",
-      "category_en": "Diabetes",
-      "ingredient": "ميتفورمين هيدروكلوريد",
-      "ingredient_en": "Metformin hydrochloride",
-      "form": "أقراص",
-      "form_en": "Tablets",
-      "notes": "خط أول في علاج السكري من النوع الثاني، يُؤخذ مع الطعام.",
-      "notes_en": "First-line therapy for type 2 diabetes, taken with food."
+      "more": {
+        "name_en": "Metformin 850 mg",
+        "category_en": "Diabetes",
+        "ingredient": "ميتفورمين هيدروكلوريد",
+        "ingredient_en": "Metformin hydrochloride",
+        "form": "أقراص",
+        "form_en": "Tablets",
+        "notes": "خط أول في علاج السكري من النوع الثاني، يُؤخذ مع الطعام.",
+        "notes_en": "First-line therapy for type 2 diabetes, taken with food."
+      }
     },
     {
       "name": "لوراتادين ١٠ ملغ",
-      "name_en": "Loratadine 10 mg",
       "category": "الحساسية والجهاز التنفسي",
-      "category_en": "Allergy & respiratory",
-      "ingredient": "لوراتادين",
-      "ingredient_en": "Loratadine",
-      "form": "أقراص",
-      "form_en": "Tablets",
-      "notes": "مضاد هيستامين غير مُسبّب للنعاس يُستخدم في التهاب الأنف التحسسي.",
-      "notes_en": "Non-sedating antihistamine used for allergic rhinitis."
+      "more": {
+        "name_en": "Loratadine 10 mg",
+        "category_en": "Allergy & respiratory",
+        "ingredient": "لوراتادين",
+        "ingredient_en": "Loratadine",
+        "form": "أقراص",
+        "form_en": "Tablets",
+        "notes": "مضاد هيستامين غير مُسبّب للنعاس يُستخدم في التهاب الأنف التحسسي.",
+        "notes_en": "Non-sedating antihistamine used for allergic rhinitis."
+      }
     },
     {
       "name": "سيتريزين ١٠ ملغ",
-      "name_en": "Cetirizine 10 mg",
       "category": "الحساسية والجهاز التنفسي",
-      "category_en": "Allergy & respiratory",
-      "ingredient": "سيتريزين هيدروكلوريد",
-      "ingredient_en": "Cetirizine hydrochloride",
-      "form": "أقراص مغلفة",
-      "form_en": "Film-coated tablets",
-      "notes": "مضاد هيستامين من الجيل الثاني للأرتيكاريا والحساسية الموسمية.",
-      "notes_en": "Second-generation antihistamine for urticaria and seasonal allergy."
+      "more": {
+        "name_en": "Cetirizine 10 mg",
+        "category_en": "Allergy & respiratory",
+        "ingredient": "سيتريزين هيدروكلوريد",
+        "ingredient_en": "Cetirizine hydrochloride",
+        "form": "أقراص مغلفة",
+        "form_en": "Film-coated tablets",
+        "notes": "مضاد هيستامين من الجيل الثاني للأرتيكاريا والحساسية الموسمية.",
+        "notes_en": "Second-generation antihistamine for urticaria and seasonal allergy."
+      }
     }
   ]
 }

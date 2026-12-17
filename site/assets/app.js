@@ -5,6 +5,16 @@
   root.classList.remove('no-js');
 
   var DOC_LANG = document.documentElement.getAttribute('data-lang') || document.documentElement.lang || 'ar';
+  function pickField(obj, key, lang) {
+    var sfx = lang === 'en' ? '_en' : '';
+    var full = key + sfx;
+    if (obj.more) {
+      if (typeof obj.more[full] !== 'undefined') return obj.more[full];
+      if (typeof obj.more[key] !== 'undefined') return obj.more[key];
+    }
+    if (typeof obj[full] !== 'undefined') return obj[full];
+    return obj[key] || '';
+  }
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
@@ -326,12 +336,13 @@
       if (!listEl) return;
       var q = (qEl && qEl.value || '').trim().toLowerCase();
       var cat = catEl && catEl.value || '';
-      var sfx = lang === 'en' ? '_en' : '';
-      function pick(p, key) { return p[key + sfx] || p[key] || ''; }
       var rows = products.filter(function (p) {
-        var hay = [pick(p, 'name'), pick(p, 'ingredient'), pick(p, 'category'), pick(p, 'form'), pick(p, 'notes')].join(' ').toLowerCase();
+        var name = pickField(p, 'name', lang), category = pickField(p, 'category', lang),
+            ingredient = pickField(p, 'ingredient', lang), form = pickField(p, 'form', lang),
+            notes = pickField(p, 'notes', lang);
+        var hay = [name, ingredient, category, form, notes].join(' ').toLowerCase();
         if (q && hay.indexOf(q) === -1) return false;
-        if (cat && pick(p, 'category') !== cat) return false;
+        if (cat && category !== cat) return false;
         return true;
       });
       if (countEl) countEl.textContent = rows.length;
@@ -340,11 +351,9 @@
         return;
       }
       listEl.innerHTML = rows.map(function (p) {
-        var name = pick(p, 'name');
-        var category = pick(p, 'category');
-        var ingredient = pick(p, 'ingredient');
-        var form = pick(p, 'form');
-        var notes = pick(p, 'notes');
+        var name = pickField(p, 'name', lang), category = pickField(p, 'category', lang),
+            ingredient = pickField(p, 'ingredient', lang), form = pickField(p, 'form', lang),
+            notes = pickField(p, 'notes', lang);
         var meta = [category, ingredient, form].filter(Boolean).map(esc).join(' · ');
         return '<article class="card"><h3>' + esc(name) + '</h3>' +
           (meta ? '<p class="badge badge--gold mb-2">' + meta + '</p>' : '') +
@@ -377,10 +386,8 @@
         var items = (d && d.news) || [];
         if (!items.length) { hideFeed(); return; }
         if (feedSection) feedSection.hidden = false;
-        var nsfx = feedLang === 'en' ? '_en' : '';
         feed.innerHTML = items.slice().reverse().map(function (n) {
-          var title = n['title' + nsfx] || n.title || '';
-          var body = n['body' + nsfx] || n.body || '';
+          var title = pickField(n, 'title', feedLang), body = pickField(n, 'body', feedLang);
           return '<article class="card"><span class="badge badge--teal">' + esc(n.date || '') + '</span>' +
             '<h3 class="mt-3">' + esc(title) + '</h3>' +
             '<p>' + esc(body) + '</p></article>';

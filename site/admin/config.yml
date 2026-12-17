@@ -33,18 +33,23 @@ collections:
           - label: المنتجات
             name: products
             widget: list
-            summary: "{{fields.name}} — {{fields.category}}"
+            summary: '{{fields.name}} — {{fields.category}}'
             fields:
               - { label: الاسم بالعربية, name: name, widget: string, required: true }
-              - { label: الاسم بالإنجليزية, name: name_en, widget: string, required: false }
               - { label: التصنيف بالعربية, name: category, widget: string, required: true }
-              - { label: التصنيف بالإنجليزية, name: category_en, widget: string, required: false }
-              - { label: المادة الفعالة بالعربية, name: ingredient, widget: string, required: false }
-              - { label: المادة الفعالة بالإنجليزية, name: ingredient_en, widget: string, required: false }
-              - { label: الشكل الصيدلاني بالعربية, name: form, widget: string, required: false }
-              - { label: الشكل الصيدلاني بالإنجليزية, name: form_en, widget: string, required: false }
-              - { label: ملاحظات بالعربية, name: notes, widget: text, required: false }
-              - { label: ملاحظات بالإنجليزية, name: notes_en, widget: text, required: false }
+              - label: 'بقية البيانات (المادة الفعالة، الشكل، الملاحظات، النسخة الإنجليزية)'
+                name: more
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: المادة الفعالة بالعربية, name: ingredient, widget: string, required: false }
+                  - { label: المادة الفعالة بالإنجليزية, name: ingredient_en, widget: string, required: false }
+                  - { label: الشكل الصيدلاني بالعربية, name: form, widget: string, required: false }
+                  - { label: الشكل الصيدلاني بالإنجليزية, name: form_en, widget: string, required: false }
+                  - { label: ملاحظات بالعربية, name: notes, widget: text, required: false }
+                  - { label: ملاحظات بالإنجليزية, name: notes_en, widget: text, required: false }
+                  - { label: الاسم بالإنجليزية, name: name_en, widget: string, required: false }
+                  - { label: التصنيف بالإنجليزية, name: category_en, widget: string, required: false }
 
   - name: news
     label: الأخبار والإعلانات
@@ -58,10 +63,15 @@ collections:
           - label: الأخبار
             name: news
             widget: list
-            summary: "{{fields.date}} — {{fields.title}}"
+            summary: '{{fields.date}} — {{fields.title}}'
             fields:
-              - { label: التاريخ, name: date, widget: date, format: YYYY-MM-DD, required: true }
+              - { label: التاريخ, name: date, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD, required: true }
               - { label: العنوان بالعربية, name: title, widget: string, required: true }
-              - { label: العنوان بالإنجليزية, name: title_en, widget: string, required: false }
               - { label: النص بالعربية, name: body, widget: text, required: true }
-              - { label: النص بالإنجليزية, name: body_en, widget: text, required: false }
+              - label: 'النسخة الإنجليزية'
+                name: more
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: العنوان بالإنجليزية, name: title_en, widget: string, required: false }
+                  - { label: النص بالإنجليزية, name: body_en, widget: text, required: false }
