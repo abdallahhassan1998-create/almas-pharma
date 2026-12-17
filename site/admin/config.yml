@@ -24,6 +24,8 @@ collections:
   - name: catalog
     label: كتالوج المنتجات
     label_singular: منتج
+    editor:
+      preview: false
     files:
       - name: products
         label: قائمة المنتجات
@@ -54,6 +56,8 @@ collections:
   - name: news
     label: الأخبار والإعلانات
     label_singular: خبر
+    editor:
+      preview: false
     files:
       - name: news
         label: قائمة الأخبار
